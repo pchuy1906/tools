@@ -21,6 +21,8 @@ if (cell_type=="cell_9"):
     cellxyz = np.loadtxt(file_cell_xyz)
     cellxyz = cellxyz.reshape(3, 3)
     print (cellxyz)
+elif cell_type=="cellXYZ":
+    cellxyz = np.loadtxt(file_cell_xyz)
 elif (cell_type=="lammps_data"):
     f = open(file_cell_xyz, 'rt')
     while True:
@@ -58,3 +60,7 @@ lengths, angles = utils.Cell_XYZ_ABC(cellxyz)
 #print (lengths,angles)
 formatted = [f"{x:.2f}" for x in lengths] + [f"{x:.2f}" for x in angles]
 print(' '.join(formatted))
+
+with open("boxABC", "w") as f:
+    f.write(" ".join(formatted) + "\n")
+

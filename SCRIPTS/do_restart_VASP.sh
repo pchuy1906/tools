@@ -12,15 +12,15 @@ mkdir ${new_fold}
 cat > job_${nnext}.sh << EOF
 #!/bin/sh
 
-#SBATCH -N 3
+#SBATCH -N 2
 #SBATCH -J eos
-#SBATCH -t 04:00:00
-#SBATCH -p pdebug
-#SBATCH -A ecopper
+#SBATCH -t 12:00:00
+#SBATCH -p pbatch
+#SBATCH -A pbronze
 #SBATCH --exclusive
 
-nnodes=3
-nMPI=336
+nnodes=2
+nMPI=224
 
 #POTCARpool="/usr/gapps/emc-vasp/pseudopotentials/potpaw_PBE.54"
 POTCARpool="/usr/workspace/pham20/codes/rzwhippet/VASP_potpaw_PBE"

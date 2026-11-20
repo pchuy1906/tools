@@ -52,6 +52,11 @@ Lz = cell_3_3[2,2]
 f2.write("%15.9f %15.9f %1s\n" %( 0.0, Lz, "zlo zhi" ))
 
 if triclinic_cell:
+    if 2*np.abs(cell_3_3[1,0]) > cell_3_3[0,0]:
+        if np.sign(cell_3_3[1,0]) > 0:
+            cell_3_3[1,0] -= cell_3_3[0,0]
+        else:
+            cell_3_3[1,0] += cell_3_3[0,0]
     f2.write("%15.9f %15.9f %15.9f %1s\n" %( cell_3_3[1,0], cell_3_3[2,0], cell_3_3[2,1], "xy xz yz" ))
 
 f2.write("%1s\n" %( "" ))
