@@ -14,8 +14,8 @@ cat > job_${nnext}.sh << EOF
 
 #SBATCH -N 2
 #SBATCH -J eos
-#SBATCH -t 12:00:00
-#SBATCH -p pbatch
+#SBATCH -t 01:00:00
+#SBATCH -p pdebug
 #SBATCH -A pbronze
 #SBATCH --exclusive
 

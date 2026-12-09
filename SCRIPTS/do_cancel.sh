@@ -9,14 +9,8 @@ fi
 
 
 while read line ; do
-    #JOBID=`echo $line | awk '{print $1}'`
-    #echo $JOBID
-    #scancel $JOBID
-    #bkill $JOBID
-
     JOBID=`echo $line | awk '{print $1}'`
     echo $JOBID
+    # slurm using scancel
     scancel $JOBID
-    bkill $JOBID
-
 done < $1
