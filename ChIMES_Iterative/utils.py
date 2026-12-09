@@ -41,7 +41,7 @@ elif "dane" in machine:
     num_nodes = 2
     cpus_per_task = 112
     max_allow_nodes = 8
-elif "rzwhippet" in machine or "rzhound" in machine:
+elif "rzwhippet" in machine:
     exe_vasp = exe_vasp_0
     exe_lmp = ("/usr/workspace/pham20/codes/rzwhippet/chimes_calculator_2026_04_17/"
                "etc/lmp/exe/lmp_mpi_chimes")
@@ -52,12 +52,27 @@ elif "rzwhippet" in machine or "rzhound" in machine:
     queue = "pdebug"
     stime = "04:00:00"
 
-    #bank = "wbronze"
-    #queue = "pbatch"
-    #stime = "02:00:00"
+    num_nodes = 3
+    max_allow_nodes = 900
 
-    num_nodes = 6
-    max_allow_nodes = 48
+elif "rzhound" in machine:
+    exe_vasp = exe_vasp_0
+    exe_lmp = ("/usr/workspace/pham20/codes/rzwhippet/chimes_calculator_2026_04_17/"
+               "etc/lmp/exe/lmp_mpi_chimes")
+    workflow_type = "SLURM"
+    cpus_per_task = 112
+
+    bank = "wbronze"
+    queue = "pbatch"
+    stime = "04:00:00"
+
+    #bank = "ecopper"
+    #queue = "pdebug"
+    #stime = "01:00:00"
+
+    num_nodes = 3
+    max_allow_nodes = 6000
+
 else:
     raise ValueError(f"{machine} is unknown")
 nmpi = num_nodes * cpus_per_task
@@ -269,7 +284,7 @@ def write_job_vasp(filename="file_job_vasp", multiple_folder=False):
         content = f"""#!/bin/sh
 
 #SBATCH -N {num_nodes}
-#SBATCH -J dft
+#SBATCH -J interact
 #SBATCH -t {stime}
 #SBATCH -p {queue}
 #SBATCH -A {bank}
@@ -293,7 +308,7 @@ touch job_done_vasp"""
         content = f"""#!/bin/sh
 
 #SBATCH -N {num_nodes}
-#SBATCH -J dft
+#SBATCH -J interact
 #SBATCH -t {stime}
 #SBATCH -p {queue}
 #SBATCH -A {bank}
@@ -405,7 +420,7 @@ def pu_write_incar(ntype, n_atom, path="./"):
    LSMAX_SO = 3
 
     LASPH = .TRUE.
-    SYMPREC = 1E-3
+    SYMPREC = 1E-12
     ISYM = 0
 
    LDAU = .TRUE.
@@ -510,7 +525,8 @@ def write_incar(functional_type="PBE", path="./", use_conjugate=False):
 
 LASPH = .TRUE.
 NPAR = 9
-ISYM=-1"""
+SYMPREC = 1E-12
+ISYM=0"""
 
     extra_content = f"""
 
@@ -546,7 +562,7 @@ nMPI={nmpi}
 
 exe="{exe_lmp}"
 
-srun -N $nnodes -n $nMPI $exe < in.lammps > out.lammps
+srun -N $nnodes -n $nMPI $exe -in in.lammps > out.lammps
 
 touch job_done_lmp
 """
@@ -597,7 +613,7 @@ pair_coeff       * * ../../../1-fit/ChIMES_params.txt
 
 velocity         all create ${{Tini}} 12357
 fix              1 all nvt temp ${{Tini}} ${{Tini}} 100
-thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz lx ly lz
+thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz pxy pxz pyz cella cellb cellc cellalpha cellbeta cellgamma
 thermo_modify    format float %20.15g flush yes
 thermo           ${{nprint}}
 dump             dump_1 all custom ${{nprint}} dump_xyz_vxyz id type element x y z vx vy vz
@@ -613,7 +629,7 @@ run              {n_md_step}
         f.write(content)
 
 
-def write_lammps_input_vcopt(atom_types, p_gpa=0, file_lmp_input="in.lammps", nstep=100000, cell_relax=True):
+def write_lammps_input_minimize(atom_types, p_gpa=0, file_lmp_input="in.lammps", nstep=100000, cell_relax=True):
     atom_types_str = " ".join(atom_types)
     p_atm = p_gpa * gpa_2_atm
     content = f"""variable p0 equal {p_atm}
@@ -632,7 +648,78 @@ neigh_modify     delay 0 every 1 check no page 100000 one 10000
 pair_style       chimesFF
 pair_coeff       * * ../../../1-fit/ChIMES_params.txt
 
-thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz lx ly lz
+thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz pxy pxz pyz cella cellb cellc cellalpha cellbeta cellgamma
+thermo_modify    format float %20.15g flush yes
+thermo           1
+atom_modify      sort 0 0.0
+
+minimize         1.0e-16 1.0e-16 {nstep} {nstep}
+
+write_dump       all custom dump_xyz_vxyz id type element x y z vx vy vz modify element {atom_types_str}
+"""
+    with open(file_lmp_input, "w") as f:
+        f.write(content)
+
+def write_lammps_input_vcopt_tri(atom_types, p_gpa=0, file_lmp_input="in.lammps", nstep=100000, cell_relax=True):
+    atom_types_str = " ".join(atom_types)
+    p_atm = p_gpa * gpa_2_atm
+    content = f"""variable p0 equal {p_atm}
+
+units            real
+newton           on
+
+atom_style       charge
+atom_modify      map array
+atom_modify      sort 0 0.0
+
+read_data        data.lammps
+neighbor         1.0 bin
+neigh_modify     delay 0 every 1 check no page 100000 one 10000
+
+pair_style       chimesFF
+pair_coeff       * * ../../../1-fit/ChIMES_params.txt
+
+thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz pxy pxz pyz cella cellb cellc cellalpha cellbeta cellgamma
+thermo_modify    format float %20.15g flush yes
+thermo           1
+atom_modify      sort 0 0.0
+"""
+    if cell_relax:
+        extra_content = f"""
+fix              1 all box/relax tri ${{p0}}
+"""
+
+        content += extra_content
+
+    extra_content = f"""
+minimize         1.0e-6 1.0e-6 {nstep} {nstep}
+
+write_dump       all custom dump_xyz_vxyz id type element x y z vx vy vz modify element {atom_types_str}
+"""
+    content += extra_content
+    with open(file_lmp_input, "w") as f:
+        f.write(content)
+
+def write_lammps_input_vcopt_aniso(atom_types, p_gpa=0, file_lmp_input="in.lammps", nstep=100000, cell_relax=True):
+    atom_types_str = " ".join(atom_types)
+    p_atm = p_gpa * gpa_2_atm
+    content = f"""variable p0 equal {p_atm}
+
+units            real
+newton           on
+
+atom_style       charge
+atom_modify      map array
+atom_modify      sort 0 0.0
+
+read_data        data.lammps
+neighbor         1.0 bin
+neigh_modify     delay 0 every 1 check no page 100000 one 10000
+
+pair_style       chimesFF
+pair_coeff       * * ../../../1-fit/ChIMES_params.txt
+
+thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz pxy pxz pyz cella cellb cellc cellalpha cellbeta cellgamma
 thermo_modify    format float %20.15g flush yes
 thermo           1
 atom_modify      sort 0 0.0
@@ -647,6 +734,71 @@ fix              1 all box/relax aniso ${{p0}}
     extra_content = f"""
 minimize         1.0e-6 1.0e-6 {nstep} {nstep}
 
+write_dump       all custom dump_xyz_vxyz id type element x y z vx vy vz modify element {atom_types_str}
+"""
+    content += extra_content
+    with open(file_lmp_input, "w") as f:
+        f.write(content)
+
+
+def write_lammps_input_avc(atom_types, p_gpa=0, file_lmp_input="in.lammps", nstep=100000, cell_relax=True, nloop=1, full_opt=True):
+    atom_types_str = " ".join(atom_types)
+    p_atm = p_gpa * gpa_2_atm
+    content = f"""variable p0 equal {p_atm}
+
+units            real
+newton           on
+
+atom_style       charge
+atom_modify      map array
+atom_modify      sort 0 0.0
+
+read_data        data.lammps
+neighbor         1.0 bin
+neigh_modify     delay 0 every 1 check no page 100000 one 10000
+
+pair_style       chimesFF
+pair_coeff       * * ../../../1-fit/ChIMES_params.txt
+
+thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz pxy pxz pyz cella cellb cellc cellalpha cellbeta cellgamma
+thermo_modify    format float %20.15g flush yes
+thermo           1
+atom_modify      sort 0 0.0
+"""
+    if cell_relax:
+        if full_opt:
+            extra_content = f"""
+min_style       cg
+variable        a loop {nloop}
+label           loop
+minimize        1.0e-8 1.0e-8 99999 99999
+
+#fix             2 all box/relax tri ${{p0}}
+#fix             2 all box/relax x ${{p0}} y ${{p0}} z ${{p0}} scalexy yes scalexz yes scaleyz yes
+fix             2 all box/relax iso ${{p0}} scalexy yes scalexz yes scaleyz yes
+
+minimize        1.0e-8 1.0e-8 {nstep} {nstep}
+unfix           2
+next            a
+jump            SELF loop
+"""
+        else:
+            extra_content = f"""
+min_style       cg
+variable        a loop {nloop}
+label           loop
+minimize        1.0e-8 1.0e-8 {nstep} {nstep}
+
+fix             2 all box/relax tri ${{p0}}
+minimize        1.0e-8 1.0e-8 {nstep} {nstep}
+unfix           2
+next            a
+jump            SELF loop
+"""
+
+        content += extra_content
+
+    extra_content = f"""
 write_dump       all custom dump_xyz_vxyz id type element x y z vx vy vz modify element {atom_types_str}
 """
     content += extra_content
@@ -679,7 +831,7 @@ pair_style       chimesFF
 pair_coeff       * * ../../../1-fit/ChIMES_params.txt
 #---------------------- PRINT SETTING -------------------------
 variable         n_print equal {n_print}
-thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz lx ly lz
+thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz pxy pxz pyz cella cellb cellc cellalpha cellbeta cellgamma
 thermo_modify    format float %20.15g flush yes 
 thermo           ${{n_print}}
 atom_modify      sort 0 0.0 
@@ -726,7 +878,7 @@ delete_atoms group to_delete
     if md_or_vcopt == "vcopt":
         extra_content = f"""
 #---------------------- PRINT SETTING -------------------------
-thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz lx ly lz
+thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz pxy pxz pyz cella cellb cellc cellalpha cellbeta cellgamma
 thermo_modify    format float %20.15g flush yes 
 thermo           ${{n_print}}
 atom_modify      sort 0 0.0 
@@ -741,7 +893,7 @@ write_dump       all custom dump_xyz_vxyz id type element x y z vx vy vz modify 
 variable         Tini equal {t_k}
 velocity         all create ${{Tini}} 12357
 fix              1 all nvt temp ${{Tini}} ${{Tini}} 100
-thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz lx ly lz
+thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz pxy pxz pyz cella cellb cellc cellalpha cellbeta cellgamma
 thermo_modify    format float %20.15g flush yes
 thermo           ${{n_print}}
 dump             dump_1 all custom ${{n_print}} dump_xyz_vxyz id type element x y z vx vy vz
@@ -774,7 +926,7 @@ def get_p_t(folder):
     elif "temp" in folder:
         t = folder.split('_')[-1]
         p = 0.0
-    elif "vcopt" in folder or "opt" in folder:
+    elif "vcopt" in folder or "opt" in folder or "avc" in folder or "minimize" in folder or "min_vc" in folder:
         p = folder.split('_')[-2]
         t = 0.0
     else:

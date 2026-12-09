@@ -155,7 +155,7 @@ try:
     custom_cutoffs = parse_bonds_dat('bonds.dat')
     
     # 2. Run the strict molecule split process
-    split_and_unwrap_xyz_strict_cutoff('last.xyz', bond_cutoffs=custom_cutoffs)
+    split_and_unwrap_xyz_strict_cutoff('first.xyz', bond_cutoffs=custom_cutoffs)
 
 except Exception as e:
     print(f"\nAn error occurred: {e}")

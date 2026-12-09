@@ -18,7 +18,7 @@ for element in "$@" ; do
 done
 
 
-RDFcode="$HOME/tools/bonds_count/"
+RDFcode="$HOME/tools/others/SCRIPTS/bonds_count"
 cwd=`pwd`
 cd $RDFcode
 pwd
