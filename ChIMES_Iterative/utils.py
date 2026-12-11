@@ -53,7 +53,7 @@ elif "rzwhippet" in machine:
     stime = "04:00:00"
 
     num_nodes = 3
-    max_allow_nodes = 900
+    max_allow_nodes = 30000
 
 elif "rzhound" in machine:
     exe_vasp = exe_vasp_0
@@ -64,7 +64,7 @@ elif "rzhound" in machine:
 
     bank = "wbronze"
     queue = "pbatch"
-    stime = "04:00:00"
+    stime = "01:00:00"
 
     #bank = "ecopper"
     #queue = "pdebug"
@@ -773,9 +773,9 @@ variable        a loop {nloop}
 label           loop
 minimize        1.0e-8 1.0e-8 99999 99999
 
-#fix             2 all box/relax tri ${{p0}}
+fix             2 all box/relax tri ${{p0}}
 #fix             2 all box/relax x ${{p0}} y ${{p0}} z ${{p0}} scalexy yes scalexz yes scaleyz yes
-fix             2 all box/relax iso ${{p0}} scalexy yes scalexz yes scaleyz yes
+#fix             2 all box/relax iso ${{p0}} scalexy yes scalexz yes scaleyz yes
 
 minimize        1.0e-8 1.0e-8 {nstep} {nstep}
 unfix           2
