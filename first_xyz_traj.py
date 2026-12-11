@@ -1,7 +1,12 @@
-input_xyz = "lammps.xyz"
-output_xyz = "traj.xyz"
-keep_atoms = 232
-keep_atoms = 928
+import argparse
+parser = argparse.ArgumentParser(description="Keep the first N atoms of each frame in an XYZ trajectory.")
+parser.add_argument("-i", "--input_xyz", default="lammps.xyz", help="Input XYZ file (default: lammps.xyz)")
+parser.add_argument("-o", "--output_xyz", default="traj.xyz", help="Output XYZ file (default: traj.xyz)")
+parser.add_argument("-k", "--keep_atoms", type=int, default=232, help="Number of atoms to keep per frame (default: 232)")
+args = parser.parse_args()
+input_xyz  = args.input_xyz
+output_xyz = args.output_xyz
+keep_atoms = args.keep_atoms
 
 with open(input_xyz, "r") as infile, open(output_xyz, "w") as outfile:
     while True:
