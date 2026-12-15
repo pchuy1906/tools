@@ -1,0 +1,10 @@
+
+Export atomic forces, energies, and stresses
+
+read fileXYZ: SCAN_gas_add.xyz
+the number of structures: 21
+the number of force components: 780
+min-force -287.4287414275299  kcal/mol-A
+max-force 229.55708062701893  kcal/mol-A
+max-magnitude-force 287.4287414275299  kcal/mol-A
+average-magnitude-force 22.54862240272795  kcal/mol-A

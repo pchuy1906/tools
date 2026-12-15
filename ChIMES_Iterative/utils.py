@@ -64,7 +64,7 @@ elif "rzhound" in machine:
 
     bank = "wbronze"
     queue = "pbatch"
-    stime = "01:00:00"
+    stime = "04:00:00"
 
     #bank = "ecopper"
     #queue = "pdebug"
