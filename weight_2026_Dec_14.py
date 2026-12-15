@@ -3,6 +3,8 @@ from pathlib import Path
 import sys
 import numpy as np
 
+W_FORCE_H_MORE = 5.0
+
 
 def parse_arguments() -> argparse.Namespace:
     """Parse command-line arguments."""
@@ -15,9 +17,8 @@ def parse_arguments() -> argparse.Namespace:
     parser.add_argument("--wS", type=float, default=500.0, help="Base stress weight.")
     parser.add_argument("--wE_more", type=float, default=5.0, help="Extra weight multiplier for selected energy frames.")
     parser.add_argument("--file_id_more_weight", type=Path, default=Path("aaa.dat"), help="File containing frame IDs for extra energy weight.")
-    parser.add_argument("--more_force_H", action="store_true", help="Apply extra weight to forces on hydrogen atoms.")
+    parser.add_argument("--more_force_H", action="store_true", help="Apply extra weight (5.0) to forces on hydrogen atoms.")
     parser.add_argument("--file_xyzf", type=Path, default=Path("aaa.xyzf"), help="Input XYZF trajectory file.")
-    parser.add_argument("--w_force_H_more", type=float, default=5.0, help="Extra weight multiplier for hydrogen forces.")
     return parser.parse_args()
 
 
@@ -83,13 +84,11 @@ def main() -> None:
 
     ids_more_weight = load_extra_weight_ids(args.file_id_more_weight, args.wE_more)
 
-    # Note: The script uses atomic_symbols_trajectory and all_stresses unconditionally later,
-    # so we always require the XYZF file to exist.
     if not args.file_xyzf.is_file():
         sys.exit(f"Error: Trajectory file '{args.file_xyzf}' does not exist.")
 
     if args.more_force_H:
-        print(f"Forces on hydrogen atoms will be weighted more (w_force_H_more = {args.w_force_H_more}).")
+        print(f"Forces on hydrogen atoms will be weighted more (w_force_H_more = {W_FORCE_H_MORE}).")
 
     atomic_symbols_traj, all_stresses = read_xyz_trajectory(args.file_xyzf)
 
@@ -133,7 +132,7 @@ def main() -> None:
                 f_label.write(label_str * 3)
 
                 if args.more_force_H and symbol == "H":
-                    weight_str = f"{args.w_force_H_more:12.2f} \n"
+                    weight_str = f"{W_FORCE_H_MORE:12.2f} \n"
                 else:
                     weight_str = "1.0\n"
                 f_weight.write(weight_str * 3)
@@ -164,4 +163,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
