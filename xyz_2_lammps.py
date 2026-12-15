@@ -10,7 +10,6 @@ parser = argparse.ArgumentParser(description='xyz_2_lammps for SHOCK')
 # Arguments supported by the code.
 parser.add_argument("--file_xyz",                         default='file.xyz',                 help='file_XYZ format xyz')
 parser.add_argument('--atom_type', nargs='+')
-parser.add_argument('--atom_mass', nargs='+', type=float)
 parser.add_argument("--cell_type",                        default='cell_3',                   help='cell_3, cell_9, NON_ORTHO')
 parser.add_argument("--use_molecule_id",      type=int,   default=1,                          help='0, 1 (default 1 yes for ChIMES)')
 parser.add_argument("--triclinic_cell",                   default=False, action="store_true", help="option for triclinic cell")
@@ -18,7 +17,6 @@ parser.add_argument("--triclinic_cell",                   default=False, action=
 args        = parser.parse_args()
 file_xyz        = args.file_xyz
 atom_type       = args.atom_type
-atom_mass       = args.atom_mass
 cell_type       = args.cell_type
 use_molecule_id = args.use_molecule_id
 triclinic_cell  = args.triclinic_cell
@@ -35,8 +33,9 @@ syms, counts_syms = np.unique(atomList, return_counts=True)
 ntype = len(syms)
 
 atom_type = np.array(atom_type)
-
 atom_type_used = atom_type
+from ase.data import atomic_masses, atomic_numbers
+atom_mass = np.array([atomic_masses[atomic_numbers[el]] for el in atom_type])
 atom_mass_used = atom_mass
 ntype = len(atom_type)
 
