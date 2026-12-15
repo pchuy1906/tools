@@ -2,9 +2,8 @@ import argparse
 from pathlib import Path
 import sys
 import numpy as np
-
-W_FORCE_H_MORE = 5.0
-
+from itertools import chain
+from ase.data import atomic_masses, atomic_numbers
 
 def parse_arguments() -> argparse.Namespace:
     """Parse command-line arguments."""
@@ -15,9 +14,10 @@ def parse_arguments() -> argparse.Namespace:
     parser.add_argument("--nCondensed", type=int, default=10, help="Number of condensed phase frames.")
     parser.add_argument("--wE", type=float, default=200.0, help="Base energy weight.")
     parser.add_argument("--wS", type=float, default=500.0, help="Base stress weight.")
-    parser.add_argument("--wE_more", type=float, default=5.0, help="Extra weight multiplier for selected energy frames.")
-    parser.add_argument("--file_id_more_weight", type=Path, default=Path("aaa.dat"), help="File containing frame IDs for extra energy weight.")
-    parser.add_argument("--more_force_H", action="store_true", help="Apply extra weight (5.0) to forces on hydrogen atoms.")
+    parser.add_argument("--wE_extra", type=float, default=5.0, help="Extra weight multiplier for selected energy frames.")
+    parser.add_argument("--file_id_wE_extra", type=Path, default=Path("aaa.dat"), help="File containing frame IDs for extra energy weight.")
+    parser.add_argument("--weight_force_based_on_mass", action="store_true", help="Weight forces based on atomic mass.")
+    parser.add_argument("--weight_stress_based_on_value", action="store_true", help="Apply exponential damping based on stress magnitude (default: True)")
     parser.add_argument("--file_xyzf", type=Path, default=Path("aaa.xyzf"), help="Input XYZF trajectory file.")
     return parser.parse_args()
 
@@ -63,9 +63,15 @@ def generate_molecule_name(atom_types: list[str], atom_counts: list[int]) -> str
     return "".join(f"{atype}{count}" for atype, count in zip(atom_types, atom_counts))
 
 
-def compute_stress_damping(stress_val: float, decay_const: float = 0.0069315) -> float:
+def compute_stress_damping(
+    stress_val: float,
+    decay_const: float = 0.0069315,
+    weight_stress_based_on_value: bool = True,
+) -> float:
     """Compute exponential damping factor for a stress component."""
-    return float(np.exp(-decay_const * abs(stress_val)))
+    if weight_stress_based_on_value:
+        return float(np.exp(-decay_const * abs(stress_val)))
+    return 1.0
 
 
 def load_extra_weight_ids(filepath: Path, weight_factor: float) -> set[int]:
@@ -82,15 +88,18 @@ def load_extra_weight_ids(filepath: Path, weight_factor: float) -> set[int]:
 def main() -> None:
     args = parse_arguments()
 
-    ids_more_weight = load_extra_weight_ids(args.file_id_more_weight, args.wE_more)
+    ids_more_weight = load_extra_weight_ids(args.file_id_wE_extra, args.wE_extra)
 
     if not args.file_xyzf.is_file():
         sys.exit(f"Error: Trajectory file '{args.file_xyzf}' does not exist.")
 
-    if args.more_force_H:
-        print(f"Forces on hydrogen atoms will be weighted more (w_force_H_more = {W_FORCE_H_MORE}).")
+    if args.weight_force_based_on_mass:
+        print(f"Forces on atoms will be weighted based on their masses.")
 
     atomic_symbols_traj, all_stresses = read_xyz_trajectory(args.file_xyzf)
+    unique_atomic_symbols = list(set(chain.from_iterable(atomic_symbols_traj)))
+
+    max_mass = max(atomic_masses[atomic_numbers[symbol]] for symbol in unique_atomic_symbols )
 
     log_file = Path("frames.all.log")
     label_out = Path("label.txt")
@@ -123,7 +132,7 @@ def main() -> None:
             n_atoms = sum(atom_counts)
             frame_symbols = atomic_symbols_traj[id_frame]
 
-            if args.more_force_H and n_atoms != len(frame_symbols):
+            if args.weight_force_based_on_mass and n_atoms != len(frame_symbols):
                 sys.exit(f"Error: Atom count mismatch in frame {id_frame} ({n_atoms} vs {len(frame_symbols)}).")
 
             # 1. Write Force Labels and Weights (3 components: x, y, z per atom)
@@ -131,8 +140,10 @@ def main() -> None:
                 label_str = f"force_{symbol}_{mole_name}\n"
                 f_label.write(label_str * 3)
 
-                if args.more_force_H and symbol == "H":
-                    weight_str = f"{W_FORCE_H_MORE:12.2f} \n"
+                if args.weight_force_based_on_mass:
+                    a_mass = atomic_masses[atomic_numbers[symbol]]
+                    W_FORCE = max_mass / a_mass
+                    weight_str = f"{W_FORCE:12.2f} \n"
                 else:
                     weight_str = "1.0\n"
                 f_weight.write(weight_str * 3)
@@ -150,11 +161,11 @@ def main() -> None:
 
                 for s_label, s_val in zip(stress_labels, stress_components):
                     f_label.write(f"{s_label}\n")
-                    weighted_s = args.wS * compute_stress_damping(s_val)
+                    weighted_s = args.wS * compute_stress_damping(s_val, 0.0069315, args.weight_stress_based_on_value)
                     f_weight.write(f"{weighted_s:15.6f} \n")
 
             # 3. Write Energy Labels and Weights (3 identical entries per frame)
-            energy_multiplier = args.wE_more if id_frame in ids_more_weight else 1.0
+            energy_multiplier = args.wE_extra if id_frame in ids_more_weight else 1.0
             final_energy_weight = (energy_multiplier * args.wE) / float(n_atoms)
 
             f_label.write(f"energy_{mole_name}\n" * 3)

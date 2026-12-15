@@ -32,15 +32,20 @@ if "tuolumne" in machine:
     num_nodes = 5
     cpus_per_task = 96
     max_allow_nodes = 20
+
 elif "dane" in machine:
-    exe_vasp = "/usr/gapps/emc-vasp/vasp.6.3.0_vtst/bin/vasp_gam"
-    exe_lmp = ("/p/lustre1/pham20/codes/LAMMPS/lammps-4Feb2025/"
-               "build_chp_2026_01_25/lmp_mpi")
+    exe_vasp = "/usr/gapps/emc-vasp/vasp.6.3.0_vtst/bin/vasp_ncl"
+    exe_lmp = "/usr/workspace/pham20/codes/dane/ChIMES_2026_03/chimes_calculator/etc/lmp/exe/lmp_mpi_chimes"
     workflow_type = "SLURM"
-    bank = "pbronze"
-    num_nodes = 2
     cpus_per_task = 112
-    max_allow_nodes = 8
+
+    bank = "impact"
+    queue = "pbatch"
+    stime = "04:00:00"
+
+    num_nodes = 8
+    max_allow_nodes = 800
+
 elif "rzwhippet" in machine:
     exe_vasp = exe_vasp_0
     exe_lmp = ("/usr/workspace/pham20/codes/rzwhippet/chimes_calculator_2026_04_17/"
@@ -297,11 +302,7 @@ module load mkl
 nnodes={num_nodes}
 nMPI={nmpi}
 
-#mv INCAR_PBE INCAR
-#srun -N $nnodes -n $nMPI {exe_vasp} > out_PBE
-
-mv INCAR_SCAN INCAR
-srun -N $nnodes -n $nMPI {exe_vasp} > out_SCAN
+srun -N $nnodes -n $nMPI {exe_vasp} > out_VASP
 
 touch job_done_vasp"""
     else:
@@ -321,11 +322,7 @@ nMPI={nmpi}
 
 for fold in $(ls -1vd VASP_*) ; do
     cd $fold
-        mv INCAR_PBE INCAR
-        srun -N $nnodes -n $nMPI {exe_vasp} > out_PBE
-        
-        mv INCAR_SCAN INCAR
-        srun -N $nnodes -n $nMPI {exe_vasp} > out_SCAN
+        srun -N $nnodes -n $nMPI {exe_vasp} > out_VASP
     cd ../
 done
 
@@ -926,8 +923,8 @@ def get_p_t(folder):
     elif "temp" in folder:
         t = folder.split('_')[-1]
         p = 0.0
-    elif "vcopt" in folder or "opt" in folder or "avc" in folder or "minimize" in folder or "min_vc" in folder:
-        p = folder.split('_')[-2]
+    elif "vcopt" in folder or "minimize" in folder:
+        p = folder.split('_')[1]
         t = 0.0
     else:
         raise ValueError(f"Unexpected folder format: '{folder}'")

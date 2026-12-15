@@ -10,5 +10,20 @@ fi
 file="$1"
 fJOBID="$2"
 
-JOBID=`tail -1 ${fJOBID} | awk '{print $4}'` ; scancel  $JOBID ; sed -i 's/pbatch/pdebug/g' $file ; sbatch  $file  &> $fJOBID
-#JOBID=`tail -1 ${fJOBID} | awk '{print $1}'` ; scancel  $JOBID ; sed -i 's/pbatch/pdebug/g' $file ; sbatch  $file  &> $fJOBID
+last_line=$(tail -n 1 "${fJOBID}")
+col1=$(awk '{print $1}' <<< "${last_line}")
+col4=$(awk '{print $4}' <<< "${last_line}")
+
+if [[ "${col1}" =~ ^[0-9]+$ ]]; then
+    JOBID="${col1}"
+elif [[ "${col4}" =~ ^[0-9]+$ ]]; then
+    JOBID="${col4}"
+else
+    echo "Error: Could not parse JOBID from ${fJOBID}" >&2
+    exit 1
+fi
+
+scancel  $JOBID 
+sed -i 's/pbatch/pdebug/g' $file 
+sed -i 's/^#SBATCH -t.*/#SBATCH -t 01:00:00/' $file
+sbatch  $file  &> $fJOBID
