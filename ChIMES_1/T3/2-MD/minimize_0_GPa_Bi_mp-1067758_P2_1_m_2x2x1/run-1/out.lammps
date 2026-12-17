@@ -1,0 +1,2320 @@
+LAMMPS (29 Oct 2020)
+Reading data file ...
+  triclinic box = (0.0000000 0.0000000 0.0000000) to (9.2265880 9.1551420 6.6422180) with tilt (0.0000000 -1.5120120 0.0000000)
+  4 by 7 by 4 MPI processor grid
+  reading atoms ...
+  16 atoms
+  read_data CPU = 0.010 seconds
+chimesFF: 
+chimesFF: 01000011011010001001001010011010100010101010011 0100010101101110110011101101001011011101100101	 
+chimesFF: 
+chimesFF: 	   _____  _		 _____	__	__	______	 _____	 ______		   _			  
+chimesFF: 	  / ____|| |	|_	 _||  \/  ||  ____| / ____| |	____|		   (_)			  
+chimesFF: 	 | |	 | |__	  | |  | \	 / || |__	| (___	 | |__	  _ __	  __ _	_  _ __	   ___	  
+chimesFF: 	 | |	 | '_ \   | |	| |\/| ||	__|	  \___ \	|  __|	| '_ \	 / _` || || '_ \  / _ \ 
+chimesFF: 	 | |____ | | | | _| |_ | |	| || |____	____) | | |____ | | | || (_| || || | | ||  __/	  
+chimesFF: 	  \_____||_| |_||_____||_|	 |_||______||_____/	 |______||_| |_| \__, ||_||_| |_| \___|	  
+chimesFF: 									 __/ |			  
+chimesFF: 									|___/			  
+chimesFF: 
+chimesFF: 			  Copyright (C) 2020 R.K. Lindsey, L.E. Fried, N. Goldman			  
+chimesFF: 
+chimesFF: 01000011011010001001001010011010100010101010011 0100010101101110110011101101001011011101100101	  
+chimesFF: 
+
+************************* WARNING (pair_style chimesFF) ************************
+Assuming n-body interactions have longer cutoffs than all (n+1)-body interactions
+************************* WARNING (pair_style chimesFF) ************************
+
+chimesFF: Reading parameters from file: ../../../1-fit/ChIMES_params.txt
+chimesFF: Using respective 2, 3, and 4-body orders of: 12 8 3
+chimesFF: Note: Ignoring polynomial domain; assuming [-1,1]
+chimesFF: Will consider 3 atom types:
+chimesFF: 	0 Bi
+chimesFF: 	1 Ni
+chimesFF: 	2 U
+chimesFF: Will consider 6 atom pair types
+chimesFF: Detected version 2 pair specification (no S_DELTA)
+chimesFF: 	0 Bi Bi
+chimesFF: 	1 Ni Ni
+chimesFF: 	2 U U
+chimesFF: 	3 Bi Ni
+chimesFF: 	4 Bi U
+chimesFF: 	5 Ni U
+chimesFF: Read the following pair type information:
+chimesFF: 	Bi Bi r_cut_in: 2.50300 r_cut_out: 6.00000 MORSE 2.96000
+chimesFF: 	Ni Ni r_cut_in: 2.07200 r_cut_out: 6.00000 MORSE 2.48000
+chimesFF: 	U U r_cut_in: 2.33000 r_cut_out: 6.00000 MORSE 3.92000
+chimesFF: 	Bi Ni r_cut_in: 2.39300 r_cut_out: 6.00000 MORSE 2.72000
+chimesFF: 	Bi U r_cut_in: 3.01800 r_cut_out: 6.00000 MORSE 3.44000
+chimesFF: 	Ni U r_cut_in: 2.61200 r_cut_out: 6.00000 MORSE 3.20000
+chimesFF: Will use cutoff style TERSOFF
+ 0.95000
+chimesFF: Will use penalty distance: 0.30000
+chimesFF: Will use penalty scaling: 100000.00000
+chimesFF: Will use single atom energy offsets: 
+chimesFF: 	1 Bi -70.04253
+chimesFF: 	2 Ni -112.04395
+chimesFF: 	3 U -206.43469
+chimesFF: Read 2B parameters for pair: 0 Bi Bi
+chimesFF: 	0 -67.28139
+chimesFF: 	1 29.88717
+chimesFF: 	2 -42.19967
+chimesFF: 	3 17.83768
+chimesFF: 	4 -30.33714
+chimesFF: 	5 13.32537
+chimesFF: 	6 -16.76301
+chimesFF: 	7 6.41944
+chimesFF: 	8 -9.02877
+chimesFF: 	9 2.34984
+chimesFF: 	10 -2.13510
+chimesFF: 	11 -1.30146
+chimesFF: Read 2B parameters for pair: 1 Ni Ni
+chimesFF: 	0 13.21853
+chimesFF: 	1 -10.70671
+chimesFF: 	2 8.64319
+chimesFF: 	3 -4.03203
+chimesFF: 	4 3.11218
+chimesFF: 	5 -3.47758
+chimesFF: 	6 5.86601
+chimesFF: 	7 -4.19742
+chimesFF: 	8 -0.07953
+chimesFF: 	9 -0.21676
+chimesFF: 	10 0.59312
+chimesFF: 	11 -0.14901
+chimesFF: Read 2B parameters for pair: 2 U U
+chimesFF: 	0 71.51846
+chimesFF: 	1 59.78105
+chimesFF: 	2 86.91844
+chimesFF: 	3 23.27740
+chimesFF: 	4 53.60883
+chimesFF: 	5 11.94216
+chimesFF: 	6 20.24895
+chimesFF: 	7 -1.40662
+chimesFF: 	8 10.34732
+chimesFF: 	9 -1.49559
+chimesFF: 	10 0.74903
+chimesFF: 	11 1.22149
+chimesFF: Read 2B parameters for pair: 3 Bi Ni
+chimesFF: 	0 -93.60110
+chimesFF: 	1 0.00000
+chimesFF: 	2 -58.43751
+chimesFF: 	3 -15.79041
+chimesFF: 	4 -45.27527
+chimesFF: 	5 0.55782
+chimesFF: 	6 -11.95064
+chimesFF: 	7 -6.63884
+chimesFF: 	8 -12.43049
+chimesFF: 	9 9.66356
+chimesFF: 	10 -2.89392
+chimesFF: 	11 0.53261
+chimesFF: Read 2B parameters for pair: 4 Bi U
+chimesFF: 	0 0.00000
+chimesFF: 	1 -54.36274
+chimesFF: 	2 0.00000
+chimesFF: 	3 59.26125
+chimesFF: 	4 -12.33629
+chimesFF: 	5 0.00000
+chimesFF: 	6 -29.75046
+chimesFF: 	7 42.19238
+chimesFF: 	8 -18.38447
+chimesFF: 	9 1.49080
+chimesFF: 	10 1.28782
+chimesFF: 	11 0.52474
+chimesFF: Read 2B parameters for pair: 5 Ni U
+chimesFF: 	0 0.00000
+chimesFF: 	1 21.68704
+chimesFF: 	2 0.00000
+chimesFF: 	3 14.91381
+chimesFF: 	4 0.00000
+chimesFF: 	5 24.39974
+chimesFF: 	6 -2.12163
+chimesFF: 	7 -1.22844
+chimesFF: 	8 1.07300
+chimesFF: 	9 3.75528
+chimesFF: 	10 3.43778
+chimesFF: 	11 -2.19909
+chimesFF: Built the following 2-body pair "slow" map:
+chimesFF: 	0 BiBi(i: 0)
+chimesFF: 	3 BiNi(i: 1)
+chimesFF: 	4 BiU(i: 2)
+chimesFF: 	3 NiBi(i: 3)
+chimesFF: 	1 NiNi(i: 4)
+chimesFF: 	5 NiU(i: 5)
+chimesFF: 	4 UBi(i: 6)
+chimesFF: 	5 UNi(i: 7)
+chimesFF: 	2 UU(i: 8)
+chimesFF: Built the following 2-body pair "fast" map:
+chimesFF: 	BiBi: 0 0
+chimesFF: 	BiNi: 1 3
+chimesFF: 	BiU: 2 4
+chimesFF: 	NiBi: 3 3
+chimesFF: 	NiNi: 4 1
+chimesFF: 	NiU: 5 5
+chimesFF: 	UBi: 6 4
+chimesFF: 	UNi: 7 5
+chimesFF: 	UU: 8 2
+chimesFF: Read 3B parameters for triplet: 0 Bi Bi Bi
+chimesFF: 	0 1 1 16814.98852
+chimesFF: 	1 0 1 16814.98852
+chimesFF: 	1 1 0 16814.98852
+chimesFF: 	0 1 2 3063.70264
+chimesFF: 	1 0 2 3063.70264
+chimesFF: 	0 2 1 3063.70264
+chimesFF: 	2 0 1 3063.70264
+chimesFF: 	1 2 0 3063.70264
+chimesFF: 	2 1 0 3063.70264
+chimesFF: 	0 1 4 -7432.34372
+chimesFF: 	1 0 4 -7432.34372
+chimesFF: 	0 4 1 -7432.34372
+chimesFF: 	4 0 1 -7432.34372
+chimesFF: 	1 4 0 -7432.34372
+chimesFF: 	4 1 0 -7432.34372
+chimesFF: 	0 1 5 4114.52801
+chimesFF: 	1 0 5 4114.52801
+chimesFF: 	0 5 1 4114.52801
+chimesFF: 	5 0 1 4114.52801
+chimesFF: 	1 5 0 4114.52801
+chimesFF: 	5 1 0 4114.52801
+chimesFF: 	0 1 6 -434.85665
+chimesFF: 	1 0 6 -434.85665
+chimesFF: 	0 6 1 -434.85665
+chimesFF: 	6 0 1 -434.85665
+chimesFF: 	1 6 0 -434.85665
+chimesFF: 	6 1 0 -434.85665
+chimesFF: 	0 1 7 4829.28413
+chimesFF: 	1 0 7 4829.28413
+chimesFF: 	0 7 1 4829.28413
+chimesFF: 	7 0 1 4829.28413
+chimesFF: 	1 7 0 4829.28413
+chimesFF: 	7 1 0 4829.28413
+chimesFF: 	0 2 2 748.83692
+chimesFF: 	2 0 2 748.83692
+chimesFF: 	2 2 0 748.83692
+chimesFF: 	0 2 3 262.76775
+chimesFF: 	2 0 3 262.76775
+chimesFF: 	0 3 2 262.76775
+chimesFF: 	3 0 2 262.76775
+chimesFF: 	2 3 0 262.76775
+chimesFF: 	3 2 0 262.76775
+chimesFF: 	0 2 4 368.81652
+chimesFF: 	2 0 4 368.81652
+chimesFF: 	0 4 2 368.81652
+chimesFF: 	4 0 2 368.81652
+chimesFF: 	2 4 0 368.81652
+chimesFF: 	4 2 0 368.81652
+chimesFF: 	0 2 5 799.59067
+chimesFF: 	2 0 5 799.59067
+chimesFF: 	0 5 2 799.59067
+chimesFF: 	5 0 2 799.59067
+chimesFF: 	2 5 0 799.59067
+chimesFF: 	5 2 0 799.59067
+chimesFF: 	0 2 6 -68.29225
+chimesFF: 	2 0 6 -68.29225
+chimesFF: 	0 6 2 -68.29225
+chimesFF: 	6 0 2 -68.29225
+chimesFF: 	2 6 0 -68.29225
+chimesFF: 	6 2 0 -68.29225
+chimesFF: 	0 2 7 217.02819
+chimesFF: 	2 0 7 217.02819
+chimesFF: 	0 7 2 217.02819
+chimesFF: 	7 0 2 217.02819
+chimesFF: 	2 7 0 217.02819
+chimesFF: 	7 2 0 217.02819
+chimesFF: 	0 3 3 -9415.66952
+chimesFF: 	3 0 3 -9415.66952
+chimesFF: 	3 3 0 -9415.66952
+chimesFF: 	0 3 4 -6036.82908
+chimesFF: 	3 0 4 -6036.82908
+chimesFF: 	0 4 3 -6036.82908
+chimesFF: 	4 0 3 -6036.82908
+chimesFF: 	3 4 0 -6036.82908
+chimesFF: 	4 3 0 -6036.82908
+chimesFF: 	0 3 6 90.27987
+chimesFF: 	3 0 6 90.27987
+chimesFF: 	0 6 3 90.27987
+chimesFF: 	6 0 3 90.27987
+chimesFF: 	3 6 0 90.27987
+chimesFF: 	6 3 0 90.27987
+chimesFF: 	0 3 7 913.82375
+chimesFF: 	3 0 7 913.82375
+chimesFF: 	0 7 3 913.82375
+chimesFF: 	7 0 3 913.82375
+chimesFF: 	3 7 0 913.82375
+chimesFF: 	7 3 0 913.82375
+chimesFF: 	0 4 4 3207.16812
+chimesFF: 	4 0 4 3207.16812
+chimesFF: 	4 4 0 3207.16812
+chimesFF: 	0 4 5 -979.25664
+chimesFF: 	4 0 5 -979.25664
+chimesFF: 	0 5 4 -979.25664
+chimesFF: 	5 0 4 -979.25664
+chimesFF: 	4 5 0 -979.25664
+chimesFF: 	5 4 0 -979.25664
+chimesFF: 	0 4 6 1851.63987
+chimesFF: 	4 0 6 1851.63987
+chimesFF: 	0 6 4 1851.63987
+chimesFF: 	6 0 4 1851.63987
+chimesFF: 	4 6 0 1851.63987
+chimesFF: 	6 4 0 1851.63987
+chimesFF: 	0 4 7 -278.67146
+chimesFF: 	4 0 7 -278.67146
+chimesFF: 	0 7 4 -278.67146
+chimesFF: 	7 0 4 -278.67146
+chimesFF: 	4 7 0 -278.67146
+chimesFF: 	7 4 0 -278.67146
+chimesFF: 	0 5 5 3503.66328
+chimesFF: 	5 0 5 3503.66328
+chimesFF: 	5 5 0 3503.66328
+chimesFF: 	0 5 6 1641.18217
+chimesFF: 	5 0 6 1641.18217
+chimesFF: 	0 6 5 1641.18217
+chimesFF: 	6 0 5 1641.18217
+chimesFF: 	5 6 0 1641.18217
+chimesFF: 	6 5 0 1641.18217
+chimesFF: 	0 5 7 -150.49708
+chimesFF: 	5 0 7 -150.49708
+chimesFF: 	0 7 5 -150.49708
+chimesFF: 	7 0 5 -150.49708
+chimesFF: 	5 7 0 -150.49708
+chimesFF: 	7 5 0 -150.49708
+chimesFF: 	0 6 6 1086.93029
+chimesFF: 	6 0 6 1086.93029
+chimesFF: 	6 6 0 1086.93029
+chimesFF: 	0 6 7 964.92130
+chimesFF: 	6 0 7 964.92130
+chimesFF: 	0 7 6 964.92130
+chimesFF: 	7 0 6 964.92130
+chimesFF: 	6 7 0 964.92130
+chimesFF: 	7 6 0 964.92130
+chimesFF: 	0 7 7 -1137.22836
+chimesFF: 	7 0 7 -1137.22836
+chimesFF: 	7 7 0 -1137.22836
+chimesFF: 	1 1 5 -6090.28109
+chimesFF: 	1 5 1 -6090.28109
+chimesFF: 	5 1 1 -6090.28109
+chimesFF: 	1 1 6 -14726.77450
+chimesFF: 	1 6 1 -14726.77450
+chimesFF: 	6 1 1 -14726.77450
+chimesFF: 	1 1 7 2577.36325
+chimesFF: 	1 7 1 2577.36325
+chimesFF: 	7 1 1 2577.36325
+chimesFF: 	1 2 2 10727.02687
+chimesFF: 	2 1 2 10727.02687
+chimesFF: 	2 2 1 10727.02687
+chimesFF: 	1 2 3 -19420.95323
+chimesFF: 	2 1 3 -19420.95323
+chimesFF: 	1 3 2 -19420.95323
+chimesFF: 	3 1 2 -19420.95323
+chimesFF: 	2 3 1 -19420.95323
+chimesFF: 	3 2 1 -19420.95323
+chimesFF: 	1 2 6 6650.89766
+chimesFF: 	2 1 6 6650.89766
+chimesFF: 	1 6 2 6650.89766
+chimesFF: 	6 1 2 6650.89766
+chimesFF: 	2 6 1 6650.89766
+chimesFF: 	6 2 1 6650.89766
+chimesFF: 	1 2 7 7571.87186
+chimesFF: 	2 1 7 7571.87186
+chimesFF: 	1 7 2 7571.87186
+chimesFF: 	7 1 2 7571.87186
+chimesFF: 	2 7 1 7571.87186
+chimesFF: 	7 2 1 7571.87186
+chimesFF: 	1 3 3 2648.11835
+chimesFF: 	3 1 3 2648.11835
+chimesFF: 	3 3 1 2648.11835
+chimesFF: 	1 3 4 -4956.93231
+chimesFF: 	3 1 4 -4956.93231
+chimesFF: 	1 4 3 -4956.93231
+chimesFF: 	4 1 3 -4956.93231
+chimesFF: 	3 4 1 -4956.93231
+chimesFF: 	4 3 1 -4956.93231
+chimesFF: 	1 3 5 1668.96123
+chimesFF: 	3 1 5 1668.96123
+chimesFF: 	1 5 3 1668.96123
+chimesFF: 	5 1 3 1668.96123
+chimesFF: 	3 5 1 1668.96123
+chimesFF: 	5 3 1 1668.96123
+chimesFF: 	1 3 6 -9201.71365
+chimesFF: 	3 1 6 -9201.71365
+chimesFF: 	1 6 3 -9201.71365
+chimesFF: 	6 1 3 -9201.71365
+chimesFF: 	3 6 1 -9201.71365
+chimesFF: 	6 3 1 -9201.71365
+chimesFF: 	1 4 4 12951.31320
+chimesFF: 	4 1 4 12951.31320
+chimesFF: 	4 4 1 12951.31320
+chimesFF: 	1 4 5 10861.50002
+chimesFF: 	4 1 5 10861.50002
+chimesFF: 	1 5 4 10861.50002
+chimesFF: 	5 1 4 10861.50002
+chimesFF: 	4 5 1 10861.50002
+chimesFF: 	5 4 1 10861.50002
+chimesFF: 	1 4 6 11759.71400
+chimesFF: 	4 1 6 11759.71400
+chimesFF: 	1 6 4 11759.71400
+chimesFF: 	6 1 4 11759.71400
+chimesFF: 	4 6 1 11759.71400
+chimesFF: 	6 4 1 11759.71400
+chimesFF: 	1 4 7 7641.53560
+chimesFF: 	4 1 7 7641.53560
+chimesFF: 	1 7 4 7641.53560
+chimesFF: 	7 1 4 7641.53560
+chimesFF: 	4 7 1 7641.53560
+chimesFF: 	7 4 1 7641.53560
+chimesFF: 	1 5 5 6274.17906
+chimesFF: 	5 1 5 6274.17906
+chimesFF: 	5 5 1 6274.17906
+chimesFF: 	1 5 6 2528.20928
+chimesFF: 	5 1 6 2528.20928
+chimesFF: 	1 6 5 2528.20928
+chimesFF: 	6 1 5 2528.20928
+chimesFF: 	5 6 1 2528.20928
+chimesFF: 	6 5 1 2528.20928
+chimesFF: 	1 5 7 343.03468
+chimesFF: 	5 1 7 343.03468
+chimesFF: 	1 7 5 343.03468
+chimesFF: 	7 1 5 343.03468
+chimesFF: 	5 7 1 343.03468
+chimesFF: 	7 5 1 343.03468
+chimesFF: 	1 6 6 6815.67197
+chimesFF: 	6 1 6 6815.67197
+chimesFF: 	6 6 1 6815.67197
+chimesFF: 	1 6 7 2458.25962
+chimesFF: 	6 1 7 2458.25962
+chimesFF: 	1 7 6 2458.25962
+chimesFF: 	7 1 6 2458.25962
+chimesFF: 	6 7 1 2458.25962
+chimesFF: 	7 6 1 2458.25962
+chimesFF: 	1 7 7 -790.45789
+chimesFF: 	7 1 7 -790.45789
+chimesFF: 	7 7 1 -790.45789
+chimesFF: 	2 2 2 855.27093
+chimesFF: 	2 2 4 -1370.12137
+chimesFF: 	2 4 2 -1370.12137
+chimesFF: 	4 2 2 -1370.12137
+chimesFF: 	2 2 5 1573.51558
+chimesFF: 	2 5 2 1573.51558
+chimesFF: 	5 2 2 1573.51558
+chimesFF: 	2 2 6 -1532.18046
+chimesFF: 	2 6 2 -1532.18046
+chimesFF: 	6 2 2 -1532.18046
+chimesFF: 	2 2 7 712.55367
+chimesFF: 	2 7 2 712.55367
+chimesFF: 	7 2 2 712.55367
+chimesFF: 	2 3 3 -32960.53034
+chimesFF: 	3 2 3 -32960.53034
+chimesFF: 	3 3 2 -32960.53034
+chimesFF: 	2 3 4 -6085.94194
+chimesFF: 	3 2 4 -6085.94194
+chimesFF: 	2 4 3 -6085.94194
+chimesFF: 	4 2 3 -6085.94194
+chimesFF: 	3 4 2 -6085.94194
+chimesFF: 	4 3 2 -6085.94194
+chimesFF: 	2 3 5 -8632.26382
+chimesFF: 	3 2 5 -8632.26382
+chimesFF: 	2 5 3 -8632.26382
+chimesFF: 	5 2 3 -8632.26382
+chimesFF: 	3 5 2 -8632.26382
+chimesFF: 	5 3 2 -8632.26382
+chimesFF: 	2 3 6 3506.29883
+chimesFF: 	3 2 6 3506.29883
+chimesFF: 	2 6 3 3506.29883
+chimesFF: 	6 2 3 3506.29883
+chimesFF: 	3 6 2 3506.29883
+chimesFF: 	6 3 2 3506.29883
+chimesFF: 	2 3 7 255.54837
+chimesFF: 	3 2 7 255.54837
+chimesFF: 	2 7 3 255.54837
+chimesFF: 	7 2 3 255.54837
+chimesFF: 	3 7 2 255.54837
+chimesFF: 	7 3 2 255.54837
+chimesFF: 	2 4 4 978.77883
+chimesFF: 	4 2 4 978.77883
+chimesFF: 	4 4 2 978.77883
+chimesFF: 	2 4 5 -822.65922
+chimesFF: 	4 2 5 -822.65922
+chimesFF: 	2 5 4 -822.65922
+chimesFF: 	5 2 4 -822.65922
+chimesFF: 	4 5 2 -822.65922
+chimesFF: 	5 4 2 -822.65922
+chimesFF: 	2 4 6 590.05192
+chimesFF: 	4 2 6 590.05192
+chimesFF: 	2 6 4 590.05192
+chimesFF: 	6 2 4 590.05192
+chimesFF: 	4 6 2 590.05192
+chimesFF: 	6 4 2 590.05192
+chimesFF: 	2 5 6 3793.12736
+chimesFF: 	5 2 6 3793.12736
+chimesFF: 	2 6 5 3793.12736
+chimesFF: 	6 2 5 3793.12736
+chimesFF: 	5 6 2 3793.12736
+chimesFF: 	6 5 2 3793.12736
+chimesFF: 	2 5 7 -1411.19979
+chimesFF: 	5 2 7 -1411.19979
+chimesFF: 	2 7 5 -1411.19979
+chimesFF: 	7 2 5 -1411.19979
+chimesFF: 	5 7 2 -1411.19979
+chimesFF: 	7 5 2 -1411.19979
+chimesFF: 	2 6 6 499.22287
+chimesFF: 	6 2 6 499.22287
+chimesFF: 	6 6 2 499.22287
+chimesFF: 	2 6 7 2025.35115
+chimesFF: 	6 2 7 2025.35115
+chimesFF: 	2 7 6 2025.35115
+chimesFF: 	7 2 6 2025.35115
+chimesFF: 	6 7 2 2025.35115
+chimesFF: 	7 6 2 2025.35115
+chimesFF: 	2 7 7 -2153.53576
+chimesFF: 	7 2 7 -2153.53576
+chimesFF: 	7 7 2 -2153.53576
+chimesFF: 	3 3 4 -15272.55054
+chimesFF: 	3 4 3 -15272.55054
+chimesFF: 	4 3 3 -15272.55054
+chimesFF: 	3 3 5 -562.23425
+chimesFF: 	3 5 3 -562.23425
+chimesFF: 	5 3 3 -562.23425
+chimesFF: 	3 3 6 -9324.83439
+chimesFF: 	3 6 3 -9324.83439
+chimesFF: 	6 3 3 -9324.83439
+chimesFF: 	3 3 7 -3456.84253
+chimesFF: 	3 7 3 -3456.84253
+chimesFF: 	7 3 3 -3456.84253
+chimesFF: 	3 4 4 1055.66394
+chimesFF: 	4 3 4 1055.66394
+chimesFF: 	4 4 3 1055.66394
+chimesFF: 	3 4 5 -851.57301
+chimesFF: 	4 3 5 -851.57301
+chimesFF: 	3 5 4 -851.57301
+chimesFF: 	5 3 4 -851.57301
+chimesFF: 	4 5 3 -851.57301
+chimesFF: 	5 4 3 -851.57301
+chimesFF: 	3 4 6 5309.42916
+chimesFF: 	4 3 6 5309.42916
+chimesFF: 	3 6 4 5309.42916
+chimesFF: 	6 3 4 5309.42916
+chimesFF: 	4 6 3 5309.42916
+chimesFF: 	6 4 3 5309.42916
+chimesFF: 	3 4 7 1540.65426
+chimesFF: 	4 3 7 1540.65426
+chimesFF: 	3 7 4 1540.65426
+chimesFF: 	7 3 4 1540.65426
+chimesFF: 	4 7 3 1540.65426
+chimesFF: 	7 4 3 1540.65426
+chimesFF: 	3 5 5 22.90230
+chimesFF: 	5 3 5 22.90230
+chimesFF: 	5 5 3 22.90230
+chimesFF: 	3 5 6 -1206.78247
+chimesFF: 	5 3 6 -1206.78247
+chimesFF: 	3 6 5 -1206.78247
+chimesFF: 	6 3 5 -1206.78247
+chimesFF: 	5 6 3 -1206.78247
+chimesFF: 	6 5 3 -1206.78247
+chimesFF: 	3 5 7 -2821.83179
+chimesFF: 	5 3 7 -2821.83179
+chimesFF: 	3 7 5 -2821.83179
+chimesFF: 	7 3 5 -2821.83179
+chimesFF: 	5 7 3 -2821.83179
+chimesFF: 	7 5 3 -2821.83179
+chimesFF: 	3 6 6 3369.37086
+chimesFF: 	6 3 6 3369.37086
+chimesFF: 	6 6 3 3369.37086
+chimesFF: 	3 6 7 479.40708
+chimesFF: 	6 3 7 479.40708
+chimesFF: 	3 7 6 479.40708
+chimesFF: 	7 3 6 479.40708
+chimesFF: 	6 7 3 479.40708
+chimesFF: 	7 6 3 479.40708
+chimesFF: 	3 7 7 -1887.87153
+chimesFF: 	7 3 7 -1887.87153
+chimesFF: 	7 7 3 -1887.87153
+chimesFF: 	4 4 5 -93.12302
+chimesFF: 	4 5 4 -93.12302
+chimesFF: 	5 4 4 -93.12302
+chimesFF: 	4 4 6 -215.82304
+chimesFF: 	4 6 4 -215.82304
+chimesFF: 	6 4 4 -215.82304
+chimesFF: 	4 4 7 201.98701
+chimesFF: 	4 7 4 201.98701
+chimesFF: 	7 4 4 201.98701
+chimesFF: 	4 5 5 702.56291
+chimesFF: 	5 4 5 702.56291
+chimesFF: 	5 5 4 702.56291
+chimesFF: 	4 5 6 2480.36888
+chimesFF: 	5 4 6 2480.36888
+chimesFF: 	4 6 5 2480.36888
+chimesFF: 	6 4 5 2480.36888
+chimesFF: 	5 6 4 2480.36888
+chimesFF: 	6 5 4 2480.36888
+chimesFF: 	4 5 7 -713.34016
+chimesFF: 	5 4 7 -713.34016
+chimesFF: 	4 7 5 -713.34016
+chimesFF: 	7 4 5 -713.34016
+chimesFF: 	5 7 4 -713.34016
+chimesFF: 	7 5 4 -713.34016
+chimesFF: 	4 6 6 -151.69604
+chimesFF: 	6 4 6 -151.69604
+chimesFF: 	6 6 4 -151.69604
+chimesFF: 	4 6 7 1299.33905
+chimesFF: 	6 4 7 1299.33905
+chimesFF: 	4 7 6 1299.33905
+chimesFF: 	7 4 6 1299.33905
+chimesFF: 	6 7 4 1299.33905
+chimesFF: 	7 6 4 1299.33905
+chimesFF: 	4 7 7 -1273.60085
+chimesFF: 	7 4 7 -1273.60085
+chimesFF: 	7 7 4 -1273.60085
+chimesFF: 	5 5 5 -2206.25539
+chimesFF: 	5 5 6 -210.10928
+chimesFF: 	5 6 5 -210.10928
+chimesFF: 	6 5 5 -210.10928
+chimesFF: 	5 5 7 -2959.05934
+chimesFF: 	5 7 5 -2959.05934
+chimesFF: 	7 5 5 -2959.05934
+chimesFF: 	5 6 6 1309.93071
+chimesFF: 	6 5 6 1309.93071
+chimesFF: 	6 6 5 1309.93071
+chimesFF: 	5 6 7 -272.67504
+chimesFF: 	6 5 7 -272.67504
+chimesFF: 	5 7 6 -272.67504
+chimesFF: 	7 5 6 -272.67504
+chimesFF: 	6 7 5 -272.67504
+chimesFF: 	7 6 5 -272.67504
+chimesFF: 	5 7 7 -1660.82115
+chimesFF: 	7 5 7 -1660.82115
+chimesFF: 	7 7 5 -1660.82115
+chimesFF: 	6 6 6 1.09515
+chimesFF: 	6 6 7 704.43569
+chimesFF: 	6 7 6 704.43569
+chimesFF: 	7 6 6 704.43569
+chimesFF: 	6 7 7 -388.82110
+chimesFF: 	7 6 7 -388.82110
+chimesFF: 	7 7 6 -388.82110
+chimesFF: 	7 7 7 -744.88709
+chimesFF: Read 3B parameters for triplet: 1 Bi Bi Ni
+chimesFF: 	0 1 3 -26.95169
+chimesFF: 	0 3 1 -26.95169
+chimesFF: 	0 1 5 11.76053
+chimesFF: 	0 5 1 11.76053
+chimesFF: 	0 2 4 -346.74662
+chimesFF: 	0 4 2 -346.74662
+chimesFF: 	0 2 5 74.19633
+chimesFF: 	0 5 2 74.19633
+chimesFF: 	0 2 6 348.50941
+chimesFF: 	0 6 2 348.50941
+chimesFF: 	0 3 6 -12.71657
+chimesFF: 	0 6 3 -12.71657
+chimesFF: 	0 3 7 -186.71403
+chimesFF: 	0 7 3 -186.71403
+chimesFF: 	0 4 4 -181.72058
+chimesFF: 	0 4 5 -117.52598
+chimesFF: 	0 5 4 -117.52598
+chimesFF: 	0 4 6 104.86010
+chimesFF: 	0 6 4 104.86010
+chimesFF: 	0 5 5 -35.56478
+chimesFF: 	0 5 6 111.14267
+chimesFF: 	0 6 5 111.14267
+chimesFF: 	0 5 7 76.12173
+chimesFF: 	0 7 5 76.12173
+chimesFF: 	0 7 7 -40.72097
+chimesFF: 	1 0 3 -492.45353
+chimesFF: 	1 3 0 -492.45353
+chimesFF: 	1 0 7 240.45195
+chimesFF: 	1 7 0 240.45195
+chimesFF: 	1 2 6 6.86905
+chimesFF: 	1 6 2 6.86905
+chimesFF: 	1 2 7 71.52073
+chimesFF: 	1 7 2 71.52073
+chimesFF: 	1 4 6 576.20388
+chimesFF: 	1 6 4 576.20388
+chimesFF: 	1 7 7 182.17955
+chimesFF: 	2 0 1 -66.75557
+chimesFF: 	2 1 0 -66.75557
+chimesFF: 	2 0 6 -133.66402
+chimesFF: 	2 6 0 -133.66402
+chimesFF: 	2 0 7 -9.33956
+chimesFF: 	2 7 0 -9.33956
+chimesFF: 	2 4 6 -111.50392
+chimesFF: 	2 6 4 -111.50392
+chimesFF: 	2 5 7 193.54697
+chimesFF: 	2 7 5 193.54697
+chimesFF: 	2 6 6 -95.17030
+chimesFF: 	2 6 7 -32.83267
+chimesFF: 	2 7 6 -32.83267
+chimesFF: 	3 0 1 101.96710
+chimesFF: 	3 1 0 101.96710
+chimesFF: 	3 0 4 -150.41168
+chimesFF: 	3 4 0 -150.41168
+chimesFF: 	3 1 4 -23.79373
+chimesFF: 	3 4 1 -23.79373
+chimesFF: 	3 1 6 -49.00424
+chimesFF: 	3 6 1 -49.00424
+chimesFF: 	3 2 5 -297.60478
+chimesFF: 	3 5 2 -297.60478
+chimesFF: 	3 2 6 -33.75442
+chimesFF: 	3 6 2 -33.75442
+chimesFF: 	3 3 4 2.23528
+chimesFF: 	3 4 3 2.23528
+chimesFF: 	3 4 7 -32.80365
+chimesFF: 	3 7 4 -32.80365
+chimesFF: 	3 5 7 -115.50916
+chimesFF: 	3 7 5 -115.50916
+chimesFF: 	4 0 3 77.70865
+chimesFF: 	4 3 0 77.70865
+chimesFF: 	4 0 4 -35.13660
+chimesFF: 	4 4 0 -35.13660
+chimesFF: 	4 1 7 56.30246
+chimesFF: 	4 7 1 56.30246
+chimesFF: 	4 2 3 163.84010
+chimesFF: 	4 3 2 163.84010
+chimesFF: 	4 2 4 126.44022
+chimesFF: 	4 4 2 126.44022
+chimesFF: 	4 2 6 -29.95278
+chimesFF: 	4 6 2 -29.95278
+chimesFF: 	4 3 5 79.52178
+chimesFF: 	4 5 3 79.52178
+chimesFF: 	4 3 7 264.57316
+chimesFF: 	4 7 3 264.57316
+chimesFF: 	4 4 7 -40.67825
+chimesFF: 	4 7 4 -40.67825
+chimesFF: 	4 5 5 -41.90548
+chimesFF: 	4 6 7 100.36575
+chimesFF: 	4 7 6 100.36575
+chimesFF: 	5 0 2 -258.63149
+chimesFF: 	5 2 0 -258.63149
+chimesFF: 	5 0 4 -65.35154
+chimesFF: 	5 4 0 -65.35154
+chimesFF: 	5 0 5 -147.56180
+chimesFF: 	5 5 0 -147.56180
+chimesFF: 	5 0 7 -264.65475
+chimesFF: 	5 7 0 -264.65475
+chimesFF: 	5 1 5 -113.23231
+chimesFF: 	5 5 1 -113.23231
+chimesFF: 	5 1 6 34.86347
+chimesFF: 	5 6 1 34.86347
+chimesFF: 	5 1 7 281.72269
+chimesFF: 	5 7 1 281.72269
+chimesFF: 	5 2 4 64.90948
+chimesFF: 	5 4 2 64.90948
+chimesFF: 	5 2 6 -39.66526
+chimesFF: 	5 6 2 -39.66526
+chimesFF: 	5 3 3 -185.28653
+chimesFF: 	5 3 7 96.74859
+chimesFF: 	5 7 3 96.74859
+chimesFF: 	5 4 4 64.07578
+chimesFF: 	5 4 6 -154.08756
+chimesFF: 	5 6 4 -154.08756
+chimesFF: 	5 4 7 -53.36751
+chimesFF: 	5 7 4 -53.36751
+chimesFF: 	5 5 6 14.63055
+chimesFF: 	5 6 5 14.63055
+chimesFF: 	5 5 7 -20.98288
+chimesFF: 	5 7 5 -20.98288
+chimesFF: 	5 6 6 253.41556
+chimesFF: 	5 6 7 -74.08353
+chimesFF: 	5 7 6 -74.08353
+chimesFF: 	6 0 1 157.26166
+chimesFF: 	6 1 0 157.26166
+chimesFF: 	6 0 2 -278.28716
+chimesFF: 	6 2 0 -278.28716
+chimesFF: 	6 0 3 242.36552
+chimesFF: 	6 3 0 242.36552
+chimesFF: 	6 0 4 44.44559
+chimesFF: 	6 4 0 44.44559
+chimesFF: 	6 0 5 -27.59874
+chimesFF: 	6 5 0 -27.59874
+chimesFF: 	6 0 7 13.93915
+chimesFF: 	6 7 0 13.93915
+chimesFF: 	6 1 2 -149.25204
+chimesFF: 	6 2 1 -149.25204
+chimesFF: 	6 1 4 -77.51659
+chimesFF: 	6 4 1 -77.51659
+chimesFF: 	6 1 6 90.19151
+chimesFF: 	6 6 1 90.19151
+chimesFF: 	6 2 4 137.99814
+chimesFF: 	6 4 2 137.99814
+chimesFF: 	6 2 7 160.03501
+chimesFF: 	6 7 2 160.03501
+chimesFF: 	6 3 6 129.30962
+chimesFF: 	6 6 3 129.30962
+chimesFF: 	6 4 5 34.28254
+chimesFF: 	6 5 4 34.28254
+chimesFF: 	6 4 6 -23.49221
+chimesFF: 	6 6 4 -23.49221
+chimesFF: 	6 5 6 14.31303
+chimesFF: 	6 6 5 14.31303
+chimesFF: 	6 5 7 42.32395
+chimesFF: 	6 7 5 42.32395
+chimesFF: 	6 6 6 132.48034
+chimesFF: 	6 7 7 26.99973
+chimesFF: 	7 0 6 -10.54828
+chimesFF: 	7 6 0 -10.54828
+chimesFF: 	7 1 3 -53.46323
+chimesFF: 	7 3 1 -53.46323
+chimesFF: 	7 2 3 101.34415
+chimesFF: 	7 3 2 101.34415
+chimesFF: 	7 3 5 142.76086
+chimesFF: 	7 5 3 142.76086
+chimesFF: 	7 3 7 66.34640
+chimesFF: 	7 7 3 66.34640
+chimesFF: 	7 4 4 -30.98271
+chimesFF: 	7 4 5 -19.83632
+chimesFF: 	7 5 4 -19.83632
+chimesFF: 	7 4 6 -23.65155
+chimesFF: 	7 6 4 -23.65155
+chimesFF: 	7 4 7 29.92291
+chimesFF: 	7 7 4 29.92291
+chimesFF: 	7 5 7 -66.43215
+chimesFF: 	7 7 5 -66.43215
+chimesFF: 	7 6 6 167.73466
+chimesFF: 	7 7 7 -4.28189
+chimesFF: Read 3B parameters for triplet: 2 Bi Bi U
+chimesFF: 	0 1 3 -50.95740
+chimesFF: 	0 3 1 -50.95740
+chimesFF: 	0 1 4 -124.61954
+chimesFF: 	0 4 1 -124.61954
+chimesFF: 	0 5 7 20.14935
+chimesFF: 	0 7 5 20.14935
+chimesFF: 	0 6 7 24.18066
+chimesFF: 	0 7 6 24.18066
+chimesFF: 	2 0 1 -60.99742
+chimesFF: 	2 1 0 -60.99742
+chimesFF: 	3 0 3 -138.21571
+chimesFF: 	3 3 0 -138.21571
+chimesFF: 	3 4 5 0.96912
+chimesFF: 	3 5 4 0.96912
+chimesFF: 	3 4 7 -21.84269
+chimesFF: 	3 7 4 -21.84269
+chimesFF: 	4 0 3 47.65678
+chimesFF: 	4 3 0 47.65678
+chimesFF: 	4 5 6 -3.18396
+chimesFF: 	4 6 5 -3.18396
+chimesFF: 	4 6 7 -21.23989
+chimesFF: 	4 7 6 -21.23989
+chimesFF: 	5 0 3 -61.44575
+chimesFF: 	5 3 0 -61.44575
+chimesFF: 	5 0 7 32.97917
+chimesFF: 	5 7 0 32.97917
+chimesFF: 	5 3 6 -23.77514
+chimesFF: 	5 6 3 -23.77514
+chimesFF: 	5 5 6 25.45842
+chimesFF: 	5 6 5 25.45842
+chimesFF: 	6 0 3 38.11284
+chimesFF: 	6 3 0 38.11284
+chimesFF: 	6 0 6 -2.56072
+chimesFF: 	6 6 0 -2.56072
+chimesFF: 	6 3 5 6.91812
+chimesFF: 	6 5 3 6.91812
+chimesFF: 	6 5 7 5.07981
+chimesFF: 	6 7 5 5.07981
+chimesFF: 	7 0 1 26.38797
+chimesFF: 	7 1 0 26.38797
+chimesFF: 	7 3 6 -0.64480
+chimesFF: 	7 6 3 -0.64480
+chimesFF: 	7 5 7 14.02926
+chimesFF: 	7 7 5 14.02926
+chimesFF: 	7 6 7 13.42242
+chimesFF: 	7 7 6 13.42242
+chimesFF: Read 3B parameters for triplet: 3 Bi Ni Ni
+chimesFF: 	0 1 3 -100.21494
+chimesFF: 	1 0 3 -100.21494
+chimesFF: 	0 1 4 -31.15842
+chimesFF: 	1 0 4 -31.15842
+chimesFF: 	0 2 2 46.19371
+chimesFF: 	2 0 2 46.19371
+chimesFF: 	0 2 4 174.36329
+chimesFF: 	2 0 4 174.36329
+chimesFF: 	0 2 7 25.47338
+chimesFF: 	2 0 7 25.47338
+chimesFF: 	0 3 3 16.74525
+chimesFF: 	3 0 3 16.74525
+chimesFF: 	0 3 4 -152.35975
+chimesFF: 	3 0 4 -152.35975
+chimesFF: 	0 3 6 4.36506
+chimesFF: 	3 0 6 4.36506
+chimesFF: 	0 4 2 -5.28941
+chimesFF: 	4 0 2 -5.28941
+chimesFF: 	0 4 6 82.76857
+chimesFF: 	4 0 6 82.76857
+chimesFF: 	0 4 7 2.19552
+chimesFF: 	4 0 7 2.19552
+chimesFF: 	0 5 4 20.38770
+chimesFF: 	5 0 4 20.38770
+chimesFF: 	0 5 5 0.28507
+chimesFF: 	5 0 5 0.28507
+chimesFF: 	0 5 6 -10.80201
+chimesFF: 	5 0 6 -10.80201
+chimesFF: 	0 6 1 -7.59869
+chimesFF: 	6 0 1 -7.59869
+chimesFF: 	0 6 5 46.64297
+chimesFF: 	6 0 5 46.64297
+chimesFF: 	0 6 6 -40.10120
+chimesFF: 	6 0 6 -40.10120
+chimesFF: 	0 7 4 37.25542
+chimesFF: 	7 0 4 37.25542
+chimesFF: 	0 7 5 -8.04849
+chimesFF: 	7 0 5 -8.04849
+chimesFF: 	0 7 7 0.96529
+chimesFF: 	7 0 7 0.96529
+chimesFF: 	1 2 0 -58.15620
+chimesFF: 	2 1 0 -58.15620
+chimesFF: 	1 3 1 251.80314
+chimesFF: 	3 1 1 251.80314
+chimesFF: 	1 3 5 92.76407
+chimesFF: 	3 1 5 92.76407
+chimesFF: 	1 4 3 26.21991
+chimesFF: 	4 1 3 26.21991
+chimesFF: 	1 4 4 139.30361
+chimesFF: 	4 1 4 139.30361
+chimesFF: 	1 4 6 -118.78049
+chimesFF: 	4 1 6 -118.78049
+chimesFF: 	1 5 0 -134.03088
+chimesFF: 	5 1 0 -134.03088
+chimesFF: 	1 5 1 58.85581
+chimesFF: 	5 1 1 58.85581
+chimesFF: 	1 5 3 -117.09632
+chimesFF: 	5 1 3 -117.09632
+chimesFF: 	1 5 5 38.78311
+chimesFF: 	5 1 5 38.78311
+chimesFF: 	1 6 0 105.02409
+chimesFF: 	6 1 0 105.02409
+chimesFF: 	1 6 3 127.55042
+chimesFF: 	6 1 3 127.55042
+chimesFF: 	1 6 4 -119.20916
+chimesFF: 	6 1 4 -119.20916
+chimesFF: 	1 7 0 9.63270
+chimesFF: 	7 1 0 9.63270
+chimesFF: 	1 7 2 2.43652
+chimesFF: 	7 1 2 2.43652
+chimesFF: 	1 7 5 11.32784
+chimesFF: 	7 1 5 11.32784
+chimesFF: 	1 7 7 -31.96810
+chimesFF: 	7 1 7 -31.96810
+chimesFF: 	2 3 5 -53.04775
+chimesFF: 	3 2 5 -53.04775
+chimesFF: 	2 3 6 54.56148
+chimesFF: 	3 2 6 54.56148
+chimesFF: 	2 4 2 -1.38644
+chimesFF: 	4 2 2 -1.38644
+chimesFF: 	2 5 5 1.50426
+chimesFF: 	5 2 5 1.50426
+chimesFF: 	2 6 0 -44.94489
+chimesFF: 	6 2 0 -44.94489
+chimesFF: 	2 6 7 40.66525
+chimesFF: 	6 2 7 40.66525
+chimesFF: 	2 7 3 -51.95563
+chimesFF: 	7 2 3 -51.95563
+chimesFF: 	2 7 6 8.52274
+chimesFF: 	7 2 6 8.52274
+chimesFF: 	3 3 0 -47.82026
+chimesFF: 	3 4 3 -21.49507
+chimesFF: 	4 3 3 -21.49507
+chimesFF: 	3 4 5 21.63989
+chimesFF: 	4 3 5 21.63989
+chimesFF: 	3 5 0 46.69654
+chimesFF: 	5 3 0 46.69654
+chimesFF: 	3 5 4 -8.81567
+chimesFF: 	5 3 4 -8.81567
+chimesFF: 	3 5 7 -38.30864
+chimesFF: 	5 3 7 -38.30864
+chimesFF: 	3 6 6 -33.03566
+chimesFF: 	6 3 6 -33.03566
+chimesFF: 	3 7 0 27.35155
+chimesFF: 	7 3 0 27.35155
+chimesFF: 	3 7 1 -101.48947
+chimesFF: 	7 3 1 -101.48947
+chimesFF: 	3 7 2 -20.94936
+chimesFF: 	7 3 2 -20.94936
+chimesFF: 	3 7 3 23.80711
+chimesFF: 	7 3 3 23.80711
+chimesFF: 	3 7 7 -7.20406
+chimesFF: 	7 3 7 -7.20406
+chimesFF: 	4 4 0 -141.05016
+chimesFF: 	4 5 0 19.73656
+chimesFF: 	5 4 0 19.73656
+chimesFF: 	4 5 5 54.50623
+chimesFF: 	5 4 5 54.50623
+chimesFF: 	4 5 7 27.01155
+chimesFF: 	5 4 7 27.01155
+chimesFF: 	4 6 2 47.74130
+chimesFF: 	6 4 2 47.74130
+chimesFF: 	4 6 7 -41.62144
+chimesFF: 	6 4 7 -41.62144
+chimesFF: 	4 7 0 -25.82275
+chimesFF: 	7 4 0 -25.82275
+chimesFF: 	4 7 1 -21.28435
+chimesFF: 	7 4 1 -21.28435
+chimesFF: 	4 7 2 -41.23773
+chimesFF: 	7 4 2 -41.23773
+chimesFF: 	4 7 4 -23.36874
+chimesFF: 	7 4 4 -23.36874
+chimesFF: 	4 7 5 31.51913
+chimesFF: 	7 4 5 31.51913
+chimesFF: 	4 7 6 -40.90360
+chimesFF: 	7 4 6 -40.90360
+chimesFF: 	4 7 7 -18.81944
+chimesFF: 	7 4 7 -18.81944
+chimesFF: 	5 5 4 49.70762
+chimesFF: 	5 5 6 -32.85666
+chimesFF: 	5 5 7 29.82480
+chimesFF: 	5 6 0 8.49106
+chimesFF: 	6 5 0 8.49106
+chimesFF: 	5 6 2 15.05511
+chimesFF: 	6 5 2 15.05511
+chimesFF: 	5 6 4 -22.28702
+chimesFF: 	6 5 4 -22.28702
+chimesFF: 	5 6 5 -10.44299
+chimesFF: 	6 5 5 -10.44299
+chimesFF: 	5 7 2 -19.63408
+chimesFF: 	7 5 2 -19.63408
+chimesFF: 	5 7 4 -16.86892
+chimesFF: 	7 5 4 -16.86892
+chimesFF: 	5 7 6 51.00986
+chimesFF: 	7 5 6 51.00986
+chimesFF: 	5 7 7 29.40055
+chimesFF: 	7 5 7 29.40055
+chimesFF: 	6 6 0 19.07365
+chimesFF: 	6 6 7 -9.94289
+chimesFF: 	6 7 0 -8.57659
+chimesFF: 	7 6 0 -8.57659
+chimesFF: 	6 7 3 21.43483
+chimesFF: 	7 6 3 21.43483
+chimesFF: 	6 7 4 5.24173
+chimesFF: 	7 6 4 5.24173
+chimesFF: 	6 7 5 24.38878
+chimesFF: 	7 6 5 24.38878
+chimesFF: 	6 7 6 -50.96636
+chimesFF: 	7 6 6 -50.96636
+chimesFF: 	6 7 7 -16.25658
+chimesFF: 	7 6 7 -16.25658
+chimesFF: 	7 7 0 16.16059
+chimesFF: 	7 7 3 19.79087
+chimesFF: 	7 7 5 -2.06193
+chimesFF: 	7 7 6 42.90155
+chimesFF: Read 3B parameters for triplet: 4 Bi Ni U
+chimesFF: 	0 5 7 -65.36460
+chimesFF: 	0 6 6 -8.07968
+chimesFF: 	0 7 5 -17.48924
+chimesFF: 	3 6 7 23.94449
+chimesFF: 	5 6 5 -41.45319
+chimesFF: 	6 6 6 -18.69571
+chimesFF: 	6 7 0 31.65744
+chimesFF: 	6 7 5 -21.69343
+chimesFF: 	7 0 5 96.91671
+chimesFF: 	7 0 6 13.30348
+chimesFF: 	7 6 0 18.20922
+chimesFF: 	7 6 6 17.76609
+chimesFF: Read 3B parameters for triplet: 5 Bi U U
+chimesFF: 	0 3 2 170.27836
+chimesFF: 	3 0 2 170.27836
+chimesFF: 	0 3 6 -43.71914
+chimesFF: 	3 0 6 -43.71914
+chimesFF: 	0 4 5 7.48878
+chimesFF: 	4 0 5 7.48878
+chimesFF: 	0 5 4 -18.23647
+chimesFF: 	5 0 4 -18.23647
+chimesFF: 	0 6 3 88.47399
+chimesFF: 	6 0 3 88.47399
+chimesFF: 	3 6 7 37.17988
+chimesFF: 	6 3 7 37.17988
+chimesFF: 	5 6 0 15.07888
+chimesFF: 	6 5 0 15.07888
+chimesFF: 	5 6 7 -1.68927
+chimesFF: 	6 5 7 -1.68927
+chimesFF: 	5 7 3 25.80931
+chimesFF: 	7 5 3 25.80931
+chimesFF: 	5 7 7 -25.99383
+chimesFF: 	7 5 7 -25.99383
+chimesFF: 	6 7 0 -1.76524
+chimesFF: 	7 6 0 -1.76524
+chimesFF: 	6 7 7 -6.28711
+chimesFF: 	7 6 7 -6.28711
+chimesFF: Read 3B parameters for triplet: 6 Ni Ni Ni
+chimesFF: 	0 1 2 23.13607
+chimesFF: 	1 0 2 23.13607
+chimesFF: 	0 2 1 23.13607
+chimesFF: 	2 0 1 23.13607
+chimesFF: 	1 2 0 23.13607
+chimesFF: 	2 1 0 23.13607
+chimesFF: 	0 1 3 -31.77661
+chimesFF: 	1 0 3 -31.77661
+chimesFF: 	0 3 1 -31.77661
+chimesFF: 	3 0 1 -31.77661
+chimesFF: 	1 3 0 -31.77661
+chimesFF: 	3 1 0 -31.77661
+chimesFF: 	0 1 5 5.55543
+chimesFF: 	1 0 5 5.55543
+chimesFF: 	0 5 1 5.55543
+chimesFF: 	5 0 1 5.55543
+chimesFF: 	1 5 0 5.55543
+chimesFF: 	5 1 0 5.55543
+chimesFF: 	0 1 6 0.51831
+chimesFF: 	1 0 6 0.51831
+chimesFF: 	0 6 1 0.51831
+chimesFF: 	6 0 1 0.51831
+chimesFF: 	1 6 0 0.51831
+chimesFF: 	6 1 0 0.51831
+chimesFF: 	0 2 3 -10.47113
+chimesFF: 	2 0 3 -10.47113
+chimesFF: 	0 3 2 -10.47113
+chimesFF: 	3 0 2 -10.47113
+chimesFF: 	2 3 0 -10.47113
+chimesFF: 	3 2 0 -10.47113
+chimesFF: 	0 2 4 -9.94376
+chimesFF: 	2 0 4 -9.94376
+chimesFF: 	0 4 2 -9.94376
+chimesFF: 	4 0 2 -9.94376
+chimesFF: 	2 4 0 -9.94376
+chimesFF: 	4 2 0 -9.94376
+chimesFF: 	0 2 5 4.92893
+chimesFF: 	2 0 5 4.92893
+chimesFF: 	0 5 2 4.92893
+chimesFF: 	5 0 2 4.92893
+chimesFF: 	2 5 0 4.92893
+chimesFF: 	5 2 0 4.92893
+chimesFF: 	0 2 6 15.75831
+chimesFF: 	2 0 6 15.75831
+chimesFF: 	0 6 2 15.75831
+chimesFF: 	6 0 2 15.75831
+chimesFF: 	2 6 0 15.75831
+chimesFF: 	6 2 0 15.75831
+chimesFF: 	0 2 7 -24.11161
+chimesFF: 	2 0 7 -24.11161
+chimesFF: 	0 7 2 -24.11161
+chimesFF: 	7 0 2 -24.11161
+chimesFF: 	2 7 0 -24.11161
+chimesFF: 	7 2 0 -24.11161
+chimesFF: 	0 3 4 -29.28470
+chimesFF: 	3 0 4 -29.28470
+chimesFF: 	0 4 3 -29.28470
+chimesFF: 	4 0 3 -29.28470
+chimesFF: 	3 4 0 -29.28470
+chimesFF: 	4 3 0 -29.28470
+chimesFF: 	0 3 5 -5.82963
+chimesFF: 	3 0 5 -5.82963
+chimesFF: 	0 5 3 -5.82963
+chimesFF: 	5 0 3 -5.82963
+chimesFF: 	3 5 0 -5.82963
+chimesFF: 	5 3 0 -5.82963
+chimesFF: 	0 3 6 -10.73630
+chimesFF: 	3 0 6 -10.73630
+chimesFF: 	0 6 3 -10.73630
+chimesFF: 	6 0 3 -10.73630
+chimesFF: 	3 6 0 -10.73630
+chimesFF: 	6 3 0 -10.73630
+chimesFF: 	0 3 7 -9.11532
+chimesFF: 	3 0 7 -9.11532
+chimesFF: 	0 7 3 -9.11532
+chimesFF: 	7 0 3 -9.11532
+chimesFF: 	3 7 0 -9.11532
+chimesFF: 	7 3 0 -9.11532
+chimesFF: 	0 4 4 -15.00275
+chimesFF: 	4 0 4 -15.00275
+chimesFF: 	4 4 0 -15.00275
+chimesFF: 	0 4 5 10.27182
+chimesFF: 	4 0 5 10.27182
+chimesFF: 	0 5 4 10.27182
+chimesFF: 	5 0 4 10.27182
+chimesFF: 	4 5 0 10.27182
+chimesFF: 	5 4 0 10.27182
+chimesFF: 	0 4 6 -8.02526
+chimesFF: 	4 0 6 -8.02526
+chimesFF: 	0 6 4 -8.02526
+chimesFF: 	6 0 4 -8.02526
+chimesFF: 	4 6 0 -8.02526
+chimesFF: 	6 4 0 -8.02526
+chimesFF: 	0 4 7 2.65633
+chimesFF: 	4 0 7 2.65633
+chimesFF: 	0 7 4 2.65633
+chimesFF: 	7 0 4 2.65633
+chimesFF: 	4 7 0 2.65633
+chimesFF: 	7 4 0 2.65633
+chimesFF: 	0 5 5 -2.20466
+chimesFF: 	5 0 5 -2.20466
+chimesFF: 	5 5 0 -2.20466
+chimesFF: 	0 5 7 -1.83830
+chimesFF: 	5 0 7 -1.83830
+chimesFF: 	0 7 5 -1.83830
+chimesFF: 	7 0 5 -1.83830
+chimesFF: 	5 7 0 -1.83830
+chimesFF: 	7 5 0 -1.83830
+chimesFF: 	0 6 6 -0.06472
+chimesFF: 	6 0 6 -0.06472
+chimesFF: 	6 6 0 -0.06472
+chimesFF: 	0 6 7 -5.30872
+chimesFF: 	6 0 7 -5.30872
+chimesFF: 	0 7 6 -5.30872
+chimesFF: 	7 0 6 -5.30872
+chimesFF: 	6 7 0 -5.30872
+chimesFF: 	7 6 0 -5.30872
+chimesFF: 	0 7 7 2.19645
+chimesFF: 	7 0 7 2.19645
+chimesFF: 	7 7 0 2.19645
+chimesFF: 	1 1 6 -28.80641
+chimesFF: 	1 6 1 -28.80641
+chimesFF: 	6 1 1 -28.80641
+chimesFF: 	1 2 3 -2.62389
+chimesFF: 	2 1 3 -2.62389
+chimesFF: 	1 3 2 -2.62389
+chimesFF: 	3 1 2 -2.62389
+chimesFF: 	2 3 1 -2.62389
+chimesFF: 	3 2 1 -2.62389
+chimesFF: 	1 2 7 44.74098
+chimesFF: 	2 1 7 44.74098
+chimesFF: 	1 7 2 44.74098
+chimesFF: 	7 1 2 44.74098
+chimesFF: 	2 7 1 44.74098
+chimesFF: 	7 2 1 44.74098
+chimesFF: 	1 3 3 -12.35598
+chimesFF: 	3 1 3 -12.35598
+chimesFF: 	3 3 1 -12.35598
+chimesFF: 	1 3 5 -8.99977
+chimesFF: 	3 1 5 -8.99977
+chimesFF: 	1 5 3 -8.99977
+chimesFF: 	5 1 3 -8.99977
+chimesFF: 	3 5 1 -8.99977
+chimesFF: 	5 3 1 -8.99977
+chimesFF: 	1 4 4 11.66028
+chimesFF: 	4 1 4 11.66028
+chimesFF: 	4 4 1 11.66028
+chimesFF: 	1 4 5 9.84967
+chimesFF: 	4 1 5 9.84967
+chimesFF: 	1 5 4 9.84967
+chimesFF: 	5 1 4 9.84967
+chimesFF: 	4 5 1 9.84967
+chimesFF: 	5 4 1 9.84967
+chimesFF: 	1 5 5 -21.27092
+chimesFF: 	5 1 5 -21.27092
+chimesFF: 	5 5 1 -21.27092
+chimesFF: 	1 5 6 0.86313
+chimesFF: 	5 1 6 0.86313
+chimesFF: 	1 6 5 0.86313
+chimesFF: 	6 1 5 0.86313
+chimesFF: 	5 6 1 0.86313
+chimesFF: 	6 5 1 0.86313
+chimesFF: 	1 6 6 11.60915
+chimesFF: 	6 1 6 11.60915
+chimesFF: 	6 6 1 11.60915
+chimesFF: 	1 6 7 4.34934
+chimesFF: 	6 1 7 4.34934
+chimesFF: 	1 7 6 4.34934
+chimesFF: 	7 1 6 4.34934
+chimesFF: 	6 7 1 4.34934
+chimesFF: 	7 6 1 4.34934
+chimesFF: 	1 7 7 -6.34152
+chimesFF: 	7 1 7 -6.34152
+chimesFF: 	7 7 1 -6.34152
+chimesFF: 	2 2 5 -1.73383
+chimesFF: 	2 5 2 -1.73383
+chimesFF: 	5 2 2 -1.73383
+chimesFF: 	2 2 6 40.70180
+chimesFF: 	2 6 2 40.70180
+chimesFF: 	6 2 2 40.70180
+chimesFF: 	2 2 7 -63.88666
+chimesFF: 	2 7 2 -63.88666
+chimesFF: 	7 2 2 -63.88666
+chimesFF: 	2 3 4 -50.58224
+chimesFF: 	3 2 4 -50.58224
+chimesFF: 	2 4 3 -50.58224
+chimesFF: 	4 2 3 -50.58224
+chimesFF: 	3 4 2 -50.58224
+chimesFF: 	4 3 2 -50.58224
+chimesFF: 	2 3 5 -6.10583
+chimesFF: 	3 2 5 -6.10583
+chimesFF: 	2 5 3 -6.10583
+chimesFF: 	5 2 3 -6.10583
+chimesFF: 	3 5 2 -6.10583
+chimesFF: 	5 3 2 -6.10583
+chimesFF: 	2 3 6 -11.60540
+chimesFF: 	3 2 6 -11.60540
+chimesFF: 	2 6 3 -11.60540
+chimesFF: 	6 2 3 -11.60540
+chimesFF: 	3 6 2 -11.60540
+chimesFF: 	6 3 2 -11.60540
+chimesFF: 	2 3 7 17.17764
+chimesFF: 	3 2 7 17.17764
+chimesFF: 	2 7 3 17.17764
+chimesFF: 	7 2 3 17.17764
+chimesFF: 	3 7 2 17.17764
+chimesFF: 	7 3 2 17.17764
+chimesFF: 	2 4 6 1.37938
+chimesFF: 	4 2 6 1.37938
+chimesFF: 	2 6 4 1.37938
+chimesFF: 	6 2 4 1.37938
+chimesFF: 	4 6 2 1.37938
+chimesFF: 	6 4 2 1.37938
+chimesFF: 	2 4 7 -11.61129
+chimesFF: 	4 2 7 -11.61129
+chimesFF: 	2 7 4 -11.61129
+chimesFF: 	7 2 4 -11.61129
+chimesFF: 	4 7 2 -11.61129
+chimesFF: 	7 4 2 -11.61129
+chimesFF: 	2 5 6 2.14810
+chimesFF: 	5 2 6 2.14810
+chimesFF: 	2 6 5 2.14810
+chimesFF: 	6 2 5 2.14810
+chimesFF: 	5 6 2 2.14810
+chimesFF: 	6 5 2 2.14810
+chimesFF: 	2 5 7 1.75489
+chimesFF: 	5 2 7 1.75489
+chimesFF: 	2 7 5 1.75489
+chimesFF: 	7 2 5 1.75489
+chimesFF: 	5 7 2 1.75489
+chimesFF: 	7 5 2 1.75489
+chimesFF: 	2 6 7 -1.25593
+chimesFF: 	6 2 7 -1.25593
+chimesFF: 	2 7 6 -1.25593
+chimesFF: 	7 2 6 -1.25593
+chimesFF: 	6 7 2 -1.25593
+chimesFF: 	7 6 2 -1.25593
+chimesFF: 	3 3 4 13.37076
+chimesFF: 	3 4 3 13.37076
+chimesFF: 	4 3 3 13.37076
+chimesFF: 	3 3 5 20.39701
+chimesFF: 	3 5 3 20.39701
+chimesFF: 	5 3 3 20.39701
+chimesFF: 	3 3 6 -4.21581
+chimesFF: 	3 6 3 -4.21581
+chimesFF: 	6 3 3 -4.21581
+chimesFF: 	3 3 7 2.79858
+chimesFF: 	3 7 3 2.79858
+chimesFF: 	7 3 3 2.79858
+chimesFF: 	3 4 4 -59.52548
+chimesFF: 	4 3 4 -59.52548
+chimesFF: 	4 4 3 -59.52548
+chimesFF: 	3 4 6 -13.76430
+chimesFF: 	4 3 6 -13.76430
+chimesFF: 	3 6 4 -13.76430
+chimesFF: 	6 3 4 -13.76430
+chimesFF: 	4 6 3 -13.76430
+chimesFF: 	6 4 3 -13.76430
+chimesFF: 	3 4 7 -10.12819
+chimesFF: 	4 3 7 -10.12819
+chimesFF: 	3 7 4 -10.12819
+chimesFF: 	7 3 4 -10.12819
+chimesFF: 	4 7 3 -10.12819
+chimesFF: 	7 4 3 -10.12819
+chimesFF: 	3 5 5 7.63560
+chimesFF: 	5 3 5 7.63560
+chimesFF: 	5 5 3 7.63560
+chimesFF: 	3 5 6 -2.85895
+chimesFF: 	5 3 6 -2.85895
+chimesFF: 	3 6 5 -2.85895
+chimesFF: 	6 3 5 -2.85895
+chimesFF: 	5 6 3 -2.85895
+chimesFF: 	6 5 3 -2.85895
+chimesFF: 	3 5 7 8.61704
+chimesFF: 	5 3 7 8.61704
+chimesFF: 	3 7 5 8.61704
+chimesFF: 	7 3 5 8.61704
+chimesFF: 	5 7 3 8.61704
+chimesFF: 	7 5 3 8.61704
+chimesFF: 	3 6 6 1.71960
+chimesFF: 	6 3 6 1.71960
+chimesFF: 	6 6 3 1.71960
+chimesFF: 	3 6 7 -3.21313
+chimesFF: 	6 3 7 -3.21313
+chimesFF: 	3 7 6 -3.21313
+chimesFF: 	7 3 6 -3.21313
+chimesFF: 	6 7 3 -3.21313
+chimesFF: 	7 6 3 -3.21313
+chimesFF: 	3 7 7 -0.34716
+chimesFF: 	7 3 7 -0.34716
+chimesFF: 	7 7 3 -0.34716
+chimesFF: 	4 4 4 18.06679
+chimesFF: 	4 4 5 2.68410
+chimesFF: 	4 5 4 2.68410
+chimesFF: 	5 4 4 2.68410
+chimesFF: 	4 4 6 -9.28099
+chimesFF: 	4 6 4 -9.28099
+chimesFF: 	6 4 4 -9.28099
+chimesFF: 	4 4 7 6.63082
+chimesFF: 	4 7 4 6.63082
+chimesFF: 	7 4 4 6.63082
+chimesFF: 	4 5 7 -5.30118
+chimesFF: 	5 4 7 -5.30118
+chimesFF: 	4 7 5 -5.30118
+chimesFF: 	7 4 5 -5.30118
+chimesFF: 	5 7 4 -5.30118
+chimesFF: 	7 5 4 -5.30118
+chimesFF: 	4 6 6 -0.46599
+chimesFF: 	6 4 6 -0.46599
+chimesFF: 	6 6 4 -0.46599
+chimesFF: 	4 6 7 -0.94751
+chimesFF: 	6 4 7 -0.94751
+chimesFF: 	4 7 6 -0.94751
+chimesFF: 	7 4 6 -0.94751
+chimesFF: 	6 7 4 -0.94751
+chimesFF: 	7 6 4 -0.94751
+chimesFF: 	4 7 7 -4.29161
+chimesFF: 	7 4 7 -4.29161
+chimesFF: 	7 7 4 -4.29161
+chimesFF: 	5 5 6 1.20395
+chimesFF: 	5 6 5 1.20395
+chimesFF: 	6 5 5 1.20395
+chimesFF: 	5 5 7 2.24682
+chimesFF: 	5 7 5 2.24682
+chimesFF: 	7 5 5 2.24682
+chimesFF: 	5 6 6 -1.24938
+chimesFF: 	6 5 6 -1.24938
+chimesFF: 	6 6 5 -1.24938
+chimesFF: 	5 6 7 3.18036
+chimesFF: 	6 5 7 3.18036
+chimesFF: 	5 7 6 3.18036
+chimesFF: 	7 5 6 3.18036
+chimesFF: 	6 7 5 3.18036
+chimesFF: 	7 6 5 3.18036
+chimesFF: 	6 6 6 3.62894
+chimesFF: 	6 6 7 -4.42296
+chimesFF: 	6 7 6 -4.42296
+chimesFF: 	7 6 6 -4.42296
+chimesFF: 	6 7 7 2.89563
+chimesFF: 	7 6 7 2.89563
+chimesFF: 	7 7 6 2.89563
+chimesFF: 	7 7 7 -3.67896
+chimesFF: Read 3B parameters for triplet: 7 Ni Ni U
+chimesFF: 	0 1 3 24.92697
+chimesFF: 	0 3 1 24.92697
+chimesFF: 	0 1 4 1.00412
+chimesFF: 	0 4 1 1.00412
+chimesFF: 	0 4 7 -13.25366
+chimesFF: 	0 7 4 -13.25366
+chimesFF: 	0 6 7 -4.46196
+chimesFF: 	0 7 6 -4.46196
+chimesFF: 	1 0 1 -22.32838
+chimesFF: 	1 1 0 -22.32838
+chimesFF: 	1 0 4 15.26753
+chimesFF: 	1 4 0 15.26753
+chimesFF: 	1 3 7 4.73145
+chimesFF: 	1 7 3 4.73145
+chimesFF: 	1 5 6 2.68548
+chimesFF: 	1 6 5 2.68548
+chimesFF: 	1 5 7 1.11396
+chimesFF: 	1 7 5 1.11396
+chimesFF: 	2 4 5 -1.64765
+chimesFF: 	2 5 4 -1.64765
+chimesFF: 	2 5 6 -15.43810
+chimesFF: 	2 6 5 -15.43810
+chimesFF: 	3 0 4 4.36217
+chimesFF: 	3 4 0 4.36217
+chimesFF: 	3 0 5 0.44314
+chimesFF: 	3 5 0 0.44314
+chimesFF: 	3 1 7 2.66730
+chimesFF: 	3 7 1 2.66730
+chimesFF: 	4 0 4 18.79196
+chimesFF: 	4 4 0 18.79196
+chimesFF: 	4 1 6 -2.51019
+chimesFF: 	4 6 1 -2.51019
+chimesFF: 	4 2 6 -9.00540
+chimesFF: 	4 6 2 -9.00540
+chimesFF: 	4 3 4 -1.33636
+chimesFF: 	4 4 3 -1.33636
+chimesFF: 	4 5 7 -15.12451
+chimesFF: 	4 7 5 -15.12451
+chimesFF: 	5 0 5 1.67565
+chimesFF: 	5 5 0 1.67565
+chimesFF: 	5 0 6 0.74044
+chimesFF: 	5 6 0 0.74044
+chimesFF: 	5 1 7 -13.09881
+chimesFF: 	5 7 1 -13.09881
+chimesFF: 	5 4 7 -8.66716
+chimesFF: 	5 7 4 -8.66716
+chimesFF: 	5 5 6 -5.58907
+chimesFF: 	5 6 5 -5.58907
+chimesFF: 	5 6 7 -1.73693
+chimesFF: 	5 7 6 -1.73693
+chimesFF: 	6 0 1 -2.38993
+chimesFF: 	6 1 0 -2.38993
+chimesFF: 	6 0 4 1.72123
+chimesFF: 	6 4 0 1.72123
+chimesFF: 	6 1 3 -11.93209
+chimesFF: 	6 3 1 -11.93209
+chimesFF: 	6 1 5 5.69146
+chimesFF: 	6 5 1 5.69146
+chimesFF: 	6 3 5 8.23358
+chimesFF: 	6 5 3 8.23358
+chimesFF: 	6 4 6 11.21203
+chimesFF: 	6 6 4 11.21203
+chimesFF: 	6 5 5 -19.17453
+chimesFF: 	6 6 6 14.17214
+chimesFF: 	6 7 7 -2.93770
+chimesFF: 	7 0 1 -5.26418
+chimesFF: 	7 1 0 -5.26418
+chimesFF: 	7 0 3 13.14473
+chimesFF: 	7 3 0 13.14473
+chimesFF: 	7 0 4 1.18675
+chimesFF: 	7 4 0 1.18675
+chimesFF: 	7 0 5 -14.64855
+chimesFF: 	7 5 0 -14.64855
+chimesFF: 	7 1 6 10.66832
+chimesFF: 	7 6 1 10.66832
+chimesFF: 	7 3 7 8.87349
+chimesFF: 	7 7 3 8.87349
+chimesFF: 	7 4 7 -5.02846
+chimesFF: 	7 7 4 -5.02846
+chimesFF: 	7 5 6 -5.32650
+chimesFF: 	7 6 5 -5.32650
+chimesFF: 	7 5 7 -4.97302
+chimesFF: 	7 7 5 -4.97302
+chimesFF: 	7 6 6 0.64824
+chimesFF: 	7 6 7 7.20864
+chimesFF: 	7 7 6 7.20864
+chimesFF: Read 3B parameters for triplet: 8 Ni U U
+chimesFF: 	0 1 6 28.85172
+chimesFF: 	1 0 6 28.85172
+chimesFF: 	0 3 4 19.48634
+chimesFF: 	3 0 4 19.48634
+chimesFF: 	0 4 3 -38.38359
+chimesFF: 	4 0 3 -38.38359
+chimesFF: 	0 4 5 110.25052
+chimesFF: 	4 0 5 110.25052
+chimesFF: 	0 4 7 67.61439
+chimesFF: 	4 0 7 67.61439
+chimesFF: 	0 5 1 15.98756
+chimesFF: 	5 0 1 15.98756
+chimesFF: 	0 5 6 -73.67669
+chimesFF: 	5 0 6 -73.67669
+chimesFF: 	0 5 7 -4.21668
+chimesFF: 	5 0 7 -4.21668
+chimesFF: 	0 7 5 15.49014
+chimesFF: 	7 0 5 15.49014
+chimesFF: 	0 7 6 25.71557
+chimesFF: 	7 0 6 25.71557
+chimesFF: 	1 4 0 -127.39829
+chimesFF: 	4 1 0 -127.39829
+chimesFF: 	1 6 0 25.99813
+chimesFF: 	6 1 0 25.99813
+chimesFF: 	1 7 7 6.05957
+chimesFF: 	7 1 7 6.05957
+chimesFF: 	2 6 4 19.95684
+chimesFF: 	6 2 4 19.95684
+chimesFF: 	2 6 6 -95.16683
+chimesFF: 	6 2 6 -95.16683
+chimesFF: 	3 4 4 -5.46036
+chimesFF: 	4 3 4 -5.46036
+chimesFF: 	3 6 6 -2.50902
+chimesFF: 	6 3 6 -2.50902
+chimesFF: 	3 7 6 90.91799
+chimesFF: 	7 3 6 90.91799
+chimesFF: 	3 7 7 -73.15505
+chimesFF: 	7 3 7 -73.15505
+chimesFF: 	4 4 6 -9.75172
+chimesFF: 	4 6 6 -88.49732
+chimesFF: 	6 4 6 -88.49732
+chimesFF: 	4 6 7 71.76346
+chimesFF: 	6 4 7 71.76346
+chimesFF: 	4 7 7 50.83645
+chimesFF: 	7 4 7 50.83645
+chimesFF: 	5 5 4 54.98299
+chimesFF: 	5 5 5 173.41339
+chimesFF: 	5 6 0 -15.24383
+chimesFF: 	6 5 0 -15.24383
+chimesFF: 	5 6 3 31.33773
+chimesFF: 	6 5 3 31.33773
+chimesFF: 	5 7 0 64.02565
+chimesFF: 	7 5 0 64.02565
+chimesFF: 	5 7 6 -8.63393
+chimesFF: 	7 5 6 -8.63393
+chimesFF: 	5 7 7 -66.33125
+chimesFF: 	7 5 7 -66.33125
+chimesFF: 	6 6 0 -3.10970
+chimesFF: 	6 6 5 -87.64469
+chimesFF: 	6 7 4 -28.77642
+chimesFF: 	7 6 4 -28.77642
+chimesFF: 	7 7 0 28.32242
+chimesFF: Read 3B parameters for triplet: 9 U U U
+chimesFF: 	0 1 2 510.97423
+chimesFF: 	1 0 2 510.97423
+chimesFF: 	0 2 1 510.97423
+chimesFF: 	2 0 1 510.97423
+chimesFF: 	1 2 0 510.97423
+chimesFF: 	2 1 0 510.97423
+chimesFF: 	0 1 3 -1380.74154
+chimesFF: 	1 0 3 -1380.74154
+chimesFF: 	0 3 1 -1380.74154
+chimesFF: 	3 0 1 -1380.74154
+chimesFF: 	1 3 0 -1380.74154
+chimesFF: 	3 1 0 -1380.74154
+chimesFF: 	0 1 4 139.96805
+chimesFF: 	1 0 4 139.96805
+chimesFF: 	0 4 1 139.96805
+chimesFF: 	4 0 1 139.96805
+chimesFF: 	1 4 0 139.96805
+chimesFF: 	4 1 0 139.96805
+chimesFF: 	0 1 5 363.39854
+chimesFF: 	1 0 5 363.39854
+chimesFF: 	0 5 1 363.39854
+chimesFF: 	5 0 1 363.39854
+chimesFF: 	1 5 0 363.39854
+chimesFF: 	5 1 0 363.39854
+chimesFF: 	0 1 6 -1044.68290
+chimesFF: 	1 0 6 -1044.68290
+chimesFF: 	0 6 1 -1044.68290
+chimesFF: 	6 0 1 -1044.68290
+chimesFF: 	1 6 0 -1044.68290
+chimesFF: 	6 1 0 -1044.68290
+chimesFF: 	0 1 7 62.39126
+chimesFF: 	1 0 7 62.39126
+chimesFF: 	0 7 1 62.39126
+chimesFF: 	7 0 1 62.39126
+chimesFF: 	1 7 0 62.39126
+chimesFF: 	7 1 0 62.39126
+chimesFF: 	0 2 2 837.30600
+chimesFF: 	2 0 2 837.30600
+chimesFF: 	2 2 0 837.30600
+chimesFF: 	0 2 3 -267.66858
+chimesFF: 	2 0 3 -267.66858
+chimesFF: 	0 3 2 -267.66858
+chimesFF: 	3 0 2 -267.66858
+chimesFF: 	2 3 0 -267.66858
+chimesFF: 	3 2 0 -267.66858
+chimesFF: 	0 2 4 500.45043
+chimesFF: 	2 0 4 500.45043
+chimesFF: 	0 4 2 500.45043
+chimesFF: 	4 0 2 500.45043
+chimesFF: 	2 4 0 500.45043
+chimesFF: 	4 2 0 500.45043
+chimesFF: 	0 2 5 -105.74698
+chimesFF: 	2 0 5 -105.74698
+chimesFF: 	0 5 2 -105.74698
+chimesFF: 	5 0 2 -105.74698
+chimesFF: 	2 5 0 -105.74698
+chimesFF: 	5 2 0 -105.74698
+chimesFF: 	0 2 6 248.72736
+chimesFF: 	2 0 6 248.72736
+chimesFF: 	0 6 2 248.72736
+chimesFF: 	6 0 2 248.72736
+chimesFF: 	2 6 0 248.72736
+chimesFF: 	6 2 0 248.72736
+chimesFF: 	0 2 7 -260.39426
+chimesFF: 	2 0 7 -260.39426
+chimesFF: 	0 7 2 -260.39426
+chimesFF: 	7 0 2 -260.39426
+chimesFF: 	2 7 0 -260.39426
+chimesFF: 	7 2 0 -260.39426
+chimesFF: 	0 3 3 -1363.64153
+chimesFF: 	3 0 3 -1363.64153
+chimesFF: 	3 3 0 -1363.64153
+chimesFF: 	0 3 5 1.07933
+chimesFF: 	3 0 5 1.07933
+chimesFF: 	0 5 3 1.07933
+chimesFF: 	5 0 3 1.07933
+chimesFF: 	3 5 0 1.07933
+chimesFF: 	5 3 0 1.07933
+chimesFF: 	0 3 6 -991.14649
+chimesFF: 	3 0 6 -991.14649
+chimesFF: 	0 6 3 -991.14649
+chimesFF: 	6 0 3 -991.14649
+chimesFF: 	3 6 0 -991.14649
+chimesFF: 	6 3 0 -991.14649
+chimesFF: 	0 3 7 466.42548
+chimesFF: 	3 0 7 466.42548
+chimesFF: 	0 7 3 466.42548
+chimesFF: 	7 0 3 466.42548
+chimesFF: 	3 7 0 466.42548
+chimesFF: 	7 3 0 466.42548
+chimesFF: 	0 4 4 -573.92424
+chimesFF: 	4 0 4 -573.92424
+chimesFF: 	4 4 0 -573.92424
+chimesFF: 	0 4 5 727.08566
+chimesFF: 	4 0 5 727.08566
+chimesFF: 	0 5 4 727.08566
+chimesFF: 	5 0 4 727.08566
+chimesFF: 	4 5 0 727.08566
+chimesFF: 	5 4 0 727.08566
+chimesFF: 	0 4 6 -209.68642
+chimesFF: 	4 0 6 -209.68642
+chimesFF: 	0 6 4 -209.68642
+chimesFF: 	6 0 4 -209.68642
+chimesFF: 	4 6 0 -209.68642
+chimesFF: 	6 4 0 -209.68642
+chimesFF: 	0 4 7 -233.87501
+chimesFF: 	4 0 7 -233.87501
+chimesFF: 	0 7 4 -233.87501
+chimesFF: 	7 0 4 -233.87501
+chimesFF: 	4 7 0 -233.87501
+chimesFF: 	7 4 0 -233.87501
+chimesFF: 	0 5 5 6.64372
+chimesFF: 	5 0 5 6.64372
+chimesFF: 	5 5 0 6.64372
+chimesFF: 	0 5 6 -300.79995
+chimesFF: 	5 0 6 -300.79995
+chimesFF: 	0 6 5 -300.79995
+chimesFF: 	6 0 5 -300.79995
+chimesFF: 	5 6 0 -300.79995
+chimesFF: 	6 5 0 -300.79995
+chimesFF: 	0 5 7 564.00452
+chimesFF: 	5 0 7 564.00452
+chimesFF: 	0 7 5 564.00452
+chimesFF: 	7 0 5 564.00452
+chimesFF: 	5 7 0 564.00452
+chimesFF: 	7 5 0 564.00452
+chimesFF: 	0 6 6 11.88141
+chimesFF: 	6 0 6 11.88141
+chimesFF: 	6 6 0 11.88141
+chimesFF: 	0 6 7 -375.27293
+chimesFF: 	6 0 7 -375.27293
+chimesFF: 	0 7 6 -375.27293
+chimesFF: 	7 0 6 -375.27293
+chimesFF: 	6 7 0 -375.27293
+chimesFF: 	7 6 0 -375.27293
+chimesFF: 	0 7 7 418.56129
+chimesFF: 	7 0 7 418.56129
+chimesFF: 	7 7 0 418.56129
+chimesFF: 	1 1 1 -7582.37807
+chimesFF: 	1 1 2 752.07433
+chimesFF: 	1 2 1 752.07433
+chimesFF: 	2 1 1 752.07433
+chimesFF: 	1 1 4 -449.06176
+chimesFF: 	1 4 1 -449.06176
+chimesFF: 	4 1 1 -449.06176
+chimesFF: 	1 1 6 1051.63596
+chimesFF: 	1 6 1 1051.63596
+chimesFF: 	6 1 1 1051.63596
+chimesFF: 	1 1 7 647.94501
+chimesFF: 	1 7 1 647.94501
+chimesFF: 	7 1 1 647.94501
+chimesFF: 	1 2 2 -71.08573
+chimesFF: 	2 1 2 -71.08573
+chimesFF: 	2 2 1 -71.08573
+chimesFF: 	1 2 3 -135.53308
+chimesFF: 	2 1 3 -135.53308
+chimesFF: 	1 3 2 -135.53308
+chimesFF: 	3 1 2 -135.53308
+chimesFF: 	2 3 1 -135.53308
+chimesFF: 	3 2 1 -135.53308
+chimesFF: 	1 2 4 -344.95433
+chimesFF: 	2 1 4 -344.95433
+chimesFF: 	1 4 2 -344.95433
+chimesFF: 	4 1 2 -344.95433
+chimesFF: 	2 4 1 -344.95433
+chimesFF: 	4 2 1 -344.95433
+chimesFF: 	1 2 5 1037.64160
+chimesFF: 	2 1 5 1037.64160
+chimesFF: 	1 5 2 1037.64160
+chimesFF: 	5 1 2 1037.64160
+chimesFF: 	2 5 1 1037.64160
+chimesFF: 	5 2 1 1037.64160
+chimesFF: 	1 2 6 -1439.51182
+chimesFF: 	2 1 6 -1439.51182
+chimesFF: 	1 6 2 -1439.51182
+chimesFF: 	6 1 2 -1439.51182
+chimesFF: 	2 6 1 -1439.51182
+chimesFF: 	6 2 1 -1439.51182
+chimesFF: 	1 2 7 194.15142
+chimesFF: 	2 1 7 194.15142
+chimesFF: 	1 7 2 194.15142
+chimesFF: 	7 1 2 194.15142
+chimesFF: 	2 7 1 194.15142
+chimesFF: 	7 2 1 194.15142
+chimesFF: 	1 3 3 783.61807
+chimesFF: 	3 1 3 783.61807
+chimesFF: 	3 3 1 783.61807
+chimesFF: 	1 3 5 85.14846
+chimesFF: 	3 1 5 85.14846
+chimesFF: 	1 5 3 85.14846
+chimesFF: 	5 1 3 85.14846
+chimesFF: 	3 5 1 85.14846
+chimesFF: 	5 3 1 85.14846
+chimesFF: 	1 3 6 597.00583
+chimesFF: 	3 1 6 597.00583
+chimesFF: 	1 6 3 597.00583
+chimesFF: 	6 1 3 597.00583
+chimesFF: 	3 6 1 597.00583
+chimesFF: 	6 3 1 597.00583
+chimesFF: 	1 4 5 -325.41112
+chimesFF: 	4 1 5 -325.41112
+chimesFF: 	1 5 4 -325.41112
+chimesFF: 	5 1 4 -325.41112
+chimesFF: 	4 5 1 -325.41112
+chimesFF: 	5 4 1 -325.41112
+chimesFF: 	1 4 6 35.45902
+chimesFF: 	4 1 6 35.45902
+chimesFF: 	1 6 4 35.45902
+chimesFF: 	6 1 4 35.45902
+chimesFF: 	4 6 1 35.45902
+chimesFF: 	6 4 1 35.45902
+chimesFF: 	1 4 7 -302.90660
+chimesFF: 	4 1 7 -302.90660
+chimesFF: 	1 7 4 -302.90660
+chimesFF: 	7 1 4 -302.90660
+chimesFF: 	4 7 1 -302.90660
+chimesFF: 	7 4 1 -302.90660
+chimesFF: 	1 5 7 -336.32466
+chimesFF: 	5 1 7 -336.32466
+chimesFF: 	1 7 5 -336.32466
+chimesFF: 	7 1 5 -336.32466
+chimesFF: 	5 7 1 -336.32466
+chimesFF: 	7 5 1 -336.32466
+chimesFF: 	1 6 6 214.77209
+chimesFF: 	6 1 6 214.77209
+chimesFF: 	6 6 1 214.77209
+chimesFF: 	1 6 7 77.64663
+chimesFF: 	6 1 7 77.64663
+chimesFF: 	1 7 6 77.64663
+chimesFF: 	7 1 6 77.64663
+chimesFF: 	6 7 1 77.64663
+chimesFF: 	7 6 1 77.64663
+chimesFF: 	1 7 7 -454.39459
+chimesFF: 	7 1 7 -454.39459
+chimesFF: 	7 7 1 -454.39459
+chimesFF: 	2 2 2 2205.34384
+chimesFF: 	2 2 3 -947.97335
+chimesFF: 	2 3 2 -947.97335
+chimesFF: 	3 2 2 -947.97335
+chimesFF: 	2 2 4 791.65217
+chimesFF: 	2 4 2 791.65217
+chimesFF: 	4 2 2 791.65217
+chimesFF: 	2 2 5 10.06972
+chimesFF: 	2 5 2 10.06972
+chimesFF: 	5 2 2 10.06972
+chimesFF: 	2 2 6 424.10339
+chimesFF: 	2 6 2 424.10339
+chimesFF: 	6 2 2 424.10339
+chimesFF: 	2 2 7 -611.35840
+chimesFF: 	2 7 2 -611.35840
+chimesFF: 	7 2 2 -611.35840
+chimesFF: 	2 3 3 -659.48041
+chimesFF: 	3 2 3 -659.48041
+chimesFF: 	3 3 2 -659.48041
+chimesFF: 	2 3 6 -1070.14735
+chimesFF: 	3 2 6 -1070.14735
+chimesFF: 	2 6 3 -1070.14735
+chimesFF: 	6 2 3 -1070.14735
+chimesFF: 	3 6 2 -1070.14735
+chimesFF: 	6 3 2 -1070.14735
+chimesFF: 	2 3 7 463.32596
+chimesFF: 	3 2 7 463.32596
+chimesFF: 	2 7 3 463.32596
+chimesFF: 	7 2 3 463.32596
+chimesFF: 	3 7 2 463.32596
+chimesFF: 	7 3 2 463.32596
+chimesFF: 	2 4 4 -1063.52745
+chimesFF: 	4 2 4 -1063.52745
+chimesFF: 	4 4 2 -1063.52745
+chimesFF: 	2 4 5 1428.15472
+chimesFF: 	4 2 5 1428.15472
+chimesFF: 	2 5 4 1428.15472
+chimesFF: 	5 2 4 1428.15472
+chimesFF: 	4 5 2 1428.15472
+chimesFF: 	5 4 2 1428.15472
+chimesFF: 	2 4 6 -499.38786
+chimesFF: 	4 2 6 -499.38786
+chimesFF: 	2 6 4 -499.38786
+chimesFF: 	6 2 4 -499.38786
+chimesFF: 	4 6 2 -499.38786
+chimesFF: 	6 4 2 -499.38786
+chimesFF: 	2 4 7 -225.94715
+chimesFF: 	4 2 7 -225.94715
+chimesFF: 	2 7 4 -225.94715
+chimesFF: 	7 2 4 -225.94715
+chimesFF: 	4 7 2 -225.94715
+chimesFF: 	7 4 2 -225.94715
+chimesFF: 	2 5 5 -439.23188
+chimesFF: 	5 2 5 -439.23188
+chimesFF: 	5 5 2 -439.23188
+chimesFF: 	2 5 7 478.20195
+chimesFF: 	5 2 7 478.20195
+chimesFF: 	2 7 5 478.20195
+chimesFF: 	7 2 5 478.20195
+chimesFF: 	5 7 2 478.20195
+chimesFF: 	7 5 2 478.20195
+chimesFF: 	2 6 6 -180.78716
+chimesFF: 	6 2 6 -180.78716
+chimesFF: 	6 6 2 -180.78716
+chimesFF: 	2 6 7 -360.41882
+chimesFF: 	6 2 7 -360.41882
+chimesFF: 	2 7 6 -360.41882
+chimesFF: 	7 2 6 -360.41882
+chimesFF: 	6 7 2 -360.41882
+chimesFF: 	7 6 2 -360.41882
+chimesFF: 	2 7 7 452.42466
+chimesFF: 	7 2 7 452.42466
+chimesFF: 	7 7 2 452.42466
+chimesFF: 	3 3 4 204.40458
+chimesFF: 	3 4 3 204.40458
+chimesFF: 	4 3 3 204.40458
+chimesFF: 	3 3 5 -332.41851
+chimesFF: 	3 5 3 -332.41851
+chimesFF: 	5 3 3 -332.41851
+chimesFF: 	3 3 6 56.49155
+chimesFF: 	3 6 3 56.49155
+chimesFF: 	6 3 3 56.49155
+chimesFF: 	3 3 7 18.98985
+chimesFF: 	3 7 3 18.98985
+chimesFF: 	7 3 3 18.98985
+chimesFF: 	3 4 4 -161.95116
+chimesFF: 	4 3 4 -161.95116
+chimesFF: 	4 4 3 -161.95116
+chimesFF: 	3 4 5 -18.12265
+chimesFF: 	4 3 5 -18.12265
+chimesFF: 	3 5 4 -18.12265
+chimesFF: 	5 3 4 -18.12265
+chimesFF: 	4 5 3 -18.12265
+chimesFF: 	5 4 3 -18.12265
+chimesFF: 	3 4 6 0.28647
+chimesFF: 	4 3 6 0.28647
+chimesFF: 	3 6 4 0.28647
+chimesFF: 	6 3 4 0.28647
+chimesFF: 	4 6 3 0.28647
+chimesFF: 	6 4 3 0.28647
+chimesFF: 	3 4 7 -227.83648
+chimesFF: 	4 3 7 -227.83648
+chimesFF: 	3 7 4 -227.83648
+chimesFF: 	7 3 4 -227.83648
+chimesFF: 	4 7 3 -227.83648
+chimesFF: 	7 4 3 -227.83648
+chimesFF: 	3 5 5 -422.31793
+chimesFF: 	5 3 5 -422.31793
+chimesFF: 	5 5 3 -422.31793
+chimesFF: 	3 5 6 -282.53203
+chimesFF: 	5 3 6 -282.53203
+chimesFF: 	3 6 5 -282.53203
+chimesFF: 	6 3 5 -282.53203
+chimesFF: 	5 6 3 -282.53203
+chimesFF: 	6 5 3 -282.53203
+chimesFF: 	3 6 6 302.53801
+chimesFF: 	6 3 6 302.53801
+chimesFF: 	6 6 3 302.53801
+chimesFF: 	3 6 7 -192.97434
+chimesFF: 	6 3 7 -192.97434
+chimesFF: 	3 7 6 -192.97434
+chimesFF: 	7 3 6 -192.97434
+chimesFF: 	6 7 3 -192.97434
+chimesFF: 	7 6 3 -192.97434
+chimesFF: 	3 7 7 -103.29022
+chimesFF: 	7 3 7 -103.29022
+chimesFF: 	7 7 3 -103.29022
+chimesFF: 	4 4 4 -988.27173
+chimesFF: 	4 4 5 689.53997
+chimesFF: 	4 5 4 689.53997
+chimesFF: 	5 4 4 689.53997
+chimesFF: 	4 4 6 -519.89866
+chimesFF: 	4 6 4 -519.89866
+chimesFF: 	6 4 4 -519.89866
+chimesFF: 	4 4 7 -9.86256
+chimesFF: 	4 7 4 -9.86256
+chimesFF: 	7 4 4 -9.86256
+chimesFF: 	4 5 6 314.79442
+chimesFF: 	5 4 6 314.79442
+chimesFF: 	4 6 5 314.79442
+chimesFF: 	6 4 5 314.79442
+chimesFF: 	5 6 4 314.79442
+chimesFF: 	6 5 4 314.79442
+chimesFF: 	4 5 7 -118.86096
+chimesFF: 	5 4 7 -118.86096
+chimesFF: 	4 7 5 -118.86096
+chimesFF: 	7 4 5 -118.86096
+chimesFF: 	5 7 4 -118.86096
+chimesFF: 	7 5 4 -118.86096
+chimesFF: 	4 6 6 -306.07001
+chimesFF: 	6 4 6 -306.07001
+chimesFF: 	6 6 4 -306.07001
+chimesFF: 	4 6 7 38.58651
+chimesFF: 	6 4 7 38.58651
+chimesFF: 	4 7 6 38.58651
+chimesFF: 	7 4 6 38.58651
+chimesFF: 	6 7 4 38.58651
+chimesFF: 	7 6 4 38.58651
+chimesFF: 	5 5 5 -593.56279
+chimesFF: 	5 5 6 -350.55040
+chimesFF: 	5 6 5 -350.55040
+chimesFF: 	6 5 5 -350.55040
+chimesFF: 	5 5 7 94.53670
+chimesFF: 	5 7 5 94.53670
+chimesFF: 	7 5 5 94.53670
+chimesFF: 	5 6 6 375.96148
+chimesFF: 	6 5 6 375.96148
+chimesFF: 	6 6 5 375.96148
+chimesFF: 	5 6 7 -242.62612
+chimesFF: 	6 5 7 -242.62612
+chimesFF: 	5 7 6 -242.62612
+chimesFF: 	7 5 6 -242.62612
+chimesFF: 	6 7 5 -242.62612
+chimesFF: 	7 6 5 -242.62612
+chimesFF: 	5 7 7 64.69021
+chimesFF: 	7 5 7 64.69021
+chimesFF: 	7 7 5 64.69021
+chimesFF: 	6 6 6 -239.08386
+chimesFF: 	6 6 7 133.87686
+chimesFF: 	6 7 6 133.87686
+chimesFF: 	7 6 6 133.87686
+chimesFF: 	6 7 7 -101.76037
+chimesFF: 	7 6 7 -101.76037
+chimesFF: 	7 7 6 -101.76037
+chimesFF: 	7 7 7 41.22920
+chimesFF: Built the following 3-body pair "slow" map:
+chimesFF: 	0 BiBiBiBiBiBi
+chimesFF: 	1 BiBiBiNiBiNi
+chimesFF: 	2 BiBiBiUBiU
+chimesFF: 	1 BiNiBiBiBiNi
+chimesFF: 	1 BiNiBiNiBiBi
+chimesFF: 	3 BiNiBiNiNiNi
+chimesFF: 	4 BiNiBiUNiU
+chimesFF: 	3 BiNiNiNiBiNi
+chimesFF: 	4 BiNiNiUBiU
+chimesFF: 	2 BiUBiBiBiU
+chimesFF: 	4 BiUBiNiNiU
+chimesFF: 	2 BiUBiUBiBi
+chimesFF: 	5 BiUBiUUU
+chimesFF: 	4 BiUNiUBiNi
+chimesFF: 	5 BiUUUBiU
+chimesFF: 	3 NiNiBiNiBiNi
+chimesFF: 	6 NiNiNiNiNiNi
+chimesFF: 	7 NiNiNiUNiU
+chimesFF: 	4 NiUBiNiBiU
+chimesFF: 	4 NiUBiUBiNi
+chimesFF: 	7 NiUNiNiNiU
+chimesFF: 	7 NiUNiUNiNi
+chimesFF: 	8 NiUNiUUU
+chimesFF: 	8 NiUUUNiU
+chimesFF: 	5 UUBiUBiU
+chimesFF: 	8 UUNiUNiU
+chimesFF: 	9 UUUUUU
+chimesFF: Built the following 3-body pair "fast" map:
+chimesFF: 	0 0
+chimesFF: 	1 1
+chimesFF: 	2 2
+chimesFF: 	3 1
+chimesFF: 	4 3
+chimesFF: 	5 4
+chimesFF: 	6 2
+chimesFF: 	7 4
+chimesFF: 	8 5
+chimesFF: 	9 1
+chimesFF: 	10 3
+chimesFF: 	11 4
+chimesFF: 	12 3
+chimesFF: 	13 6
+chimesFF: 	14 7
+chimesFF: 	15 4
+chimesFF: 	16 7
+chimesFF: 	17 8
+chimesFF: 	18 2
+chimesFF: 	19 4
+chimesFF: 	20 5
+chimesFF: 	21 4
+chimesFF: 	22 7
+chimesFF: 	23 8
+chimesFF: 	24 5
+chimesFF: 	25 8
+chimesFF: 	26 9
+chimesFF: Set the following special 3-body outer cutoffs: 
+chimesFF: 	0 5.00000 5.00000 5.00000
+chimesFF: 	1 5.00000 5.00000 5.00000
+chimesFF: 	2 5.00000 5.00000 5.00000
+chimesFF: 	3 5.00000 5.00000 5.00000
+chimesFF: 	4 5.00000 5.00000 5.00000
+chimesFF: 	5 5.00000 5.00000 5.00000
+chimesFF: 	6 5.00000 5.00000 5.00000
+chimesFF: 	7 5.00000 5.00000 5.00000
+chimesFF: 	8 5.00000 5.00000 5.00000
+chimesFF: 	9 5.00000 5.00000 5.00000
+chimesFF: Read 4B parameters for quadruplets: 0 Bi Bi Bi Bi
+chimesFF: Read 4B parameters for quadruplets: 1 Bi Bi Bi Ni
+chimesFF: Read 4B parameters for quadruplets: 2 Bi Bi Bi U
+chimesFF: Read 4B parameters for quadruplets: 3 Bi Bi Ni Ni
+chimesFF: Read 4B parameters for quadruplets: 4 Bi Bi Ni U
+chimesFF: Read 4B parameters for quadruplets: 5 Bi Bi U U
+chimesFF: Read 4B parameters for quadruplets: 6 Bi Ni Ni Ni
+chimesFF: Read 4B parameters for quadruplets: 7 Bi Ni Ni U
+chimesFF: Read 4B parameters for quadruplets: 8 Bi Ni U U
+chimesFF: Read 4B parameters for quadruplets: 9 Bi U U U
+chimesFF: Read 4B parameters for quadruplets: 10 Ni Ni Ni Ni
+chimesFF: Read 4B parameters for quadruplets: 11 Ni Ni Ni U
+chimesFF: Read 4B parameters for quadruplets: 12 Ni Ni U U
+chimesFF: Read 4B parameters for quadruplets: 13 Ni U U U
+chimesFF: Read 4B parameters for quadruplets: 14 U U U U
+chimesFF: Built the following 4-body pair "slow" map:
+chimesFF: 	0 BiBiBiBiBiBiBiBiBiBiBiBi
+chimesFF: 	1 BiBiBiBiBiNiBiBiBiNiBiNi
+chimesFF: 	2 BiBiBiBiBiUBiBiBiUBiU
+chimesFF: 	1 BiBiBiNiBiBiBiNiBiBiBiNi
+chimesFF: 	3 BiBiBiNiBiNiBiNiBiNiNiNi
+chimesFF: 	4 BiBiBiNiBiUBiNiBiUNiU
+chimesFF: 	2 BiBiBiUBiBiBiUBiBiBiU
+chimesFF: 	4 BiBiBiUBiNiBiUBiNiNiU
+chimesFF: 	5 BiBiBiUBiUBiUBiUUU
+chimesFF: 	1 BiNiBiBiBiBiBiNiBiNiBiBi
+chimesFF: 	3 BiNiBiBiBiNiBiNiNiNiBiNi
+chimesFF: 	4 BiNiBiBiBiUBiNiNiUBiU
+chimesFF: 	3 BiNiBiNiBiBiNiNiBiNiBiNi
+chimesFF: 	1 BiNiBiNiBiNiBiBiBiBiBiBi
+chimesFF: 	6 BiNiBiNiBiNiNiNiNiNiNiNi
+chimesFF: 	7 BiNiBiNiBiUNiNiNiUNiU
+chimesFF: 	3 BiNiBiNiNiNiBiBiBiNiBiNi
+chimesFF: 	4 BiNiBiNiNiUBiBiBiUBiU
+chimesFF: 	4 BiNiBiUBiBiNiUBiNiBiU
+chimesFF: 	7 BiNiBiUBiNiNiUNiNiNiU
+chimesFF: 	8 BiNiBiUBiUNiUNiUUU
+chimesFF: 	3 BiNiNiNiBiNiBiNiBiBiBiNi
+chimesFF: 	6 BiNiNiNiNiNiBiNiBiNiNiNi
+chimesFF: 	7 BiNiNiNiNiUBiNiBiUNiU
+chimesFF: 	4 BiNiNiUBiNiBiUBiBiBiU
+chimesFF: 	7 BiNiNiUNiNiBiUBiNiNiU
+chimesFF: 	8 BiNiNiUNiUBiUBiUUU
+chimesFF: 	2 BiUBiBiBiBiBiUBiUBiBi
+chimesFF: 	4 BiUBiBiBiNiBiUNiUBiNi
+chimesFF: 	5 BiUBiBiBiUBiUUUBiU
+chimesFF: 	4 BiUBiNiBiBiNiUBiUBiNi
+chimesFF: 	7 BiUBiNiBiNiNiUNiUNiNi
+chimesFF: 	8 BiUBiNiBiUNiUUUNiU
+chimesFF: 	5 BiUBiUBiBiUUBiUBiU
+chimesFF: 	8 BiUBiUBiNiUUNiUNiU
+chimesFF: 	2 BiUBiUBiUBiBiBiBiBiBi
+chimesFF: 	9 BiUBiUBiUUUUUUU
+chimesFF: 	4 BiUBiUNiUBiBiBiNiBiNi
+chimesFF: 	5 BiUBiUUUBiBiBiUBiU
+chimesFF: 	4 BiUNiUBiUBiNiBiBiBiNi
+chimesFF: 	7 BiUNiUNiUBiNiBiNiNiNi
+chimesFF: 	8 BiUNiUUUBiNiBiUNiU
+chimesFF: 	5 BiUUUBiUBiUBiBiBiU
+chimesFF: 	8 BiUUUNiUBiUBiNiNiU
+chimesFF: 	9 BiUUUUUBiUBiUUU
+chimesFF: 	3 NiNiBiNiBiNiBiNiBiNiBiBi
+chimesFF: 	6 NiNiBiNiNiNiBiNiNiNiBiNi
+chimesFF: 	7 NiNiBiNiNiUBiNiNiUBiU
+chimesFF: 	6 NiNiNiNiBiNiNiNiBiNiBiNi
+chimesFF: 	10 NiNiNiNiNiNiNiNiNiNiNiNi
+chimesFF: 	11 NiNiNiNiNiUNiNiNiUNiU
+chimesFF: 	7 NiNiNiUBiNiNiUBiNiBiU
+chimesFF: 	11 NiNiNiUNiNiNiUNiNiNiU
+chimesFF: 	12 NiNiNiUNiUNiUNiUUU
+chimesFF: 	4 NiUBiNiBiNiBiUBiUBiBi
+chimesFF: 	7 NiUBiNiNiNiBiUNiUBiNi
+chimesFF: 	8 NiUBiNiNiUBiUUUBiU
+chimesFF: 	4 NiUBiUBiUBiNiBiNiBiBi
+chimesFF: 	7 NiUBiUNiUBiNiNiNiBiNi
+chimesFF: 	8 NiUBiUUUBiNiNiUBiU
+chimesFF: 	7 NiUNiNiBiNiNiUBiUBiNi
+chimesFF: 	11 NiUNiNiNiNiNiUNiUNiNi
+chimesFF: 	12 NiUNiNiNiUNiUUUNiU
+chimesFF: 	8 NiUNiUBiNiUUBiUBiU
+chimesFF: 	7 NiUNiUBiUNiNiBiNiBiNi
+chimesFF: 	12 NiUNiUNiNiUUNiUNiU
+chimesFF: 	11 NiUNiUNiUNiNiNiNiNiNi
+chimesFF: 	13 NiUNiUNiUUUUUUU
+chimesFF: 	12 NiUNiUUUNiNiNiUNiU
+chimesFF: 	8 NiUUUBiUNiUBiNiBiU
+chimesFF: 	12 NiUUUNiUNiUNiNiNiU
+chimesFF: 	13 NiUUUUUNiUNiUUU
+chimesFF: 	5 UUBiUBiUBiUBiUBiBi
+chimesFF: 	8 UUBiUNiUBiUNiUBiNi
+chimesFF: 	9 UUBiUUUBiUUUBiU
+chimesFF: 	8 UUNiUBiUNiUBiUBiNi
+chimesFF: 	12 UUNiUNiUNiUNiUNiNi
+chimesFF: 	13 UUNiUUUNiUUUNiU
+chimesFF: 	9 UUUUBiUUUBiUBiU
+chimesFF: 	13 UUUUNiUUUNiUNiU
+chimesFF: 	14 UUUUUUUUUUUU
+chimesFF: Built the following 4-body pair "fast" map:
+chimesFF: 	0 0
+chimesFF: 	1 1
+chimesFF: 	2 2
+chimesFF: 	3 1
+chimesFF: 	4 3
+chimesFF: 	5 4
+chimesFF: 	6 2
+chimesFF: 	7 4
+chimesFF: 	8 5
+chimesFF: 	9 1
+chimesFF: 	10 3
+chimesFF: 	11 4
+chimesFF: 	12 3
+chimesFF: 	13 6
+chimesFF: 	14 7
+chimesFF: 	15 4
+chimesFF: 	16 7
+chimesFF: 	17 8
+chimesFF: 	18 2
+chimesFF: 	19 4
+chimesFF: 	20 5
+chimesFF: 	21 4
+chimesFF: 	22 7
+chimesFF: 	23 8
+chimesFF: 	24 5
+chimesFF: 	25 8
+chimesFF: 	26 9
+chimesFF: 	27 1
+chimesFF: 	28 3
+chimesFF: 	29 4
+chimesFF: 	30 3
+chimesFF: 	31 6
+chimesFF: 	32 7
+chimesFF: 	33 4
+chimesFF: 	34 7
+chimesFF: 	35 8
+chimesFF: 	36 3
+chimesFF: 	37 6
+chimesFF: 	38 7
+chimesFF: 	39 6
+chimesFF: 	40 10
+chimesFF: 	41 11
+chimesFF: 	42 7
+chimesFF: 	43 11
+chimesFF: 	44 12
+chimesFF: 	45 4
+chimesFF: 	46 7
+chimesFF: 	47 8
+chimesFF: 	48 7
+chimesFF: 	49 11
+chimesFF: 	50 12
+chimesFF: 	51 8
+chimesFF: 	52 12
+chimesFF: 	53 13
+chimesFF: 	54 2
+chimesFF: 	55 4
+chimesFF: 	56 5
+chimesFF: 	57 4
+chimesFF: 	58 7
+chimesFF: 	59 8
+chimesFF: 	60 5
+chimesFF: 	61 8
+chimesFF: 	62 9
+chimesFF: 	63 4
+chimesFF: 	64 7
+chimesFF: 	65 8
+chimesFF: 	66 7
+chimesFF: 	67 11
+chimesFF: 	68 12
+chimesFF: 	69 8
+chimesFF: 	70 12
+chimesFF: 	71 13
+chimesFF: 	72 5
+chimesFF: 	73 8
+chimesFF: 	74 9
+chimesFF: 	75 8
+chimesFF: 	76 12
+chimesFF: 	77 13
+chimesFF: 	78 9
+chimesFF: 	79 13
+chimesFF: 	80 14
+chimesFF: Set the following special 4-body outer cutoffs: 
+chimesFF: 	0 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	1 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	2 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	3 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	4 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	5 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	6 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	7 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	8 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	9 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	10 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	11 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	12 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	13 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	14 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	Setting 3-body max cutoff to: 5.00000
+chimesFF: 	Setting 4-body max cutoff to: 4.00000
+WARNING: Using 'neigh_modify every 1 delay 0 check yes' setting during minimization (../min.cpp:187)
+Neighbor list info ...
+  update every 1 steps, delay 0 steps, check yes
+  max neighbors/atom: 10000, page size: 100000
+  master list distance cutoff = 7
+  ghost atom cutoff = 7
+  binsize = 3.5, bins = 4 3 2
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair chimesFF, perpetual
+      attributes: full, newton on, ghost
+      pair build: full/bin/ghost
+      stencil: full/ghost/bin/3d
+      bin: standard
+Setting up cg style minimization ...
+  Unit style    : real
+  Current step  : 0
+Updating chimesFF neighbor lists...
+	Rank 0 3-body list size: 0
+	Rank 0 4-body list size: 0
+	...update complete
+Per MPI rank memory allocation (min/avg/max) = 4.281 | 4.282 | 4.282 Mbytes
+Time Step Temp TotEng PotEng KinEng Press Volume Density Enthalpy Pxx Pyy Pzz Pxy Pxz Pyz Cella Cellb Cellc CellAlpha CellBeta CellGamma 
+                   0        0                    0    -1603.12658677404    -1603.12658677404                    0     8331.14810256241     561.072958879207     9.89589913229334    -1534.95552117823     18001.5738815756     7017.16114644841    -25.2907203367731   -0.225631750716401     715.726447463242   -0.307682475197075             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                   1        1                    0    -1614.60380952665    -1614.60380952665                    0     10803.4130285989     561.072958879207     9.89589913229334    -1526.20300700045     13584.5854658237     19569.3388185275    -743.685198554443   -0.014323066996694     970.360095524341  -0.0497629330723195             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                   2        2                    0    -1617.80314537148    -1617.80314537148                    0     7947.10250768804     561.072958879207     9.89589913229334    -1552.77459952417     6877.03029586911     15117.5123222626     1846.76490493243 -0.000613929233928946    -1058.04268137602 -0.00784074859586556             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                   3        3                    0    -1618.42622352942    -1618.42622352942                    0     3854.99110993996     561.072958879207     9.89589913229334    -1586.88208956472     4216.72708169709     9957.64865282931    -2609.40240470651 0.000872854262833787    -1775.95959794008  0.00897411470964959             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                   4        4                    0    -1619.09249960308    -1619.09249960308                    0    -4592.67897503989     561.072958879207     9.89589913229334    -1656.67289258297    -4365.26319458631     4848.79264119492    -14261.5663717283  0.00272618857918163     2837.18797931254  -0.0152758075744423             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                   5        5                    0    -1620.27015049641    -1620.27015049641                    0     -7311.9970598262     561.072958879207     9.89589913229334    -1680.10183576539    -8658.30253068756     3812.45873345443    -17090.1473822455 -0.000656396019514025     8485.38863334677    0.006166727722784             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                   6        6                    0     -1620.4032803977     -1620.4032803977                    0    -4605.66068096525     561.072958879207     9.89589913229334    -1658.08989843988    -2005.36528546418      5526.6186802106    -17338.2354376422 0.000657615410363017     6343.07729963069 -0.000625324095802493             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                   7        7                    0    -1620.69388507557    -1620.69388507557                    0    -4013.32923886259     561.072958879207     9.89589913229334    -1653.53364826691    -1832.67337366257     5442.65194987707    -15649.9662928023 0.000219302964960031     7448.19017581823 5.94008169608671e-05             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                   8        8                    0     -1620.7439854997     -1620.7439854997                    0    -3649.00072887387     561.072958879207     9.89589913229334     -1650.6025674124    -1544.09195024953     6045.32463175606    -15448.2348681281 7.91889786884839e-05     6949.96740391716 -1.92789919176032e-05             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                   9        9                    0    -1620.77535923681    -1620.77535923681                    0    -3924.60224732199     561.072958879207     9.89589913229334    -1652.88909841729     -1900.9986270377     5604.26949322971     -15477.077608158 6.67738283725351e-05     7243.75842497607 4.78493540200381e-05             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  10       10                    0     -1620.7794165087     -1620.7794165087                    0    -3726.97267778891     561.072958879207     9.89589913229334    -1651.27601742895    -1817.78049555469     5919.54898351058    -15282.6865213226 6.26360751210505e-06      7104.6927489864 6.13147273109443e-07             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  11       11                    0    -1620.78439281673    -1620.78439281673                    0    -3898.63861342742     561.072958879207     9.89589913229334    -1652.68568005571     -2029.6780233157     5695.85250111234    -15362.0903180789 1.71274530209189e-05     7227.57358379114 1.25502802000806e-05             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  12       12                    0    -1620.78527313263    -1620.78527313263                    0    -3818.50347591207     561.072958879207     9.89589913229334    -1652.03084069782    -1997.37322408286     5828.97894861742    -15287.1161522708 -1.33338485531418e-06     7161.86121829813 -6.10691686905824e-07             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  13       13                    0    -1620.78617288102    -1620.78617288102                    0    -3903.39981637184     561.072958879207     9.89589913229334    -1652.72641948962     -2104.4674894294     5724.65548148238    -15330.3874411685  4.6938257701581e-06     7219.87949022645 3.32911624837834e-06             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  14       14                    0    -1620.78636754695    -1620.78636754695                    0    -3866.69565050965     561.072958879207     9.89589913229334    -1652.42627594671    -2088.65139615404     5786.51560187305     -15297.951157248 -1.23589067220312e-06      7186.6216898216 -6.3393471177927e-07             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  15       15                    0    -1620.78658279732    -1620.78658279732                    0    -3907.70931554831     561.072958879207     9.89589913229334    -1652.76209263103    -2140.43113010566     5736.86322481837    -15319.5600413577 1.34865981610573e-06     7214.77256916056 9.34306427425655e-07             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  16       16                    0    -1620.78667227774    -1620.78667227774                    0    -3896.33146270174     561.072958879207     9.89589913229334     -1652.6690808554    -2135.59269796868      5756.3148883273    -15309.7165784638 5.04954131952732e-08     7203.81413720308 1.07231171801207e-07             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  17       17                    0    -1620.78667819722    -1620.78667819722                    0    -3902.04013505849     561.072958879207     9.89589913229334    -1652.71579897743    -2152.22976408502     5755.08038272407    -15308.9710238145 -3.7733981997049e-07     7204.77649503111 -1.93486472909889e-07             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  18       18                    0    -1620.78669226696    -1620.78669226696                    0    -3908.60993449153     561.072958879207     9.89589913229334    -1652.76957157151     -2162.0846628809     5748.15256859113    -15311.8977091848 -3.08073874574141e-08     7208.76855643192 2.38098405546243e-08             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  19       19                    0    -1620.78669388466    -1620.78669388466                    0    -3913.38155249913     561.072958879207     9.89589913229334    -1652.80861778189    -2172.22223681337     5745.10548119425    -15313.0279018783 3.30150352180343e-07     7210.41343104976 3.14174795484136e-07             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  20       20                    0    -1620.78669471481    -1620.78669471481                    0    -3914.52108846167     561.072958879207     9.89589913229334    -1652.81794306288    -2176.50537502064     5745.51503859704    -15312.5729289614 2.41194250874219e-07     7210.19436206219 3.64506877408583e-07             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  21       21                    0     -1620.7879812504     -1620.7879812504                    0    -3969.91896171666     561.072958879207     9.89589913229334    -1653.27253231318    -2327.43988367062     5724.49613764071      -15306.81313912 0.000402980123574843     7221.92158010628 0.000518282023025585             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  22       22                    0    -1620.79013583784    -1620.79013583784                    0    -3999.37288546203     561.072958879207     9.89589913229334    -1653.51569874471     -2405.8573504105     5709.97018630736    -15302.2314922829  0.00114041885656179     7224.37915639164  0.00139392875063779             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  23       23                    0    -1620.79507938837    -1620.79507938837                    0     -4030.5002377062     561.072958879207     9.89589913229334    -1653.77534725855    -2484.89667337524     5688.16701195604    -15294.7710516994  0.00296193058931467     7219.92823021273   0.0033996612330057             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  24       24                    0    -1620.80488467735    -1620.80488467735                    0    -4048.03613070143     561.072958879207     9.89589913229334     -1653.9286430361    -2519.10707425593     5658.65264014051    -15283.6539579889  0.00685732386512126      7198.2792827528  0.00735670893974016             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  25       25                    0    -1620.82198607183    -1620.82198607183                    0    -4024.71989479231     561.072958879207     9.89589913229334    -1653.75495528267    -2427.28278728141     5623.93298194349     -15270.809879039    0.013847401168589     7143.43187899992   0.0140680164523881             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  26       26                    0    -1620.85298883147    -1620.85298883147                    0    -3903.32571950979     561.072958879207     9.89589913229334    -1652.79262912962    -2033.94065444722     5589.87017258094    -15265.9066766631    0.025013498790178     7016.12047895415   0.0253384844589784             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  27       27                    0    -1620.96884204292    -1620.96884204292                    0    -3214.89392577123     561.072958879207     9.89589913229334    -1647.27526968042     88.9917619885081     5561.34225141671    -15295.0157907189   0.0544584870948044     6445.23314292374   0.0817611945035305             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  28       28                    0    -1621.11055571478    -1621.11055571478                    0    -2684.03899602225     561.072958879207     9.89589913229334    -1643.07317073578     1900.16259399919     5335.16172257497    -15287.4413046409    0.144892628051917     6063.93742043632     0.29057473268978             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  29       29                    0    -1621.17990006181    -1621.17990006181                    0    -3131.87706776926     561.072958879207     9.89589913229334    -1646.80702784739     2754.85380074646     4298.94420499515    -16449.4292090494  -0.0523610940589228     5763.62508546804      0.4962006270909             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  30       30                    0    -1621.31904695514    -1621.31904695514                    0    -4302.40821912916     561.072958879207     9.89589913229334     -1656.5242490852     2609.72125309986     2973.51553592027    -18490.4614464076   -0.526313904195929     6402.26749342771     1.78616704560979             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  31       31                    0    -1621.36831044344    -1621.36831044344                    0    -5382.55328211465     561.072958879207     9.89589913229334    -1665.41198705929     1282.66654835206     2162.75162748452    -19593.0780221805    -1.24785229352658     7132.87815383562     1.83662096158473             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  32       32                    0    -1621.37714965954    -1621.37714965954                    0    -5262.50510073193     561.072958879207     9.89589913229334    -1664.43851119144     1272.32002806853     2202.61579651036    -19262.4511267747    -1.26357994630903     7079.67201490273     1.10094023459278             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  33       33                    0    -1621.39100794366    -1621.39100794366                    0    -4986.07054084966     561.072958879207     9.89589913229334    -1662.19039570164     1492.80633331275     2371.75159026021    -18822.7695461219   -0.897298036872072      7118.9469047489    -2.64879775487733             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  34       34                    0    -1621.45472018844    -1621.45472018844                    0    -5165.34268328969     561.072958879207     9.89589913229334     -1663.7210333727     1636.65589034546      1760.0840245208    -18892.7679647353    -0.38436174766483     7023.96975272908    -36.2521489478216             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  35       35                    0    -1621.62256125437    -1621.62256125437                    0    -5931.53677511562     561.072958879207     9.89589913229334    -1670.15839060255     1704.20160556899    -248.264263386854     -19250.547667529     28.9177221156731     6819.74772124818    -97.0989831064776             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  36       36                    0    -1621.92784730983    -1621.92784730983                    0    -6731.43841159028     561.072958879207     9.89589913229334    -1677.00901065747     2367.98659413008    -3118.77312414606    -19443.5287047549     8.74575045263254     6431.97388635817    -121.426964011345             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  37       37                    0    -1622.38543989313    -1622.38543989313                    0    -6687.52909255537     561.072958879207     9.89589913229334    -1677.10730761533     3188.60845569955    -4146.11710712912    -19105.0786262365     -352.80116195219     6456.13403622112     148.234857812014             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  38       38                    0    -1622.85195499845    -1622.85195499845                    0    -6098.22730883829     561.072958879207     9.89589913229334    -1672.75175857548     3440.73314039586     -3212.4936897288    -18522.9213771819    -850.214155345835     6725.44713726867     816.344840212905             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  39       39                    0    -1624.19049652884    -1624.19049652884                    0    -6320.94170613594     561.072958879207     9.89589913229334    -1675.91269932388     2910.34278599765    -1683.49176853571    -20189.6761358698    -1563.11724621758     7247.77208232147     788.152310226618             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  40       40                    0     -1624.6830201633     -1624.6830201633                    0    -6534.24605133121     561.072958879207     9.89589913229334     -1678.1506227915     3469.69440595917    -2118.66885698708    -20953.7637029657    -1622.34594220356     7096.43991669706     539.293805528362             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  41       41                    0    -1624.95624479052    -1624.95624479052                    0    -7634.00247753229     561.072958879207     9.89589913229334    -1687.42279528845     2468.33665918108    -3265.66008667954    -22104.6840050984    -1871.40781716569     6630.71957413594     558.124480770104             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  42       42                    0    -1625.24825178392    -1625.24825178392                    0    -9456.54729650999     561.072958879207     9.89589913229334      -1702.628091648     787.717092543307    -6575.06179623238    -22582.2971858409     -2029.7046800708     6601.89018121288     811.355095318307             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  43       43                    0    -1625.68747395854    -1625.68747395854                    0    -12803.9949738008     561.072958879207     9.89589913229334    -1730.45838554261    -3738.13598738512    -10937.6351706014    -23736.2137634159    -1886.65248930787     7956.58816104171     173.531231374216             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  44       44                    0    -1626.20624911056    -1626.20624911056                    0     -16395.569310818     561.072958879207     9.89589913229334    -1760.36584118703    -9601.11862105061    -13351.1860265316    -26234.4032848718    -1781.28014125019     8925.02060956985     -626.36563321622             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  45       45                    0    -1626.43808342451    -1626.43808342451                    0    -17154.5450476219     561.072958879207     9.89589913229334    -1766.80812622185    -10520.8936919282    -13624.2322010692    -27318.5092498684    -1693.58657056593     10547.0280379178    -954.707772388887             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  46       46                    0    -1626.64017585342    -1626.64017585342                    0    -18273.2144401068     561.072958879207     9.89589913229334    -1776.16392515031    -12225.8958106182    -14505.3052478525    -28088.4422618498    -1842.90291539678     11241.5860124079    -1392.97718090218             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  47       47                    0    -1626.81668924994    -1626.81668924994                    0    -20678.9279395565     561.072958879207     9.89589913229334    -1796.02560687618    -15480.8224844623    -16955.4307329279    -29600.5306012793    -2041.80834894288     11520.3261813928    -979.641462350546             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  48       48                    0    -1626.89028191024    -1626.89028191024                    0    -21035.4875339848     561.072958879207     9.89589913229334     -1799.0168103149    -15762.5539587199    -17750.8346002157    -29593.0740430189    -2037.30924932833     11822.7242287072    -725.015294183043             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  49       49                    0     -1626.9467041981     -1626.9467041981                    0    -21800.4329324708     561.072958879207     9.89589913229334    -1805.33253111664    -17148.9446617209    -18170.5075656196     -30081.846570072    -2092.68926316578      11833.853436799    -729.762060430206             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  50       50                    0    -1626.97623120271    -1626.97623120271                    0    -22333.5425436104     561.072958879207     9.89589913229334    -1809.72432005963    -17824.2824298708    -18813.9674914488    -30362.3777095116    -2154.60571331923     11879.7139863295    -664.653000924161             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+                  51       51                    0     -1627.0006354837     -1627.0006354837                    0    -22734.5632520898     561.072958879207     9.89589913229334    -1813.03014590299    -18495.3571555199    -19251.8052029549    -30456.5273977945    -2166.71765282813     11978.5869753359    -619.528511877557             9.226588             9.155142     6.81213918293424                   90      102.82408953029                   90 
+Loop time of 0.0190178 on 112 procs for 51 steps with 16 atoms
+
+84.7% CPU use with 112 MPI tasks x no OpenMP threads
+
+Minimization stats:
+  Stopping criterion = max force evaluations
+  Energy initial, next-to-last, final = 
+     -1603.12658677404  -1626.97623120271   -1627.0006354837
+  Force two-norm initial, final = 70.562316 1.1626807
+  Force max component initial, final = 23.211790 0.51268955
+  Final line search alpha, max atom move = 0.11343597 0.058157434
+  Iterations, force evaluations = 51 100
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 5.2452e-05 | 0.00034361 | 0.0054579  |   0.0 |  1.81
+Neigh   | 0          | 0          | 0          |   0.0 |  0.00
+Comm    | 0.004041   | 0.0073674  | 0.0096679  |   2.2 | 38.74
+Output  | 0.0040569  | 0.0040765  | 0.0043399  |   0.0 | 21.44
+Modify  | 0          | 0          | 0          |   0.0 |  0.00
+Other   |            | 0.00723    |            |       | 38.02
+
+Nlocal:       0.142857 ave           1 max           0 min
+Histogram: 96 0 0 0 0 0 0 0 0 16
+Nghost:        109.107 ave         125 max          93 min
+Histogram: 24 0 0 24 24 0 0 8 16 16
+Neighs:        0.00000 ave           0 max           0 min
+Histogram: 112 0 0 0 0 0 0 0 0 0
+FullNghs:      5.14286 ave          37 max           0 min
+Histogram: 96 0 0 0 0 0 0 0 0 16
+
+Total # of neighbors = 576
+Ave neighs/atom = 36.000000
+Neighbor list builds = 0
+Dangerous builds not checked
+Total wall time: 0:00:00

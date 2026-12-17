@@ -1,0 +1,89 @@
+LAMMPS (29 Oct 2020)
+variable p0 equal 0.0
+
+units            real
+newton           on
+
+atom_style       charge
+atom_modify      map array
+atom_modify      sort 0 0.0
+
+read_data        data.lammps
+Reading data file ...
+  triclinic box = (0.0000000 0.0000000 0.0000000) to (5.5981215 4.8481154 5.5532558) with tilt (-2.7990607 0.0000000 0.0000000)
+  4 by 4 by 7 MPI processor grid
+  reading atoms ...
+  8 atoms
+  read_data CPU = 0.024 seconds
+neighbor         1.0 bin
+neigh_modify     delay 0 every 1 check no page 100000 one 10000
+
+pair_style       chimesFF
+pair_coeff       * * ../../../1-fit/ChIMES_params.txt
+
+thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz pxy pxz pyz cella cellb cellc cellalpha cellbeta cellgamma
+thermo_modify    format float %20.15g flush yes
+thermo           1
+atom_modify      sort 0 0.0
+
+minimize         1.0e-16 1.0e-16 100 100
+WARNING: Using 'neigh_modify every 1 delay 0 check yes' setting during minimization (../min.cpp:187)
+Neighbor list info ...
+  update every 1 steps, delay 0 steps, check yes
+  max neighbors/atom: 10000, page size: 100000
+  master list distance cutoff = 7
+  ghost atom cutoff = 7
+  binsize = 3.5, bins = 3 2 2
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair chimesFF, perpetual
+      attributes: full, newton on, ghost
+      pair build: full/bin/ghost
+      stencil: full/ghost/bin/3d
+      bin: standard
+WARNING: Proc sub-domain size < neighbor skin, could lead to lost atoms (../domain.cpp:963)
+Per MPI rank memory allocation (min/avg/max) = 4.329 | 4.329 | 4.330 Mbytes
+Time Step Temp TotEng PotEng KinEng Press Volume Density Enthalpy Pxx Pyy Pzz Pxy Pxz Pyz Cella Cellb Cellc CellAlpha CellBeta CellGamma 
+                   0        0                    0    -2484.99586199078    -2484.99586199078                    0     103915.060474645     150.717243642277     20.9800158141957    -2256.58469793428     129174.228320149     129174.228349429      53396.724754356 -3.96016424089339e-05 7.88197712975609e-11 2.62900935343675e-11          5.598121451      5.5981214507183            5.5532558                   90                   90     119.999999995756 
+                   1        1                    0    -2484.99586199602    -2484.99586199602                    0     103915.060449446     150.717243642277     20.9800158141957    -2256.58469799491      129174.22829922      129174.22830553     53396.7247435888 -4.15009151359266e-05 5.42470071890484e-10 7.45976898895637e-11          5.598121451      5.5981214507183            5.5532558                   90                   90     119.999999995756 
+                   2        2                    0    -2484.99586199633    -2484.99586199633                    0     103915.060448382     150.717243642277     20.9800158141957    -2256.58469799756     129174.228297815     129174.228303873     53396.7247434563 -4.14228479532816e-05 -6.4805964662643e-10 -5.52974470895546e-11          5.598121451      5.5981214507183            5.5532558                   90                   90     119.999999995756 
+                   3        3                    0    -2484.99586199634    -2484.99586199634                    0     103915.060448274     150.717243642277     20.9800158141957    -2256.58469799781     129174.228297639     129174.228303704     53396.7247434783 -4.1419738196358e-05 -5.85529124582167e-10 -4.23443906567503e-10          5.598121451      5.5981214507183            5.5532558                   90                   90     119.999999995756 
+                   4        4                    0    -2484.99586199634    -2484.99586199634                    0     103915.060448274     150.717243642277     20.9800158141957    -2256.58469799781     129174.228297638     129174.228303704     53396.7247434805 -4.14196153577269e-05 -2.45222678655095e-11 -8.6785982959841e-10          5.598121451      5.5981214507183            5.5532558                   90                   90     119.999999995756 
+Loop time of 0.00677232 on 112 procs for 4 steps with 8 atoms
+
+49.1% CPU use with 112 MPI tasks x no OpenMP threads
+
+Minimization stats:
+  Stopping criterion = energy tolerance
+  Energy initial, next-to-last, final = 
+     -2484.99586199078  -2484.99586199634  -2484.99586199634
+  Force two-norm initial, final = 0.0025618507 7.8984622e-09
+  Force max component initial, final = 0.00088415328 2.6996645e-09
+  Final line search alpha, max atom move = 1.0000000 2.6996645e-09
+  Iterations, force evaluations = 4 8
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 6.1989e-06 | 5.0724e-05 | 0.0018306  |   0.0 |  0.75
+Neigh   | 0          | 0          | 0          |   0.0 |  0.00
+Comm    | 0.00070381 | 0.0012169  | 0.0028307  |   2.2 | 17.97
+Output  | 0.0011418  | 0.0011853  | 0.0012848  |   0.1 | 17.50
+Modify  | 0          | 0          | 0          |   0.0 |  0.00
+Other   |            | 0.004319   |            |       | 63.78
+
+Nlocal:      0.0714286 ave           1 max           0 min
+Histogram: 104 0 0 0 0 0 0 0 0 8
+Nghost:        190.214 ave         216 max         179 min
+Histogram: 80 0 0 0 0 0 0 0 0 32
+Neighs:        0.00000 ave           0 max           0 min
+Histogram: 112 0 0 0 0 0 0 0 0 0
+FullNghs:      5.00000 ave          70 max           0 min
+Histogram: 104 0 0 0 0 0 0 0 0 8
+
+Total # of neighbors = 560
+Ave neighs/atom = 70.000000
+Neighbor list builds = 0
+Dangerous builds not checked
+
+write_dump       all custom dump_xyz_vxyz id type element x y z vx vy vz modify element Bi Ni U
+Total wall time: 0:00:00

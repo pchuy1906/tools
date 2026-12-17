@@ -1,0 +1,96 @@
+LAMMPS (29 Oct 2020)
+variable p0 equal 0.0
+
+units            real
+newton           on
+
+atom_style       charge
+atom_modify      map array
+atom_modify      sort 0 0.0
+
+read_data        data.lammps
+Reading data file ...
+  triclinic box = (0.0000000 0.0000000 0.0000000) to (6.4612860 5.8697300 5.9678080) with tilt (0.0000000 0.0000000 0.0000000)
+  7 by 4 by 4 MPI processor grid
+  reading atoms ...
+  4 atoms
+  read_data CPU = 0.007 seconds
+neighbor         1.0 bin
+neigh_modify     delay 0 every 1 check no page 100000 one 10000
+
+pair_style       chimesFF
+pair_coeff       * * ../../../1-fit/ChIMES_params.txt
+
+thermo_style     custom time step temp etotal pe ke press vol density enthalpy pxx pyy pzz pxy pxz pyz cella cellb cellc cellalpha cellbeta cellgamma
+thermo_modify    format float %20.15g flush yes
+thermo           1
+atom_modify      sort 0 0.0
+
+minimize         1.0e-16 1.0e-16 100 100
+WARNING: Using 'neigh_modify every 1 delay 0 check yes' setting during minimization (../min.cpp:187)
+Neighbor list info ...
+  update every 1 steps, delay 0 steps, check yes
+  max neighbors/atom: 10000, page size: 100000
+  master list distance cutoff = 7
+  ghost atom cutoff = 7
+  binsize = 3.5, bins = 2 2 2
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair chimesFF, perpetual
+      attributes: full, newton on, ghost
+      pair build: full/bin/ghost
+      stencil: full/ghost/bin/3d
+      bin: standard
+WARNING: Proc sub-domain size < neighbor skin, could lead to lost atoms (../domain.cpp:963)
+Per MPI rank memory allocation (min/avg/max) = 4.304 | 4.304 | 4.304 Mbytes
+Time Step Temp TotEng PotEng KinEng Press Volume Density Enthalpy Pxx Pyy Pzz Pxy Pxz Pyz Cella Cellb Cellc CellAlpha CellBeta CellGamma 
+                   0        0                    0    -366.287256831521    -366.287256831521                    0     11210.5682115808     226.335111707131     6.13285469170876    -329.282679600612     17924.9869154938                    0     15706.7177192484                    0  -0.0166636994056775                    0             6.461286              5.86973             5.967808                   90                   90                   90 
+                   1        1                    0    -366.507162545071    -366.507162545071                    0     9810.55556125901     226.335111707131     6.13285469170876    -334.123838694483     11057.7569888126                    0     18373.9096949644                    0    0.279645349332699                    0             6.461286              5.86973             5.967808                   90                   90                   90 
+                   2        2                    0     -366.51160658599     -366.51160658599                    0     9858.95781502249     226.335111707131     6.13285469170876    -333.968513408482     11641.8329689676                    0     17935.0404760999                    0   -0.682828801750173                    0             6.461286              5.86973             5.967808                   90                   90                   90 
+                   3        3                    0     -366.51180647142     -366.51180647142                    0     9873.59290799885     226.335111707131     6.13285469170876    -333.920404821219     11786.8765941048                    0     17833.9021298918                    0     1.87870230280361                    0             6.461286              5.86973             5.967808                   90                   90                   90 
+                   4        4                    0    -366.511807700037    -366.511807700037                    0     9874.14801134858     226.335111707131     6.13285469170876     -333.91857372837     11792.1800169676                    0     17830.2640170782                    0    -1.11165459285905                    0             6.461286              5.86973             5.967808                   90                   90                   90 
+                   5        5                    0    -366.511808364205    -366.511808364205                    0     9875.02160709471     226.335111707131     6.13285469170876    -333.915690770527     11800.5149856863                    0     17824.5498355978                    0   0.0215887744817211                    0             6.461286              5.86973             5.967808                   90                   90                   90 
+                   6        6                    0    -366.511808370281    -366.511808370281                    0     9875.01847754386     226.335111707131     6.13285469170876    -333.915701106829     11800.4849126593                    0     17824.5705199723                    0 -0.00149432367732144                    0             6.461286              5.86973             5.967808                   90                   90                   90 
+                   7        7                    0    -366.511808370337    -366.511808370337                    0     9875.00991863238     226.335111707131     6.13285469170876      -333.9157293587     11800.4033547137                    0     17824.6264011835                    0  0.00412753078224593                    0             6.461286              5.86973             5.967808                   90                   90                   90 
+                   8        8                    0    -366.511808370337    -366.511808370337                    0     9875.00966343941     226.335111707131     6.13285469170876    -333.915730201058      11800.400922878                    0     17824.6280674403                    0 6.96746656810585e-08                    0             6.461286              5.86973             5.967808                   90                   90                   90 
+                   9        9                    0    -366.511808370338    -366.511808370338                    0     9875.00966362508     226.335111707131     6.13285469170876    -333.915730200446     11800.4009246585                    0     17824.6280662168                    0 -9.95144795185126e-09                    0             6.461286              5.86973             5.967808                   90                   90                   90 
+                  10       10                    0    -366.511808370337    -366.511808370337                    0     9875.00966405074     226.335111707131     6.13285469170876    -333.915730199041     11800.4009287055                    0     17824.6280634467                    0 2.60114231425876e-08                    0             6.461286              5.86973             5.967808                   90                   90                   90 
+                  11       11                    0    -366.511808370337    -366.511808370337                    0     9875.00966405074     226.335111707131     6.13285469170876    -333.915730199041     11800.4009287055                    0     17824.6280634467                    0 2.60114231425876e-08                    0             6.461286              5.86973             5.967808                   90                   90                   90 
+Loop time of 0.0068559 on 112 procs for 11 steps with 4 atoms
+
+52.3% CPU use with 112 MPI tasks x no OpenMP threads
+
+Minimization stats:
+  Stopping criterion = linesearch alpha is zero
+  Energy initial, next-to-last, final = 
+     -366.287256831521  -366.511808370337  -366.511808370337
+  Force two-norm initial, final = 4.3988364 3.8199279e-09
+  Force max component initial, final = 2.1996727 2.8119409e-09
+  Final line search alpha, max atom move = 0.5 1.4059705e-09
+  Iterations, force evaluations = 11 22
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 1.2875e-05 | 1.7881e-05 | 0.00025821 |   0.0 |  0.26
+Neigh   | 0          | 0          | 0          |   0.0 |  0.00
+Comm    | 0.0009284  | 0.0013562  | 0.0020514  |   0.9 | 19.78
+Output  | 0.0014706  | 0.0015027  | 0.0015585  |   0.0 | 21.92
+Modify  | 0          | 0          | 0          |   0.0 |  0.00
+Other   |            | 0.003979   |            |       | 58.04
+
+Nlocal:      0.0357143 ave           1 max           0 min
+Histogram: 108 0 0 0 0 0 0 0 0 4
+Nghost:        58.8929 ave          75 max          44 min
+Histogram: 32 24 0 0 0 0 0 16 16 24
+Neighs:        0.00000 ave           0 max           0 min
+Histogram: 112 0 0 0 0 0 0 0 0 0
+FullNghs:      1.00000 ave          28 max           0 min
+Histogram: 108 0 0 0 0 0 0 0 0 4
+
+Total # of neighbors = 112
+Ave neighs/atom = 28.000000
+Neighbor list builds = 0
+Dangerous builds not checked
+
+write_dump       all custom dump_xyz_vxyz id type element x y z vx vy vz modify element Bi Ni U
+Total wall time: 0:00:00

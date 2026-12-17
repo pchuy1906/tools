@@ -1,0 +1,2828 @@
+LAMMPS (29 Oct 2020)
+Reading data file ...
+  triclinic box = (0.0000000 0.0000000 0.0000000) to (10.440771 10.440771 5.5836499) with tilt (0.0000000 0.0000000 0.0000000)
+  7 by 4 by 4 MPI processor grid
+  reading atoms ...
+  30 atoms
+  read_data CPU = 0.007 seconds
+chimesFF: 
+chimesFF: 01000011011010001001001010011010100010101010011 0100010101101110110011101101001011011101100101	 
+chimesFF: 
+chimesFF: 	   _____  _		 _____	__	__	______	 _____	 ______		   _			  
+chimesFF: 	  / ____|| |	|_	 _||  \/  ||  ____| / ____| |	____|		   (_)			  
+chimesFF: 	 | |	 | |__	  | |  | \	 / || |__	| (___	 | |__	  _ __	  __ _	_  _ __	   ___	  
+chimesFF: 	 | |	 | '_ \   | |	| |\/| ||	__|	  \___ \	|  __|	| '_ \	 / _` || || '_ \  / _ \ 
+chimesFF: 	 | |____ | | | | _| |_ | |	| || |____	____) | | |____ | | | || (_| || || | | ||  __/	  
+chimesFF: 	  \_____||_| |_||_____||_|	 |_||______||_____/	 |______||_| |_| \__, ||_||_| |_| \___|	  
+chimesFF: 									 __/ |			  
+chimesFF: 									|___/			  
+chimesFF: 
+chimesFF: 			  Copyright (C) 2020 R.K. Lindsey, L.E. Fried, N. Goldman			  
+chimesFF: 
+chimesFF: 01000011011010001001001010011010100010101010011 0100010101101110110011101101001011011101100101	  
+chimesFF: 
+
+************************* WARNING (pair_style chimesFF) ************************
+Assuming n-body interactions have longer cutoffs than all (n+1)-body interactions
+************************* WARNING (pair_style chimesFF) ************************
+
+chimesFF: Reading parameters from file: ../../../1-fit/ChIMES_params.txt
+chimesFF: Using respective 2, 3, and 4-body orders of: 12 8 3
+chimesFF: Note: Ignoring polynomial domain; assuming [-1,1]
+chimesFF: Will consider 3 atom types:
+chimesFF: 	0 Bi
+chimesFF: 	1 Ni
+chimesFF: 	2 U
+chimesFF: Will consider 6 atom pair types
+chimesFF: Detected version 2 pair specification (no S_DELTA)
+chimesFF: 	0 Bi Bi
+chimesFF: 	1 Ni Ni
+chimesFF: 	2 U U
+chimesFF: 	3 Bi Ni
+chimesFF: 	4 Bi U
+chimesFF: 	5 Ni U
+chimesFF: Read the following pair type information:
+chimesFF: 	Bi Bi r_cut_in: 2.50300 r_cut_out: 6.00000 MORSE 2.96000
+chimesFF: 	Ni Ni r_cut_in: 2.07200 r_cut_out: 6.00000 MORSE 2.48000
+chimesFF: 	U U r_cut_in: 2.33000 r_cut_out: 6.00000 MORSE 3.92000
+chimesFF: 	Bi Ni r_cut_in: 2.39300 r_cut_out: 6.00000 MORSE 2.72000
+chimesFF: 	Bi U r_cut_in: 3.01800 r_cut_out: 6.00000 MORSE 3.44000
+chimesFF: 	Ni U r_cut_in: 2.61200 r_cut_out: 6.00000 MORSE 3.20000
+chimesFF: Will use cutoff style TERSOFF
+ 0.95000
+chimesFF: Will use penalty distance: 0.30000
+chimesFF: Will use penalty scaling: 100000.00000
+chimesFF: Will use single atom energy offsets: 
+chimesFF: 	1 Bi -70.04253
+chimesFF: 	2 Ni -112.04395
+chimesFF: 	3 U -206.43469
+chimesFF: Read 2B parameters for pair: 0 Bi Bi
+chimesFF: 	0 -67.28139
+chimesFF: 	1 29.88717
+chimesFF: 	2 -42.19967
+chimesFF: 	3 17.83768
+chimesFF: 	4 -30.33714
+chimesFF: 	5 13.32537
+chimesFF: 	6 -16.76301
+chimesFF: 	7 6.41944
+chimesFF: 	8 -9.02877
+chimesFF: 	9 2.34984
+chimesFF: 	10 -2.13510
+chimesFF: 	11 -1.30146
+chimesFF: Read 2B parameters for pair: 1 Ni Ni
+chimesFF: 	0 13.21853
+chimesFF: 	1 -10.70671
+chimesFF: 	2 8.64319
+chimesFF: 	3 -4.03203
+chimesFF: 	4 3.11218
+chimesFF: 	5 -3.47758
+chimesFF: 	6 5.86601
+chimesFF: 	7 -4.19742
+chimesFF: 	8 -0.07953
+chimesFF: 	9 -0.21676
+chimesFF: 	10 0.59312
+chimesFF: 	11 -0.14901
+chimesFF: Read 2B parameters for pair: 2 U U
+chimesFF: 	0 71.51846
+chimesFF: 	1 59.78105
+chimesFF: 	2 86.91844
+chimesFF: 	3 23.27740
+chimesFF: 	4 53.60883
+chimesFF: 	5 11.94216
+chimesFF: 	6 20.24895
+chimesFF: 	7 -1.40662
+chimesFF: 	8 10.34732
+chimesFF: 	9 -1.49559
+chimesFF: 	10 0.74903
+chimesFF: 	11 1.22149
+chimesFF: Read 2B parameters for pair: 3 Bi Ni
+chimesFF: 	0 -93.60110
+chimesFF: 	1 0.00000
+chimesFF: 	2 -58.43751
+chimesFF: 	3 -15.79041
+chimesFF: 	4 -45.27527
+chimesFF: 	5 0.55782
+chimesFF: 	6 -11.95064
+chimesFF: 	7 -6.63884
+chimesFF: 	8 -12.43049
+chimesFF: 	9 9.66356
+chimesFF: 	10 -2.89392
+chimesFF: 	11 0.53261
+chimesFF: Read 2B parameters for pair: 4 Bi U
+chimesFF: 	0 0.00000
+chimesFF: 	1 -54.36274
+chimesFF: 	2 0.00000
+chimesFF: 	3 59.26125
+chimesFF: 	4 -12.33629
+chimesFF: 	5 0.00000
+chimesFF: 	6 -29.75046
+chimesFF: 	7 42.19238
+chimesFF: 	8 -18.38447
+chimesFF: 	9 1.49080
+chimesFF: 	10 1.28782
+chimesFF: 	11 0.52474
+chimesFF: Read 2B parameters for pair: 5 Ni U
+chimesFF: 	0 0.00000
+chimesFF: 	1 21.68704
+chimesFF: 	2 0.00000
+chimesFF: 	3 14.91381
+chimesFF: 	4 0.00000
+chimesFF: 	5 24.39974
+chimesFF: 	6 -2.12163
+chimesFF: 	7 -1.22844
+chimesFF: 	8 1.07300
+chimesFF: 	9 3.75528
+chimesFF: 	10 3.43778
+chimesFF: 	11 -2.19909
+chimesFF: Built the following 2-body pair "slow" map:
+chimesFF: 	0 BiBi(i: 0)
+chimesFF: 	3 BiNi(i: 1)
+chimesFF: 	4 BiU(i: 2)
+chimesFF: 	3 NiBi(i: 3)
+chimesFF: 	1 NiNi(i: 4)
+chimesFF: 	5 NiU(i: 5)
+chimesFF: 	4 UBi(i: 6)
+chimesFF: 	5 UNi(i: 7)
+chimesFF: 	2 UU(i: 8)
+chimesFF: Built the following 2-body pair "fast" map:
+chimesFF: 	BiBi: 0 0
+chimesFF: 	BiNi: 1 3
+chimesFF: 	BiU: 2 4
+chimesFF: 	NiBi: 3 3
+chimesFF: 	NiNi: 4 1
+chimesFF: 	NiU: 5 5
+chimesFF: 	UBi: 6 4
+chimesFF: 	UNi: 7 5
+chimesFF: 	UU: 8 2
+chimesFF: Read 3B parameters for triplet: 0 Bi Bi Bi
+chimesFF: 	0 1 1 16814.98852
+chimesFF: 	1 0 1 16814.98852
+chimesFF: 	1 1 0 16814.98852
+chimesFF: 	0 1 2 3063.70264
+chimesFF: 	1 0 2 3063.70264
+chimesFF: 	0 2 1 3063.70264
+chimesFF: 	2 0 1 3063.70264
+chimesFF: 	1 2 0 3063.70264
+chimesFF: 	2 1 0 3063.70264
+chimesFF: 	0 1 4 -7432.34372
+chimesFF: 	1 0 4 -7432.34372
+chimesFF: 	0 4 1 -7432.34372
+chimesFF: 	4 0 1 -7432.34372
+chimesFF: 	1 4 0 -7432.34372
+chimesFF: 	4 1 0 -7432.34372
+chimesFF: 	0 1 5 4114.52801
+chimesFF: 	1 0 5 4114.52801
+chimesFF: 	0 5 1 4114.52801
+chimesFF: 	5 0 1 4114.52801
+chimesFF: 	1 5 0 4114.52801
+chimesFF: 	5 1 0 4114.52801
+chimesFF: 	0 1 6 -434.85665
+chimesFF: 	1 0 6 -434.85665
+chimesFF: 	0 6 1 -434.85665
+chimesFF: 	6 0 1 -434.85665
+chimesFF: 	1 6 0 -434.85665
+chimesFF: 	6 1 0 -434.85665
+chimesFF: 	0 1 7 4829.28413
+chimesFF: 	1 0 7 4829.28413
+chimesFF: 	0 7 1 4829.28413
+chimesFF: 	7 0 1 4829.28413
+chimesFF: 	1 7 0 4829.28413
+chimesFF: 	7 1 0 4829.28413
+chimesFF: 	0 2 2 748.83692
+chimesFF: 	2 0 2 748.83692
+chimesFF: 	2 2 0 748.83692
+chimesFF: 	0 2 3 262.76775
+chimesFF: 	2 0 3 262.76775
+chimesFF: 	0 3 2 262.76775
+chimesFF: 	3 0 2 262.76775
+chimesFF: 	2 3 0 262.76775
+chimesFF: 	3 2 0 262.76775
+chimesFF: 	0 2 4 368.81652
+chimesFF: 	2 0 4 368.81652
+chimesFF: 	0 4 2 368.81652
+chimesFF: 	4 0 2 368.81652
+chimesFF: 	2 4 0 368.81652
+chimesFF: 	4 2 0 368.81652
+chimesFF: 	0 2 5 799.59067
+chimesFF: 	2 0 5 799.59067
+chimesFF: 	0 5 2 799.59067
+chimesFF: 	5 0 2 799.59067
+chimesFF: 	2 5 0 799.59067
+chimesFF: 	5 2 0 799.59067
+chimesFF: 	0 2 6 -68.29225
+chimesFF: 	2 0 6 -68.29225
+chimesFF: 	0 6 2 -68.29225
+chimesFF: 	6 0 2 -68.29225
+chimesFF: 	2 6 0 -68.29225
+chimesFF: 	6 2 0 -68.29225
+chimesFF: 	0 2 7 217.02819
+chimesFF: 	2 0 7 217.02819
+chimesFF: 	0 7 2 217.02819
+chimesFF: 	7 0 2 217.02819
+chimesFF: 	2 7 0 217.02819
+chimesFF: 	7 2 0 217.02819
+chimesFF: 	0 3 3 -9415.66952
+chimesFF: 	3 0 3 -9415.66952
+chimesFF: 	3 3 0 -9415.66952
+chimesFF: 	0 3 4 -6036.82908
+chimesFF: 	3 0 4 -6036.82908
+chimesFF: 	0 4 3 -6036.82908
+chimesFF: 	4 0 3 -6036.82908
+chimesFF: 	3 4 0 -6036.82908
+chimesFF: 	4 3 0 -6036.82908
+chimesFF: 	0 3 6 90.27987
+chimesFF: 	3 0 6 90.27987
+chimesFF: 	0 6 3 90.27987
+chimesFF: 	6 0 3 90.27987
+chimesFF: 	3 6 0 90.27987
+chimesFF: 	6 3 0 90.27987
+chimesFF: 	0 3 7 913.82375
+chimesFF: 	3 0 7 913.82375
+chimesFF: 	0 7 3 913.82375
+chimesFF: 	7 0 3 913.82375
+chimesFF: 	3 7 0 913.82375
+chimesFF: 	7 3 0 913.82375
+chimesFF: 	0 4 4 3207.16812
+chimesFF: 	4 0 4 3207.16812
+chimesFF: 	4 4 0 3207.16812
+chimesFF: 	0 4 5 -979.25664
+chimesFF: 	4 0 5 -979.25664
+chimesFF: 	0 5 4 -979.25664
+chimesFF: 	5 0 4 -979.25664
+chimesFF: 	4 5 0 -979.25664
+chimesFF: 	5 4 0 -979.25664
+chimesFF: 	0 4 6 1851.63987
+chimesFF: 	4 0 6 1851.63987
+chimesFF: 	0 6 4 1851.63987
+chimesFF: 	6 0 4 1851.63987
+chimesFF: 	4 6 0 1851.63987
+chimesFF: 	6 4 0 1851.63987
+chimesFF: 	0 4 7 -278.67146
+chimesFF: 	4 0 7 -278.67146
+chimesFF: 	0 7 4 -278.67146
+chimesFF: 	7 0 4 -278.67146
+chimesFF: 	4 7 0 -278.67146
+chimesFF: 	7 4 0 -278.67146
+chimesFF: 	0 5 5 3503.66328
+chimesFF: 	5 0 5 3503.66328
+chimesFF: 	5 5 0 3503.66328
+chimesFF: 	0 5 6 1641.18217
+chimesFF: 	5 0 6 1641.18217
+chimesFF: 	0 6 5 1641.18217
+chimesFF: 	6 0 5 1641.18217
+chimesFF: 	5 6 0 1641.18217
+chimesFF: 	6 5 0 1641.18217
+chimesFF: 	0 5 7 -150.49708
+chimesFF: 	5 0 7 -150.49708
+chimesFF: 	0 7 5 -150.49708
+chimesFF: 	7 0 5 -150.49708
+chimesFF: 	5 7 0 -150.49708
+chimesFF: 	7 5 0 -150.49708
+chimesFF: 	0 6 6 1086.93029
+chimesFF: 	6 0 6 1086.93029
+chimesFF: 	6 6 0 1086.93029
+chimesFF: 	0 6 7 964.92130
+chimesFF: 	6 0 7 964.92130
+chimesFF: 	0 7 6 964.92130
+chimesFF: 	7 0 6 964.92130
+chimesFF: 	6 7 0 964.92130
+chimesFF: 	7 6 0 964.92130
+chimesFF: 	0 7 7 -1137.22836
+chimesFF: 	7 0 7 -1137.22836
+chimesFF: 	7 7 0 -1137.22836
+chimesFF: 	1 1 5 -6090.28109
+chimesFF: 	1 5 1 -6090.28109
+chimesFF: 	5 1 1 -6090.28109
+chimesFF: 	1 1 6 -14726.77450
+chimesFF: 	1 6 1 -14726.77450
+chimesFF: 	6 1 1 -14726.77450
+chimesFF: 	1 1 7 2577.36325
+chimesFF: 	1 7 1 2577.36325
+chimesFF: 	7 1 1 2577.36325
+chimesFF: 	1 2 2 10727.02687
+chimesFF: 	2 1 2 10727.02687
+chimesFF: 	2 2 1 10727.02687
+chimesFF: 	1 2 3 -19420.95323
+chimesFF: 	2 1 3 -19420.95323
+chimesFF: 	1 3 2 -19420.95323
+chimesFF: 	3 1 2 -19420.95323
+chimesFF: 	2 3 1 -19420.95323
+chimesFF: 	3 2 1 -19420.95323
+chimesFF: 	1 2 6 6650.89766
+chimesFF: 	2 1 6 6650.89766
+chimesFF: 	1 6 2 6650.89766
+chimesFF: 	6 1 2 6650.89766
+chimesFF: 	2 6 1 6650.89766
+chimesFF: 	6 2 1 6650.89766
+chimesFF: 	1 2 7 7571.87186
+chimesFF: 	2 1 7 7571.87186
+chimesFF: 	1 7 2 7571.87186
+chimesFF: 	7 1 2 7571.87186
+chimesFF: 	2 7 1 7571.87186
+chimesFF: 	7 2 1 7571.87186
+chimesFF: 	1 3 3 2648.11835
+chimesFF: 	3 1 3 2648.11835
+chimesFF: 	3 3 1 2648.11835
+chimesFF: 	1 3 4 -4956.93231
+chimesFF: 	3 1 4 -4956.93231
+chimesFF: 	1 4 3 -4956.93231
+chimesFF: 	4 1 3 -4956.93231
+chimesFF: 	3 4 1 -4956.93231
+chimesFF: 	4 3 1 -4956.93231
+chimesFF: 	1 3 5 1668.96123
+chimesFF: 	3 1 5 1668.96123
+chimesFF: 	1 5 3 1668.96123
+chimesFF: 	5 1 3 1668.96123
+chimesFF: 	3 5 1 1668.96123
+chimesFF: 	5 3 1 1668.96123
+chimesFF: 	1 3 6 -9201.71365
+chimesFF: 	3 1 6 -9201.71365
+chimesFF: 	1 6 3 -9201.71365
+chimesFF: 	6 1 3 -9201.71365
+chimesFF: 	3 6 1 -9201.71365
+chimesFF: 	6 3 1 -9201.71365
+chimesFF: 	1 4 4 12951.31320
+chimesFF: 	4 1 4 12951.31320
+chimesFF: 	4 4 1 12951.31320
+chimesFF: 	1 4 5 10861.50002
+chimesFF: 	4 1 5 10861.50002
+chimesFF: 	1 5 4 10861.50002
+chimesFF: 	5 1 4 10861.50002
+chimesFF: 	4 5 1 10861.50002
+chimesFF: 	5 4 1 10861.50002
+chimesFF: 	1 4 6 11759.71400
+chimesFF: 	4 1 6 11759.71400
+chimesFF: 	1 6 4 11759.71400
+chimesFF: 	6 1 4 11759.71400
+chimesFF: 	4 6 1 11759.71400
+chimesFF: 	6 4 1 11759.71400
+chimesFF: 	1 4 7 7641.53560
+chimesFF: 	4 1 7 7641.53560
+chimesFF: 	1 7 4 7641.53560
+chimesFF: 	7 1 4 7641.53560
+chimesFF: 	4 7 1 7641.53560
+chimesFF: 	7 4 1 7641.53560
+chimesFF: 	1 5 5 6274.17906
+chimesFF: 	5 1 5 6274.17906
+chimesFF: 	5 5 1 6274.17906
+chimesFF: 	1 5 6 2528.20928
+chimesFF: 	5 1 6 2528.20928
+chimesFF: 	1 6 5 2528.20928
+chimesFF: 	6 1 5 2528.20928
+chimesFF: 	5 6 1 2528.20928
+chimesFF: 	6 5 1 2528.20928
+chimesFF: 	1 5 7 343.03468
+chimesFF: 	5 1 7 343.03468
+chimesFF: 	1 7 5 343.03468
+chimesFF: 	7 1 5 343.03468
+chimesFF: 	5 7 1 343.03468
+chimesFF: 	7 5 1 343.03468
+chimesFF: 	1 6 6 6815.67197
+chimesFF: 	6 1 6 6815.67197
+chimesFF: 	6 6 1 6815.67197
+chimesFF: 	1 6 7 2458.25962
+chimesFF: 	6 1 7 2458.25962
+chimesFF: 	1 7 6 2458.25962
+chimesFF: 	7 1 6 2458.25962
+chimesFF: 	6 7 1 2458.25962
+chimesFF: 	7 6 1 2458.25962
+chimesFF: 	1 7 7 -790.45789
+chimesFF: 	7 1 7 -790.45789
+chimesFF: 	7 7 1 -790.45789
+chimesFF: 	2 2 2 855.27093
+chimesFF: 	2 2 4 -1370.12137
+chimesFF: 	2 4 2 -1370.12137
+chimesFF: 	4 2 2 -1370.12137
+chimesFF: 	2 2 5 1573.51558
+chimesFF: 	2 5 2 1573.51558
+chimesFF: 	5 2 2 1573.51558
+chimesFF: 	2 2 6 -1532.18046
+chimesFF: 	2 6 2 -1532.18046
+chimesFF: 	6 2 2 -1532.18046
+chimesFF: 	2 2 7 712.55367
+chimesFF: 	2 7 2 712.55367
+chimesFF: 	7 2 2 712.55367
+chimesFF: 	2 3 3 -32960.53034
+chimesFF: 	3 2 3 -32960.53034
+chimesFF: 	3 3 2 -32960.53034
+chimesFF: 	2 3 4 -6085.94194
+chimesFF: 	3 2 4 -6085.94194
+chimesFF: 	2 4 3 -6085.94194
+chimesFF: 	4 2 3 -6085.94194
+chimesFF: 	3 4 2 -6085.94194
+chimesFF: 	4 3 2 -6085.94194
+chimesFF: 	2 3 5 -8632.26382
+chimesFF: 	3 2 5 -8632.26382
+chimesFF: 	2 5 3 -8632.26382
+chimesFF: 	5 2 3 -8632.26382
+chimesFF: 	3 5 2 -8632.26382
+chimesFF: 	5 3 2 -8632.26382
+chimesFF: 	2 3 6 3506.29883
+chimesFF: 	3 2 6 3506.29883
+chimesFF: 	2 6 3 3506.29883
+chimesFF: 	6 2 3 3506.29883
+chimesFF: 	3 6 2 3506.29883
+chimesFF: 	6 3 2 3506.29883
+chimesFF: 	2 3 7 255.54837
+chimesFF: 	3 2 7 255.54837
+chimesFF: 	2 7 3 255.54837
+chimesFF: 	7 2 3 255.54837
+chimesFF: 	3 7 2 255.54837
+chimesFF: 	7 3 2 255.54837
+chimesFF: 	2 4 4 978.77883
+chimesFF: 	4 2 4 978.77883
+chimesFF: 	4 4 2 978.77883
+chimesFF: 	2 4 5 -822.65922
+chimesFF: 	4 2 5 -822.65922
+chimesFF: 	2 5 4 -822.65922
+chimesFF: 	5 2 4 -822.65922
+chimesFF: 	4 5 2 -822.65922
+chimesFF: 	5 4 2 -822.65922
+chimesFF: 	2 4 6 590.05192
+chimesFF: 	4 2 6 590.05192
+chimesFF: 	2 6 4 590.05192
+chimesFF: 	6 2 4 590.05192
+chimesFF: 	4 6 2 590.05192
+chimesFF: 	6 4 2 590.05192
+chimesFF: 	2 5 6 3793.12736
+chimesFF: 	5 2 6 3793.12736
+chimesFF: 	2 6 5 3793.12736
+chimesFF: 	6 2 5 3793.12736
+chimesFF: 	5 6 2 3793.12736
+chimesFF: 	6 5 2 3793.12736
+chimesFF: 	2 5 7 -1411.19979
+chimesFF: 	5 2 7 -1411.19979
+chimesFF: 	2 7 5 -1411.19979
+chimesFF: 	7 2 5 -1411.19979
+chimesFF: 	5 7 2 -1411.19979
+chimesFF: 	7 5 2 -1411.19979
+chimesFF: 	2 6 6 499.22287
+chimesFF: 	6 2 6 499.22287
+chimesFF: 	6 6 2 499.22287
+chimesFF: 	2 6 7 2025.35115
+chimesFF: 	6 2 7 2025.35115
+chimesFF: 	2 7 6 2025.35115
+chimesFF: 	7 2 6 2025.35115
+chimesFF: 	6 7 2 2025.35115
+chimesFF: 	7 6 2 2025.35115
+chimesFF: 	2 7 7 -2153.53576
+chimesFF: 	7 2 7 -2153.53576
+chimesFF: 	7 7 2 -2153.53576
+chimesFF: 	3 3 4 -15272.55054
+chimesFF: 	3 4 3 -15272.55054
+chimesFF: 	4 3 3 -15272.55054
+chimesFF: 	3 3 5 -562.23425
+chimesFF: 	3 5 3 -562.23425
+chimesFF: 	5 3 3 -562.23425
+chimesFF: 	3 3 6 -9324.83439
+chimesFF: 	3 6 3 -9324.83439
+chimesFF: 	6 3 3 -9324.83439
+chimesFF: 	3 3 7 -3456.84253
+chimesFF: 	3 7 3 -3456.84253
+chimesFF: 	7 3 3 -3456.84253
+chimesFF: 	3 4 4 1055.66394
+chimesFF: 	4 3 4 1055.66394
+chimesFF: 	4 4 3 1055.66394
+chimesFF: 	3 4 5 -851.57301
+chimesFF: 	4 3 5 -851.57301
+chimesFF: 	3 5 4 -851.57301
+chimesFF: 	5 3 4 -851.57301
+chimesFF: 	4 5 3 -851.57301
+chimesFF: 	5 4 3 -851.57301
+chimesFF: 	3 4 6 5309.42916
+chimesFF: 	4 3 6 5309.42916
+chimesFF: 	3 6 4 5309.42916
+chimesFF: 	6 3 4 5309.42916
+chimesFF: 	4 6 3 5309.42916
+chimesFF: 	6 4 3 5309.42916
+chimesFF: 	3 4 7 1540.65426
+chimesFF: 	4 3 7 1540.65426
+chimesFF: 	3 7 4 1540.65426
+chimesFF: 	7 3 4 1540.65426
+chimesFF: 	4 7 3 1540.65426
+chimesFF: 	7 4 3 1540.65426
+chimesFF: 	3 5 5 22.90230
+chimesFF: 	5 3 5 22.90230
+chimesFF: 	5 5 3 22.90230
+chimesFF: 	3 5 6 -1206.78247
+chimesFF: 	5 3 6 -1206.78247
+chimesFF: 	3 6 5 -1206.78247
+chimesFF: 	6 3 5 -1206.78247
+chimesFF: 	5 6 3 -1206.78247
+chimesFF: 	6 5 3 -1206.78247
+chimesFF: 	3 5 7 -2821.83179
+chimesFF: 	5 3 7 -2821.83179
+chimesFF: 	3 7 5 -2821.83179
+chimesFF: 	7 3 5 -2821.83179
+chimesFF: 	5 7 3 -2821.83179
+chimesFF: 	7 5 3 -2821.83179
+chimesFF: 	3 6 6 3369.37086
+chimesFF: 	6 3 6 3369.37086
+chimesFF: 	6 6 3 3369.37086
+chimesFF: 	3 6 7 479.40708
+chimesFF: 	6 3 7 479.40708
+chimesFF: 	3 7 6 479.40708
+chimesFF: 	7 3 6 479.40708
+chimesFF: 	6 7 3 479.40708
+chimesFF: 	7 6 3 479.40708
+chimesFF: 	3 7 7 -1887.87153
+chimesFF: 	7 3 7 -1887.87153
+chimesFF: 	7 7 3 -1887.87153
+chimesFF: 	4 4 5 -93.12302
+chimesFF: 	4 5 4 -93.12302
+chimesFF: 	5 4 4 -93.12302
+chimesFF: 	4 4 6 -215.82304
+chimesFF: 	4 6 4 -215.82304
+chimesFF: 	6 4 4 -215.82304
+chimesFF: 	4 4 7 201.98701
+chimesFF: 	4 7 4 201.98701
+chimesFF: 	7 4 4 201.98701
+chimesFF: 	4 5 5 702.56291
+chimesFF: 	5 4 5 702.56291
+chimesFF: 	5 5 4 702.56291
+chimesFF: 	4 5 6 2480.36888
+chimesFF: 	5 4 6 2480.36888
+chimesFF: 	4 6 5 2480.36888
+chimesFF: 	6 4 5 2480.36888
+chimesFF: 	5 6 4 2480.36888
+chimesFF: 	6 5 4 2480.36888
+chimesFF: 	4 5 7 -713.34016
+chimesFF: 	5 4 7 -713.34016
+chimesFF: 	4 7 5 -713.34016
+chimesFF: 	7 4 5 -713.34016
+chimesFF: 	5 7 4 -713.34016
+chimesFF: 	7 5 4 -713.34016
+chimesFF: 	4 6 6 -151.69604
+chimesFF: 	6 4 6 -151.69604
+chimesFF: 	6 6 4 -151.69604
+chimesFF: 	4 6 7 1299.33905
+chimesFF: 	6 4 7 1299.33905
+chimesFF: 	4 7 6 1299.33905
+chimesFF: 	7 4 6 1299.33905
+chimesFF: 	6 7 4 1299.33905
+chimesFF: 	7 6 4 1299.33905
+chimesFF: 	4 7 7 -1273.60085
+chimesFF: 	7 4 7 -1273.60085
+chimesFF: 	7 7 4 -1273.60085
+chimesFF: 	5 5 5 -2206.25539
+chimesFF: 	5 5 6 -210.10928
+chimesFF: 	5 6 5 -210.10928
+chimesFF: 	6 5 5 -210.10928
+chimesFF: 	5 5 7 -2959.05934
+chimesFF: 	5 7 5 -2959.05934
+chimesFF: 	7 5 5 -2959.05934
+chimesFF: 	5 6 6 1309.93071
+chimesFF: 	6 5 6 1309.93071
+chimesFF: 	6 6 5 1309.93071
+chimesFF: 	5 6 7 -272.67504
+chimesFF: 	6 5 7 -272.67504
+chimesFF: 	5 7 6 -272.67504
+chimesFF: 	7 5 6 -272.67504
+chimesFF: 	6 7 5 -272.67504
+chimesFF: 	7 6 5 -272.67504
+chimesFF: 	5 7 7 -1660.82115
+chimesFF: 	7 5 7 -1660.82115
+chimesFF: 	7 7 5 -1660.82115
+chimesFF: 	6 6 6 1.09515
+chimesFF: 	6 6 7 704.43569
+chimesFF: 	6 7 6 704.43569
+chimesFF: 	7 6 6 704.43569
+chimesFF: 	6 7 7 -388.82110
+chimesFF: 	7 6 7 -388.82110
+chimesFF: 	7 7 6 -388.82110
+chimesFF: 	7 7 7 -744.88709
+chimesFF: Read 3B parameters for triplet: 1 Bi Bi Ni
+chimesFF: 	0 1 3 -26.95169
+chimesFF: 	0 3 1 -26.95169
+chimesFF: 	0 1 5 11.76053
+chimesFF: 	0 5 1 11.76053
+chimesFF: 	0 2 4 -346.74662
+chimesFF: 	0 4 2 -346.74662
+chimesFF: 	0 2 5 74.19633
+chimesFF: 	0 5 2 74.19633
+chimesFF: 	0 2 6 348.50941
+chimesFF: 	0 6 2 348.50941
+chimesFF: 	0 3 6 -12.71657
+chimesFF: 	0 6 3 -12.71657
+chimesFF: 	0 3 7 -186.71403
+chimesFF: 	0 7 3 -186.71403
+chimesFF: 	0 4 4 -181.72058
+chimesFF: 	0 4 5 -117.52598
+chimesFF: 	0 5 4 -117.52598
+chimesFF: 	0 4 6 104.86010
+chimesFF: 	0 6 4 104.86010
+chimesFF: 	0 5 5 -35.56478
+chimesFF: 	0 5 6 111.14267
+chimesFF: 	0 6 5 111.14267
+chimesFF: 	0 5 7 76.12173
+chimesFF: 	0 7 5 76.12173
+chimesFF: 	0 7 7 -40.72097
+chimesFF: 	1 0 3 -492.45353
+chimesFF: 	1 3 0 -492.45353
+chimesFF: 	1 0 7 240.45195
+chimesFF: 	1 7 0 240.45195
+chimesFF: 	1 2 6 6.86905
+chimesFF: 	1 6 2 6.86905
+chimesFF: 	1 2 7 71.52073
+chimesFF: 	1 7 2 71.52073
+chimesFF: 	1 4 6 576.20388
+chimesFF: 	1 6 4 576.20388
+chimesFF: 	1 7 7 182.17955
+chimesFF: 	2 0 1 -66.75557
+chimesFF: 	2 1 0 -66.75557
+chimesFF: 	2 0 6 -133.66402
+chimesFF: 	2 6 0 -133.66402
+chimesFF: 	2 0 7 -9.33956
+chimesFF: 	2 7 0 -9.33956
+chimesFF: 	2 4 6 -111.50392
+chimesFF: 	2 6 4 -111.50392
+chimesFF: 	2 5 7 193.54697
+chimesFF: 	2 7 5 193.54697
+chimesFF: 	2 6 6 -95.17030
+chimesFF: 	2 6 7 -32.83267
+chimesFF: 	2 7 6 -32.83267
+chimesFF: 	3 0 1 101.96710
+chimesFF: 	3 1 0 101.96710
+chimesFF: 	3 0 4 -150.41168
+chimesFF: 	3 4 0 -150.41168
+chimesFF: 	3 1 4 -23.79373
+chimesFF: 	3 4 1 -23.79373
+chimesFF: 	3 1 6 -49.00424
+chimesFF: 	3 6 1 -49.00424
+chimesFF: 	3 2 5 -297.60478
+chimesFF: 	3 5 2 -297.60478
+chimesFF: 	3 2 6 -33.75442
+chimesFF: 	3 6 2 -33.75442
+chimesFF: 	3 3 4 2.23528
+chimesFF: 	3 4 3 2.23528
+chimesFF: 	3 4 7 -32.80365
+chimesFF: 	3 7 4 -32.80365
+chimesFF: 	3 5 7 -115.50916
+chimesFF: 	3 7 5 -115.50916
+chimesFF: 	4 0 3 77.70865
+chimesFF: 	4 3 0 77.70865
+chimesFF: 	4 0 4 -35.13660
+chimesFF: 	4 4 0 -35.13660
+chimesFF: 	4 1 7 56.30246
+chimesFF: 	4 7 1 56.30246
+chimesFF: 	4 2 3 163.84010
+chimesFF: 	4 3 2 163.84010
+chimesFF: 	4 2 4 126.44022
+chimesFF: 	4 4 2 126.44022
+chimesFF: 	4 2 6 -29.95278
+chimesFF: 	4 6 2 -29.95278
+chimesFF: 	4 3 5 79.52178
+chimesFF: 	4 5 3 79.52178
+chimesFF: 	4 3 7 264.57316
+chimesFF: 	4 7 3 264.57316
+chimesFF: 	4 4 7 -40.67825
+chimesFF: 	4 7 4 -40.67825
+chimesFF: 	4 5 5 -41.90548
+chimesFF: 	4 6 7 100.36575
+chimesFF: 	4 7 6 100.36575
+chimesFF: 	5 0 2 -258.63149
+chimesFF: 	5 2 0 -258.63149
+chimesFF: 	5 0 4 -65.35154
+chimesFF: 	5 4 0 -65.35154
+chimesFF: 	5 0 5 -147.56180
+chimesFF: 	5 5 0 -147.56180
+chimesFF: 	5 0 7 -264.65475
+chimesFF: 	5 7 0 -264.65475
+chimesFF: 	5 1 5 -113.23231
+chimesFF: 	5 5 1 -113.23231
+chimesFF: 	5 1 6 34.86347
+chimesFF: 	5 6 1 34.86347
+chimesFF: 	5 1 7 281.72269
+chimesFF: 	5 7 1 281.72269
+chimesFF: 	5 2 4 64.90948
+chimesFF: 	5 4 2 64.90948
+chimesFF: 	5 2 6 -39.66526
+chimesFF: 	5 6 2 -39.66526
+chimesFF: 	5 3 3 -185.28653
+chimesFF: 	5 3 7 96.74859
+chimesFF: 	5 7 3 96.74859
+chimesFF: 	5 4 4 64.07578
+chimesFF: 	5 4 6 -154.08756
+chimesFF: 	5 6 4 -154.08756
+chimesFF: 	5 4 7 -53.36751
+chimesFF: 	5 7 4 -53.36751
+chimesFF: 	5 5 6 14.63055
+chimesFF: 	5 6 5 14.63055
+chimesFF: 	5 5 7 -20.98288
+chimesFF: 	5 7 5 -20.98288
+chimesFF: 	5 6 6 253.41556
+chimesFF: 	5 6 7 -74.08353
+chimesFF: 	5 7 6 -74.08353
+chimesFF: 	6 0 1 157.26166
+chimesFF: 	6 1 0 157.26166
+chimesFF: 	6 0 2 -278.28716
+chimesFF: 	6 2 0 -278.28716
+chimesFF: 	6 0 3 242.36552
+chimesFF: 	6 3 0 242.36552
+chimesFF: 	6 0 4 44.44559
+chimesFF: 	6 4 0 44.44559
+chimesFF: 	6 0 5 -27.59874
+chimesFF: 	6 5 0 -27.59874
+chimesFF: 	6 0 7 13.93915
+chimesFF: 	6 7 0 13.93915
+chimesFF: 	6 1 2 -149.25204
+chimesFF: 	6 2 1 -149.25204
+chimesFF: 	6 1 4 -77.51659
+chimesFF: 	6 4 1 -77.51659
+chimesFF: 	6 1 6 90.19151
+chimesFF: 	6 6 1 90.19151
+chimesFF: 	6 2 4 137.99814
+chimesFF: 	6 4 2 137.99814
+chimesFF: 	6 2 7 160.03501
+chimesFF: 	6 7 2 160.03501
+chimesFF: 	6 3 6 129.30962
+chimesFF: 	6 6 3 129.30962
+chimesFF: 	6 4 5 34.28254
+chimesFF: 	6 5 4 34.28254
+chimesFF: 	6 4 6 -23.49221
+chimesFF: 	6 6 4 -23.49221
+chimesFF: 	6 5 6 14.31303
+chimesFF: 	6 6 5 14.31303
+chimesFF: 	6 5 7 42.32395
+chimesFF: 	6 7 5 42.32395
+chimesFF: 	6 6 6 132.48034
+chimesFF: 	6 7 7 26.99973
+chimesFF: 	7 0 6 -10.54828
+chimesFF: 	7 6 0 -10.54828
+chimesFF: 	7 1 3 -53.46323
+chimesFF: 	7 3 1 -53.46323
+chimesFF: 	7 2 3 101.34415
+chimesFF: 	7 3 2 101.34415
+chimesFF: 	7 3 5 142.76086
+chimesFF: 	7 5 3 142.76086
+chimesFF: 	7 3 7 66.34640
+chimesFF: 	7 7 3 66.34640
+chimesFF: 	7 4 4 -30.98271
+chimesFF: 	7 4 5 -19.83632
+chimesFF: 	7 5 4 -19.83632
+chimesFF: 	7 4 6 -23.65155
+chimesFF: 	7 6 4 -23.65155
+chimesFF: 	7 4 7 29.92291
+chimesFF: 	7 7 4 29.92291
+chimesFF: 	7 5 7 -66.43215
+chimesFF: 	7 7 5 -66.43215
+chimesFF: 	7 6 6 167.73466
+chimesFF: 	7 7 7 -4.28189
+chimesFF: Read 3B parameters for triplet: 2 Bi Bi U
+chimesFF: 	0 1 3 -50.95740
+chimesFF: 	0 3 1 -50.95740
+chimesFF: 	0 1 4 -124.61954
+chimesFF: 	0 4 1 -124.61954
+chimesFF: 	0 5 7 20.14935
+chimesFF: 	0 7 5 20.14935
+chimesFF: 	0 6 7 24.18066
+chimesFF: 	0 7 6 24.18066
+chimesFF: 	2 0 1 -60.99742
+chimesFF: 	2 1 0 -60.99742
+chimesFF: 	3 0 3 -138.21571
+chimesFF: 	3 3 0 -138.21571
+chimesFF: 	3 4 5 0.96912
+chimesFF: 	3 5 4 0.96912
+chimesFF: 	3 4 7 -21.84269
+chimesFF: 	3 7 4 -21.84269
+chimesFF: 	4 0 3 47.65678
+chimesFF: 	4 3 0 47.65678
+chimesFF: 	4 5 6 -3.18396
+chimesFF: 	4 6 5 -3.18396
+chimesFF: 	4 6 7 -21.23989
+chimesFF: 	4 7 6 -21.23989
+chimesFF: 	5 0 3 -61.44575
+chimesFF: 	5 3 0 -61.44575
+chimesFF: 	5 0 7 32.97917
+chimesFF: 	5 7 0 32.97917
+chimesFF: 	5 3 6 -23.77514
+chimesFF: 	5 6 3 -23.77514
+chimesFF: 	5 5 6 25.45842
+chimesFF: 	5 6 5 25.45842
+chimesFF: 	6 0 3 38.11284
+chimesFF: 	6 3 0 38.11284
+chimesFF: 	6 0 6 -2.56072
+chimesFF: 	6 6 0 -2.56072
+chimesFF: 	6 3 5 6.91812
+chimesFF: 	6 5 3 6.91812
+chimesFF: 	6 5 7 5.07981
+chimesFF: 	6 7 5 5.07981
+chimesFF: 	7 0 1 26.38797
+chimesFF: 	7 1 0 26.38797
+chimesFF: 	7 3 6 -0.64480
+chimesFF: 	7 6 3 -0.64480
+chimesFF: 	7 5 7 14.02926
+chimesFF: 	7 7 5 14.02926
+chimesFF: 	7 6 7 13.42242
+chimesFF: 	7 7 6 13.42242
+chimesFF: Read 3B parameters for triplet: 3 Bi Ni Ni
+chimesFF: 	0 1 3 -100.21494
+chimesFF: 	1 0 3 -100.21494
+chimesFF: 	0 1 4 -31.15842
+chimesFF: 	1 0 4 -31.15842
+chimesFF: 	0 2 2 46.19371
+chimesFF: 	2 0 2 46.19371
+chimesFF: 	0 2 4 174.36329
+chimesFF: 	2 0 4 174.36329
+chimesFF: 	0 2 7 25.47338
+chimesFF: 	2 0 7 25.47338
+chimesFF: 	0 3 3 16.74525
+chimesFF: 	3 0 3 16.74525
+chimesFF: 	0 3 4 -152.35975
+chimesFF: 	3 0 4 -152.35975
+chimesFF: 	0 3 6 4.36506
+chimesFF: 	3 0 6 4.36506
+chimesFF: 	0 4 2 -5.28941
+chimesFF: 	4 0 2 -5.28941
+chimesFF: 	0 4 6 82.76857
+chimesFF: 	4 0 6 82.76857
+chimesFF: 	0 4 7 2.19552
+chimesFF: 	4 0 7 2.19552
+chimesFF: 	0 5 4 20.38770
+chimesFF: 	5 0 4 20.38770
+chimesFF: 	0 5 5 0.28507
+chimesFF: 	5 0 5 0.28507
+chimesFF: 	0 5 6 -10.80201
+chimesFF: 	5 0 6 -10.80201
+chimesFF: 	0 6 1 -7.59869
+chimesFF: 	6 0 1 -7.59869
+chimesFF: 	0 6 5 46.64297
+chimesFF: 	6 0 5 46.64297
+chimesFF: 	0 6 6 -40.10120
+chimesFF: 	6 0 6 -40.10120
+chimesFF: 	0 7 4 37.25542
+chimesFF: 	7 0 4 37.25542
+chimesFF: 	0 7 5 -8.04849
+chimesFF: 	7 0 5 -8.04849
+chimesFF: 	0 7 7 0.96529
+chimesFF: 	7 0 7 0.96529
+chimesFF: 	1 2 0 -58.15620
+chimesFF: 	2 1 0 -58.15620
+chimesFF: 	1 3 1 251.80314
+chimesFF: 	3 1 1 251.80314
+chimesFF: 	1 3 5 92.76407
+chimesFF: 	3 1 5 92.76407
+chimesFF: 	1 4 3 26.21991
+chimesFF: 	4 1 3 26.21991
+chimesFF: 	1 4 4 139.30361
+chimesFF: 	4 1 4 139.30361
+chimesFF: 	1 4 6 -118.78049
+chimesFF: 	4 1 6 -118.78049
+chimesFF: 	1 5 0 -134.03088
+chimesFF: 	5 1 0 -134.03088
+chimesFF: 	1 5 1 58.85581
+chimesFF: 	5 1 1 58.85581
+chimesFF: 	1 5 3 -117.09632
+chimesFF: 	5 1 3 -117.09632
+chimesFF: 	1 5 5 38.78311
+chimesFF: 	5 1 5 38.78311
+chimesFF: 	1 6 0 105.02409
+chimesFF: 	6 1 0 105.02409
+chimesFF: 	1 6 3 127.55042
+chimesFF: 	6 1 3 127.55042
+chimesFF: 	1 6 4 -119.20916
+chimesFF: 	6 1 4 -119.20916
+chimesFF: 	1 7 0 9.63270
+chimesFF: 	7 1 0 9.63270
+chimesFF: 	1 7 2 2.43652
+chimesFF: 	7 1 2 2.43652
+chimesFF: 	1 7 5 11.32784
+chimesFF: 	7 1 5 11.32784
+chimesFF: 	1 7 7 -31.96810
+chimesFF: 	7 1 7 -31.96810
+chimesFF: 	2 3 5 -53.04775
+chimesFF: 	3 2 5 -53.04775
+chimesFF: 	2 3 6 54.56148
+chimesFF: 	3 2 6 54.56148
+chimesFF: 	2 4 2 -1.38644
+chimesFF: 	4 2 2 -1.38644
+chimesFF: 	2 5 5 1.50426
+chimesFF: 	5 2 5 1.50426
+chimesFF: 	2 6 0 -44.94489
+chimesFF: 	6 2 0 -44.94489
+chimesFF: 	2 6 7 40.66525
+chimesFF: 	6 2 7 40.66525
+chimesFF: 	2 7 3 -51.95563
+chimesFF: 	7 2 3 -51.95563
+chimesFF: 	2 7 6 8.52274
+chimesFF: 	7 2 6 8.52274
+chimesFF: 	3 3 0 -47.82026
+chimesFF: 	3 4 3 -21.49507
+chimesFF: 	4 3 3 -21.49507
+chimesFF: 	3 4 5 21.63989
+chimesFF: 	4 3 5 21.63989
+chimesFF: 	3 5 0 46.69654
+chimesFF: 	5 3 0 46.69654
+chimesFF: 	3 5 4 -8.81567
+chimesFF: 	5 3 4 -8.81567
+chimesFF: 	3 5 7 -38.30864
+chimesFF: 	5 3 7 -38.30864
+chimesFF: 	3 6 6 -33.03566
+chimesFF: 	6 3 6 -33.03566
+chimesFF: 	3 7 0 27.35155
+chimesFF: 	7 3 0 27.35155
+chimesFF: 	3 7 1 -101.48947
+chimesFF: 	7 3 1 -101.48947
+chimesFF: 	3 7 2 -20.94936
+chimesFF: 	7 3 2 -20.94936
+chimesFF: 	3 7 3 23.80711
+chimesFF: 	7 3 3 23.80711
+chimesFF: 	3 7 7 -7.20406
+chimesFF: 	7 3 7 -7.20406
+chimesFF: 	4 4 0 -141.05016
+chimesFF: 	4 5 0 19.73656
+chimesFF: 	5 4 0 19.73656
+chimesFF: 	4 5 5 54.50623
+chimesFF: 	5 4 5 54.50623
+chimesFF: 	4 5 7 27.01155
+chimesFF: 	5 4 7 27.01155
+chimesFF: 	4 6 2 47.74130
+chimesFF: 	6 4 2 47.74130
+chimesFF: 	4 6 7 -41.62144
+chimesFF: 	6 4 7 -41.62144
+chimesFF: 	4 7 0 -25.82275
+chimesFF: 	7 4 0 -25.82275
+chimesFF: 	4 7 1 -21.28435
+chimesFF: 	7 4 1 -21.28435
+chimesFF: 	4 7 2 -41.23773
+chimesFF: 	7 4 2 -41.23773
+chimesFF: 	4 7 4 -23.36874
+chimesFF: 	7 4 4 -23.36874
+chimesFF: 	4 7 5 31.51913
+chimesFF: 	7 4 5 31.51913
+chimesFF: 	4 7 6 -40.90360
+chimesFF: 	7 4 6 -40.90360
+chimesFF: 	4 7 7 -18.81944
+chimesFF: 	7 4 7 -18.81944
+chimesFF: 	5 5 4 49.70762
+chimesFF: 	5 5 6 -32.85666
+chimesFF: 	5 5 7 29.82480
+chimesFF: 	5 6 0 8.49106
+chimesFF: 	6 5 0 8.49106
+chimesFF: 	5 6 2 15.05511
+chimesFF: 	6 5 2 15.05511
+chimesFF: 	5 6 4 -22.28702
+chimesFF: 	6 5 4 -22.28702
+chimesFF: 	5 6 5 -10.44299
+chimesFF: 	6 5 5 -10.44299
+chimesFF: 	5 7 2 -19.63408
+chimesFF: 	7 5 2 -19.63408
+chimesFF: 	5 7 4 -16.86892
+chimesFF: 	7 5 4 -16.86892
+chimesFF: 	5 7 6 51.00986
+chimesFF: 	7 5 6 51.00986
+chimesFF: 	5 7 7 29.40055
+chimesFF: 	7 5 7 29.40055
+chimesFF: 	6 6 0 19.07365
+chimesFF: 	6 6 7 -9.94289
+chimesFF: 	6 7 0 -8.57659
+chimesFF: 	7 6 0 -8.57659
+chimesFF: 	6 7 3 21.43483
+chimesFF: 	7 6 3 21.43483
+chimesFF: 	6 7 4 5.24173
+chimesFF: 	7 6 4 5.24173
+chimesFF: 	6 7 5 24.38878
+chimesFF: 	7 6 5 24.38878
+chimesFF: 	6 7 6 -50.96636
+chimesFF: 	7 6 6 -50.96636
+chimesFF: 	6 7 7 -16.25658
+chimesFF: 	7 6 7 -16.25658
+chimesFF: 	7 7 0 16.16059
+chimesFF: 	7 7 3 19.79087
+chimesFF: 	7 7 5 -2.06193
+chimesFF: 	7 7 6 42.90155
+chimesFF: Read 3B parameters for triplet: 4 Bi Ni U
+chimesFF: 	0 5 7 -65.36460
+chimesFF: 	0 6 6 -8.07968
+chimesFF: 	0 7 5 -17.48924
+chimesFF: 	3 6 7 23.94449
+chimesFF: 	5 6 5 -41.45319
+chimesFF: 	6 6 6 -18.69571
+chimesFF: 	6 7 0 31.65744
+chimesFF: 	6 7 5 -21.69343
+chimesFF: 	7 0 5 96.91671
+chimesFF: 	7 0 6 13.30348
+chimesFF: 	7 6 0 18.20922
+chimesFF: 	7 6 6 17.76609
+chimesFF: Read 3B parameters for triplet: 5 Bi U U
+chimesFF: 	0 3 2 170.27836
+chimesFF: 	3 0 2 170.27836
+chimesFF: 	0 3 6 -43.71914
+chimesFF: 	3 0 6 -43.71914
+chimesFF: 	0 4 5 7.48878
+chimesFF: 	4 0 5 7.48878
+chimesFF: 	0 5 4 -18.23647
+chimesFF: 	5 0 4 -18.23647
+chimesFF: 	0 6 3 88.47399
+chimesFF: 	6 0 3 88.47399
+chimesFF: 	3 6 7 37.17988
+chimesFF: 	6 3 7 37.17988
+chimesFF: 	5 6 0 15.07888
+chimesFF: 	6 5 0 15.07888
+chimesFF: 	5 6 7 -1.68927
+chimesFF: 	6 5 7 -1.68927
+chimesFF: 	5 7 3 25.80931
+chimesFF: 	7 5 3 25.80931
+chimesFF: 	5 7 7 -25.99383
+chimesFF: 	7 5 7 -25.99383
+chimesFF: 	6 7 0 -1.76524
+chimesFF: 	7 6 0 -1.76524
+chimesFF: 	6 7 7 -6.28711
+chimesFF: 	7 6 7 -6.28711
+chimesFF: Read 3B parameters for triplet: 6 Ni Ni Ni
+chimesFF: 	0 1 2 23.13607
+chimesFF: 	1 0 2 23.13607
+chimesFF: 	0 2 1 23.13607
+chimesFF: 	2 0 1 23.13607
+chimesFF: 	1 2 0 23.13607
+chimesFF: 	2 1 0 23.13607
+chimesFF: 	0 1 3 -31.77661
+chimesFF: 	1 0 3 -31.77661
+chimesFF: 	0 3 1 -31.77661
+chimesFF: 	3 0 1 -31.77661
+chimesFF: 	1 3 0 -31.77661
+chimesFF: 	3 1 0 -31.77661
+chimesFF: 	0 1 5 5.55543
+chimesFF: 	1 0 5 5.55543
+chimesFF: 	0 5 1 5.55543
+chimesFF: 	5 0 1 5.55543
+chimesFF: 	1 5 0 5.55543
+chimesFF: 	5 1 0 5.55543
+chimesFF: 	0 1 6 0.51831
+chimesFF: 	1 0 6 0.51831
+chimesFF: 	0 6 1 0.51831
+chimesFF: 	6 0 1 0.51831
+chimesFF: 	1 6 0 0.51831
+chimesFF: 	6 1 0 0.51831
+chimesFF: 	0 2 3 -10.47113
+chimesFF: 	2 0 3 -10.47113
+chimesFF: 	0 3 2 -10.47113
+chimesFF: 	3 0 2 -10.47113
+chimesFF: 	2 3 0 -10.47113
+chimesFF: 	3 2 0 -10.47113
+chimesFF: 	0 2 4 -9.94376
+chimesFF: 	2 0 4 -9.94376
+chimesFF: 	0 4 2 -9.94376
+chimesFF: 	4 0 2 -9.94376
+chimesFF: 	2 4 0 -9.94376
+chimesFF: 	4 2 0 -9.94376
+chimesFF: 	0 2 5 4.92893
+chimesFF: 	2 0 5 4.92893
+chimesFF: 	0 5 2 4.92893
+chimesFF: 	5 0 2 4.92893
+chimesFF: 	2 5 0 4.92893
+chimesFF: 	5 2 0 4.92893
+chimesFF: 	0 2 6 15.75831
+chimesFF: 	2 0 6 15.75831
+chimesFF: 	0 6 2 15.75831
+chimesFF: 	6 0 2 15.75831
+chimesFF: 	2 6 0 15.75831
+chimesFF: 	6 2 0 15.75831
+chimesFF: 	0 2 7 -24.11161
+chimesFF: 	2 0 7 -24.11161
+chimesFF: 	0 7 2 -24.11161
+chimesFF: 	7 0 2 -24.11161
+chimesFF: 	2 7 0 -24.11161
+chimesFF: 	7 2 0 -24.11161
+chimesFF: 	0 3 4 -29.28470
+chimesFF: 	3 0 4 -29.28470
+chimesFF: 	0 4 3 -29.28470
+chimesFF: 	4 0 3 -29.28470
+chimesFF: 	3 4 0 -29.28470
+chimesFF: 	4 3 0 -29.28470
+chimesFF: 	0 3 5 -5.82963
+chimesFF: 	3 0 5 -5.82963
+chimesFF: 	0 5 3 -5.82963
+chimesFF: 	5 0 3 -5.82963
+chimesFF: 	3 5 0 -5.82963
+chimesFF: 	5 3 0 -5.82963
+chimesFF: 	0 3 6 -10.73630
+chimesFF: 	3 0 6 -10.73630
+chimesFF: 	0 6 3 -10.73630
+chimesFF: 	6 0 3 -10.73630
+chimesFF: 	3 6 0 -10.73630
+chimesFF: 	6 3 0 -10.73630
+chimesFF: 	0 3 7 -9.11532
+chimesFF: 	3 0 7 -9.11532
+chimesFF: 	0 7 3 -9.11532
+chimesFF: 	7 0 3 -9.11532
+chimesFF: 	3 7 0 -9.11532
+chimesFF: 	7 3 0 -9.11532
+chimesFF: 	0 4 4 -15.00275
+chimesFF: 	4 0 4 -15.00275
+chimesFF: 	4 4 0 -15.00275
+chimesFF: 	0 4 5 10.27182
+chimesFF: 	4 0 5 10.27182
+chimesFF: 	0 5 4 10.27182
+chimesFF: 	5 0 4 10.27182
+chimesFF: 	4 5 0 10.27182
+chimesFF: 	5 4 0 10.27182
+chimesFF: 	0 4 6 -8.02526
+chimesFF: 	4 0 6 -8.02526
+chimesFF: 	0 6 4 -8.02526
+chimesFF: 	6 0 4 -8.02526
+chimesFF: 	4 6 0 -8.02526
+chimesFF: 	6 4 0 -8.02526
+chimesFF: 	0 4 7 2.65633
+chimesFF: 	4 0 7 2.65633
+chimesFF: 	0 7 4 2.65633
+chimesFF: 	7 0 4 2.65633
+chimesFF: 	4 7 0 2.65633
+chimesFF: 	7 4 0 2.65633
+chimesFF: 	0 5 5 -2.20466
+chimesFF: 	5 0 5 -2.20466
+chimesFF: 	5 5 0 -2.20466
+chimesFF: 	0 5 7 -1.83830
+chimesFF: 	5 0 7 -1.83830
+chimesFF: 	0 7 5 -1.83830
+chimesFF: 	7 0 5 -1.83830
+chimesFF: 	5 7 0 -1.83830
+chimesFF: 	7 5 0 -1.83830
+chimesFF: 	0 6 6 -0.06472
+chimesFF: 	6 0 6 -0.06472
+chimesFF: 	6 6 0 -0.06472
+chimesFF: 	0 6 7 -5.30872
+chimesFF: 	6 0 7 -5.30872
+chimesFF: 	0 7 6 -5.30872
+chimesFF: 	7 0 6 -5.30872
+chimesFF: 	6 7 0 -5.30872
+chimesFF: 	7 6 0 -5.30872
+chimesFF: 	0 7 7 2.19645
+chimesFF: 	7 0 7 2.19645
+chimesFF: 	7 7 0 2.19645
+chimesFF: 	1 1 6 -28.80641
+chimesFF: 	1 6 1 -28.80641
+chimesFF: 	6 1 1 -28.80641
+chimesFF: 	1 2 3 -2.62389
+chimesFF: 	2 1 3 -2.62389
+chimesFF: 	1 3 2 -2.62389
+chimesFF: 	3 1 2 -2.62389
+chimesFF: 	2 3 1 -2.62389
+chimesFF: 	3 2 1 -2.62389
+chimesFF: 	1 2 7 44.74098
+chimesFF: 	2 1 7 44.74098
+chimesFF: 	1 7 2 44.74098
+chimesFF: 	7 1 2 44.74098
+chimesFF: 	2 7 1 44.74098
+chimesFF: 	7 2 1 44.74098
+chimesFF: 	1 3 3 -12.35598
+chimesFF: 	3 1 3 -12.35598
+chimesFF: 	3 3 1 -12.35598
+chimesFF: 	1 3 5 -8.99977
+chimesFF: 	3 1 5 -8.99977
+chimesFF: 	1 5 3 -8.99977
+chimesFF: 	5 1 3 -8.99977
+chimesFF: 	3 5 1 -8.99977
+chimesFF: 	5 3 1 -8.99977
+chimesFF: 	1 4 4 11.66028
+chimesFF: 	4 1 4 11.66028
+chimesFF: 	4 4 1 11.66028
+chimesFF: 	1 4 5 9.84967
+chimesFF: 	4 1 5 9.84967
+chimesFF: 	1 5 4 9.84967
+chimesFF: 	5 1 4 9.84967
+chimesFF: 	4 5 1 9.84967
+chimesFF: 	5 4 1 9.84967
+chimesFF: 	1 5 5 -21.27092
+chimesFF: 	5 1 5 -21.27092
+chimesFF: 	5 5 1 -21.27092
+chimesFF: 	1 5 6 0.86313
+chimesFF: 	5 1 6 0.86313
+chimesFF: 	1 6 5 0.86313
+chimesFF: 	6 1 5 0.86313
+chimesFF: 	5 6 1 0.86313
+chimesFF: 	6 5 1 0.86313
+chimesFF: 	1 6 6 11.60915
+chimesFF: 	6 1 6 11.60915
+chimesFF: 	6 6 1 11.60915
+chimesFF: 	1 6 7 4.34934
+chimesFF: 	6 1 7 4.34934
+chimesFF: 	1 7 6 4.34934
+chimesFF: 	7 1 6 4.34934
+chimesFF: 	6 7 1 4.34934
+chimesFF: 	7 6 1 4.34934
+chimesFF: 	1 7 7 -6.34152
+chimesFF: 	7 1 7 -6.34152
+chimesFF: 	7 7 1 -6.34152
+chimesFF: 	2 2 5 -1.73383
+chimesFF: 	2 5 2 -1.73383
+chimesFF: 	5 2 2 -1.73383
+chimesFF: 	2 2 6 40.70180
+chimesFF: 	2 6 2 40.70180
+chimesFF: 	6 2 2 40.70180
+chimesFF: 	2 2 7 -63.88666
+chimesFF: 	2 7 2 -63.88666
+chimesFF: 	7 2 2 -63.88666
+chimesFF: 	2 3 4 -50.58224
+chimesFF: 	3 2 4 -50.58224
+chimesFF: 	2 4 3 -50.58224
+chimesFF: 	4 2 3 -50.58224
+chimesFF: 	3 4 2 -50.58224
+chimesFF: 	4 3 2 -50.58224
+chimesFF: 	2 3 5 -6.10583
+chimesFF: 	3 2 5 -6.10583
+chimesFF: 	2 5 3 -6.10583
+chimesFF: 	5 2 3 -6.10583
+chimesFF: 	3 5 2 -6.10583
+chimesFF: 	5 3 2 -6.10583
+chimesFF: 	2 3 6 -11.60540
+chimesFF: 	3 2 6 -11.60540
+chimesFF: 	2 6 3 -11.60540
+chimesFF: 	6 2 3 -11.60540
+chimesFF: 	3 6 2 -11.60540
+chimesFF: 	6 3 2 -11.60540
+chimesFF: 	2 3 7 17.17764
+chimesFF: 	3 2 7 17.17764
+chimesFF: 	2 7 3 17.17764
+chimesFF: 	7 2 3 17.17764
+chimesFF: 	3 7 2 17.17764
+chimesFF: 	7 3 2 17.17764
+chimesFF: 	2 4 6 1.37938
+chimesFF: 	4 2 6 1.37938
+chimesFF: 	2 6 4 1.37938
+chimesFF: 	6 2 4 1.37938
+chimesFF: 	4 6 2 1.37938
+chimesFF: 	6 4 2 1.37938
+chimesFF: 	2 4 7 -11.61129
+chimesFF: 	4 2 7 -11.61129
+chimesFF: 	2 7 4 -11.61129
+chimesFF: 	7 2 4 -11.61129
+chimesFF: 	4 7 2 -11.61129
+chimesFF: 	7 4 2 -11.61129
+chimesFF: 	2 5 6 2.14810
+chimesFF: 	5 2 6 2.14810
+chimesFF: 	2 6 5 2.14810
+chimesFF: 	6 2 5 2.14810
+chimesFF: 	5 6 2 2.14810
+chimesFF: 	6 5 2 2.14810
+chimesFF: 	2 5 7 1.75489
+chimesFF: 	5 2 7 1.75489
+chimesFF: 	2 7 5 1.75489
+chimesFF: 	7 2 5 1.75489
+chimesFF: 	5 7 2 1.75489
+chimesFF: 	7 5 2 1.75489
+chimesFF: 	2 6 7 -1.25593
+chimesFF: 	6 2 7 -1.25593
+chimesFF: 	2 7 6 -1.25593
+chimesFF: 	7 2 6 -1.25593
+chimesFF: 	6 7 2 -1.25593
+chimesFF: 	7 6 2 -1.25593
+chimesFF: 	3 3 4 13.37076
+chimesFF: 	3 4 3 13.37076
+chimesFF: 	4 3 3 13.37076
+chimesFF: 	3 3 5 20.39701
+chimesFF: 	3 5 3 20.39701
+chimesFF: 	5 3 3 20.39701
+chimesFF: 	3 3 6 -4.21581
+chimesFF: 	3 6 3 -4.21581
+chimesFF: 	6 3 3 -4.21581
+chimesFF: 	3 3 7 2.79858
+chimesFF: 	3 7 3 2.79858
+chimesFF: 	7 3 3 2.79858
+chimesFF: 	3 4 4 -59.52548
+chimesFF: 	4 3 4 -59.52548
+chimesFF: 	4 4 3 -59.52548
+chimesFF: 	3 4 6 -13.76430
+chimesFF: 	4 3 6 -13.76430
+chimesFF: 	3 6 4 -13.76430
+chimesFF: 	6 3 4 -13.76430
+chimesFF: 	4 6 3 -13.76430
+chimesFF: 	6 4 3 -13.76430
+chimesFF: 	3 4 7 -10.12819
+chimesFF: 	4 3 7 -10.12819
+chimesFF: 	3 7 4 -10.12819
+chimesFF: 	7 3 4 -10.12819
+chimesFF: 	4 7 3 -10.12819
+chimesFF: 	7 4 3 -10.12819
+chimesFF: 	3 5 5 7.63560
+chimesFF: 	5 3 5 7.63560
+chimesFF: 	5 5 3 7.63560
+chimesFF: 	3 5 6 -2.85895
+chimesFF: 	5 3 6 -2.85895
+chimesFF: 	3 6 5 -2.85895
+chimesFF: 	6 3 5 -2.85895
+chimesFF: 	5 6 3 -2.85895
+chimesFF: 	6 5 3 -2.85895
+chimesFF: 	3 5 7 8.61704
+chimesFF: 	5 3 7 8.61704
+chimesFF: 	3 7 5 8.61704
+chimesFF: 	7 3 5 8.61704
+chimesFF: 	5 7 3 8.61704
+chimesFF: 	7 5 3 8.61704
+chimesFF: 	3 6 6 1.71960
+chimesFF: 	6 3 6 1.71960
+chimesFF: 	6 6 3 1.71960
+chimesFF: 	3 6 7 -3.21313
+chimesFF: 	6 3 7 -3.21313
+chimesFF: 	3 7 6 -3.21313
+chimesFF: 	7 3 6 -3.21313
+chimesFF: 	6 7 3 -3.21313
+chimesFF: 	7 6 3 -3.21313
+chimesFF: 	3 7 7 -0.34716
+chimesFF: 	7 3 7 -0.34716
+chimesFF: 	7 7 3 -0.34716
+chimesFF: 	4 4 4 18.06679
+chimesFF: 	4 4 5 2.68410
+chimesFF: 	4 5 4 2.68410
+chimesFF: 	5 4 4 2.68410
+chimesFF: 	4 4 6 -9.28099
+chimesFF: 	4 6 4 -9.28099
+chimesFF: 	6 4 4 -9.28099
+chimesFF: 	4 4 7 6.63082
+chimesFF: 	4 7 4 6.63082
+chimesFF: 	7 4 4 6.63082
+chimesFF: 	4 5 7 -5.30118
+chimesFF: 	5 4 7 -5.30118
+chimesFF: 	4 7 5 -5.30118
+chimesFF: 	7 4 5 -5.30118
+chimesFF: 	5 7 4 -5.30118
+chimesFF: 	7 5 4 -5.30118
+chimesFF: 	4 6 6 -0.46599
+chimesFF: 	6 4 6 -0.46599
+chimesFF: 	6 6 4 -0.46599
+chimesFF: 	4 6 7 -0.94751
+chimesFF: 	6 4 7 -0.94751
+chimesFF: 	4 7 6 -0.94751
+chimesFF: 	7 4 6 -0.94751
+chimesFF: 	6 7 4 -0.94751
+chimesFF: 	7 6 4 -0.94751
+chimesFF: 	4 7 7 -4.29161
+chimesFF: 	7 4 7 -4.29161
+chimesFF: 	7 7 4 -4.29161
+chimesFF: 	5 5 6 1.20395
+chimesFF: 	5 6 5 1.20395
+chimesFF: 	6 5 5 1.20395
+chimesFF: 	5 5 7 2.24682
+chimesFF: 	5 7 5 2.24682
+chimesFF: 	7 5 5 2.24682
+chimesFF: 	5 6 6 -1.24938
+chimesFF: 	6 5 6 -1.24938
+chimesFF: 	6 6 5 -1.24938
+chimesFF: 	5 6 7 3.18036
+chimesFF: 	6 5 7 3.18036
+chimesFF: 	5 7 6 3.18036
+chimesFF: 	7 5 6 3.18036
+chimesFF: 	6 7 5 3.18036
+chimesFF: 	7 6 5 3.18036
+chimesFF: 	6 6 6 3.62894
+chimesFF: 	6 6 7 -4.42296
+chimesFF: 	6 7 6 -4.42296
+chimesFF: 	7 6 6 -4.42296
+chimesFF: 	6 7 7 2.89563
+chimesFF: 	7 6 7 2.89563
+chimesFF: 	7 7 6 2.89563
+chimesFF: 	7 7 7 -3.67896
+chimesFF: Read 3B parameters for triplet: 7 Ni Ni U
+chimesFF: 	0 1 3 24.92697
+chimesFF: 	0 3 1 24.92697
+chimesFF: 	0 1 4 1.00412
+chimesFF: 	0 4 1 1.00412
+chimesFF: 	0 4 7 -13.25366
+chimesFF: 	0 7 4 -13.25366
+chimesFF: 	0 6 7 -4.46196
+chimesFF: 	0 7 6 -4.46196
+chimesFF: 	1 0 1 -22.32838
+chimesFF: 	1 1 0 -22.32838
+chimesFF: 	1 0 4 15.26753
+chimesFF: 	1 4 0 15.26753
+chimesFF: 	1 3 7 4.73145
+chimesFF: 	1 7 3 4.73145
+chimesFF: 	1 5 6 2.68548
+chimesFF: 	1 6 5 2.68548
+chimesFF: 	1 5 7 1.11396
+chimesFF: 	1 7 5 1.11396
+chimesFF: 	2 4 5 -1.64765
+chimesFF: 	2 5 4 -1.64765
+chimesFF: 	2 5 6 -15.43810
+chimesFF: 	2 6 5 -15.43810
+chimesFF: 	3 0 4 4.36217
+chimesFF: 	3 4 0 4.36217
+chimesFF: 	3 0 5 0.44314
+chimesFF: 	3 5 0 0.44314
+chimesFF: 	3 1 7 2.66730
+chimesFF: 	3 7 1 2.66730
+chimesFF: 	4 0 4 18.79196
+chimesFF: 	4 4 0 18.79196
+chimesFF: 	4 1 6 -2.51019
+chimesFF: 	4 6 1 -2.51019
+chimesFF: 	4 2 6 -9.00540
+chimesFF: 	4 6 2 -9.00540
+chimesFF: 	4 3 4 -1.33636
+chimesFF: 	4 4 3 -1.33636
+chimesFF: 	4 5 7 -15.12451
+chimesFF: 	4 7 5 -15.12451
+chimesFF: 	5 0 5 1.67565
+chimesFF: 	5 5 0 1.67565
+chimesFF: 	5 0 6 0.74044
+chimesFF: 	5 6 0 0.74044
+chimesFF: 	5 1 7 -13.09881
+chimesFF: 	5 7 1 -13.09881
+chimesFF: 	5 4 7 -8.66716
+chimesFF: 	5 7 4 -8.66716
+chimesFF: 	5 5 6 -5.58907
+chimesFF: 	5 6 5 -5.58907
+chimesFF: 	5 6 7 -1.73693
+chimesFF: 	5 7 6 -1.73693
+chimesFF: 	6 0 1 -2.38993
+chimesFF: 	6 1 0 -2.38993
+chimesFF: 	6 0 4 1.72123
+chimesFF: 	6 4 0 1.72123
+chimesFF: 	6 1 3 -11.93209
+chimesFF: 	6 3 1 -11.93209
+chimesFF: 	6 1 5 5.69146
+chimesFF: 	6 5 1 5.69146
+chimesFF: 	6 3 5 8.23358
+chimesFF: 	6 5 3 8.23358
+chimesFF: 	6 4 6 11.21203
+chimesFF: 	6 6 4 11.21203
+chimesFF: 	6 5 5 -19.17453
+chimesFF: 	6 6 6 14.17214
+chimesFF: 	6 7 7 -2.93770
+chimesFF: 	7 0 1 -5.26418
+chimesFF: 	7 1 0 -5.26418
+chimesFF: 	7 0 3 13.14473
+chimesFF: 	7 3 0 13.14473
+chimesFF: 	7 0 4 1.18675
+chimesFF: 	7 4 0 1.18675
+chimesFF: 	7 0 5 -14.64855
+chimesFF: 	7 5 0 -14.64855
+chimesFF: 	7 1 6 10.66832
+chimesFF: 	7 6 1 10.66832
+chimesFF: 	7 3 7 8.87349
+chimesFF: 	7 7 3 8.87349
+chimesFF: 	7 4 7 -5.02846
+chimesFF: 	7 7 4 -5.02846
+chimesFF: 	7 5 6 -5.32650
+chimesFF: 	7 6 5 -5.32650
+chimesFF: 	7 5 7 -4.97302
+chimesFF: 	7 7 5 -4.97302
+chimesFF: 	7 6 6 0.64824
+chimesFF: 	7 6 7 7.20864
+chimesFF: 	7 7 6 7.20864
+chimesFF: Read 3B parameters for triplet: 8 Ni U U
+chimesFF: 	0 1 6 28.85172
+chimesFF: 	1 0 6 28.85172
+chimesFF: 	0 3 4 19.48634
+chimesFF: 	3 0 4 19.48634
+chimesFF: 	0 4 3 -38.38359
+chimesFF: 	4 0 3 -38.38359
+chimesFF: 	0 4 5 110.25052
+chimesFF: 	4 0 5 110.25052
+chimesFF: 	0 4 7 67.61439
+chimesFF: 	4 0 7 67.61439
+chimesFF: 	0 5 1 15.98756
+chimesFF: 	5 0 1 15.98756
+chimesFF: 	0 5 6 -73.67669
+chimesFF: 	5 0 6 -73.67669
+chimesFF: 	0 5 7 -4.21668
+chimesFF: 	5 0 7 -4.21668
+chimesFF: 	0 7 5 15.49014
+chimesFF: 	7 0 5 15.49014
+chimesFF: 	0 7 6 25.71557
+chimesFF: 	7 0 6 25.71557
+chimesFF: 	1 4 0 -127.39829
+chimesFF: 	4 1 0 -127.39829
+chimesFF: 	1 6 0 25.99813
+chimesFF: 	6 1 0 25.99813
+chimesFF: 	1 7 7 6.05957
+chimesFF: 	7 1 7 6.05957
+chimesFF: 	2 6 4 19.95684
+chimesFF: 	6 2 4 19.95684
+chimesFF: 	2 6 6 -95.16683
+chimesFF: 	6 2 6 -95.16683
+chimesFF: 	3 4 4 -5.46036
+chimesFF: 	4 3 4 -5.46036
+chimesFF: 	3 6 6 -2.50902
+chimesFF: 	6 3 6 -2.50902
+chimesFF: 	3 7 6 90.91799
+chimesFF: 	7 3 6 90.91799
+chimesFF: 	3 7 7 -73.15505
+chimesFF: 	7 3 7 -73.15505
+chimesFF: 	4 4 6 -9.75172
+chimesFF: 	4 6 6 -88.49732
+chimesFF: 	6 4 6 -88.49732
+chimesFF: 	4 6 7 71.76346
+chimesFF: 	6 4 7 71.76346
+chimesFF: 	4 7 7 50.83645
+chimesFF: 	7 4 7 50.83645
+chimesFF: 	5 5 4 54.98299
+chimesFF: 	5 5 5 173.41339
+chimesFF: 	5 6 0 -15.24383
+chimesFF: 	6 5 0 -15.24383
+chimesFF: 	5 6 3 31.33773
+chimesFF: 	6 5 3 31.33773
+chimesFF: 	5 7 0 64.02565
+chimesFF: 	7 5 0 64.02565
+chimesFF: 	5 7 6 -8.63393
+chimesFF: 	7 5 6 -8.63393
+chimesFF: 	5 7 7 -66.33125
+chimesFF: 	7 5 7 -66.33125
+chimesFF: 	6 6 0 -3.10970
+chimesFF: 	6 6 5 -87.64469
+chimesFF: 	6 7 4 -28.77642
+chimesFF: 	7 6 4 -28.77642
+chimesFF: 	7 7 0 28.32242
+chimesFF: Read 3B parameters for triplet: 9 U U U
+chimesFF: 	0 1 2 510.97423
+chimesFF: 	1 0 2 510.97423
+chimesFF: 	0 2 1 510.97423
+chimesFF: 	2 0 1 510.97423
+chimesFF: 	1 2 0 510.97423
+chimesFF: 	2 1 0 510.97423
+chimesFF: 	0 1 3 -1380.74154
+chimesFF: 	1 0 3 -1380.74154
+chimesFF: 	0 3 1 -1380.74154
+chimesFF: 	3 0 1 -1380.74154
+chimesFF: 	1 3 0 -1380.74154
+chimesFF: 	3 1 0 -1380.74154
+chimesFF: 	0 1 4 139.96805
+chimesFF: 	1 0 4 139.96805
+chimesFF: 	0 4 1 139.96805
+chimesFF: 	4 0 1 139.96805
+chimesFF: 	1 4 0 139.96805
+chimesFF: 	4 1 0 139.96805
+chimesFF: 	0 1 5 363.39854
+chimesFF: 	1 0 5 363.39854
+chimesFF: 	0 5 1 363.39854
+chimesFF: 	5 0 1 363.39854
+chimesFF: 	1 5 0 363.39854
+chimesFF: 	5 1 0 363.39854
+chimesFF: 	0 1 6 -1044.68290
+chimesFF: 	1 0 6 -1044.68290
+chimesFF: 	0 6 1 -1044.68290
+chimesFF: 	6 0 1 -1044.68290
+chimesFF: 	1 6 0 -1044.68290
+chimesFF: 	6 1 0 -1044.68290
+chimesFF: 	0 1 7 62.39126
+chimesFF: 	1 0 7 62.39126
+chimesFF: 	0 7 1 62.39126
+chimesFF: 	7 0 1 62.39126
+chimesFF: 	1 7 0 62.39126
+chimesFF: 	7 1 0 62.39126
+chimesFF: 	0 2 2 837.30600
+chimesFF: 	2 0 2 837.30600
+chimesFF: 	2 2 0 837.30600
+chimesFF: 	0 2 3 -267.66858
+chimesFF: 	2 0 3 -267.66858
+chimesFF: 	0 3 2 -267.66858
+chimesFF: 	3 0 2 -267.66858
+chimesFF: 	2 3 0 -267.66858
+chimesFF: 	3 2 0 -267.66858
+chimesFF: 	0 2 4 500.45043
+chimesFF: 	2 0 4 500.45043
+chimesFF: 	0 4 2 500.45043
+chimesFF: 	4 0 2 500.45043
+chimesFF: 	2 4 0 500.45043
+chimesFF: 	4 2 0 500.45043
+chimesFF: 	0 2 5 -105.74698
+chimesFF: 	2 0 5 -105.74698
+chimesFF: 	0 5 2 -105.74698
+chimesFF: 	5 0 2 -105.74698
+chimesFF: 	2 5 0 -105.74698
+chimesFF: 	5 2 0 -105.74698
+chimesFF: 	0 2 6 248.72736
+chimesFF: 	2 0 6 248.72736
+chimesFF: 	0 6 2 248.72736
+chimesFF: 	6 0 2 248.72736
+chimesFF: 	2 6 0 248.72736
+chimesFF: 	6 2 0 248.72736
+chimesFF: 	0 2 7 -260.39426
+chimesFF: 	2 0 7 -260.39426
+chimesFF: 	0 7 2 -260.39426
+chimesFF: 	7 0 2 -260.39426
+chimesFF: 	2 7 0 -260.39426
+chimesFF: 	7 2 0 -260.39426
+chimesFF: 	0 3 3 -1363.64153
+chimesFF: 	3 0 3 -1363.64153
+chimesFF: 	3 3 0 -1363.64153
+chimesFF: 	0 3 5 1.07933
+chimesFF: 	3 0 5 1.07933
+chimesFF: 	0 5 3 1.07933
+chimesFF: 	5 0 3 1.07933
+chimesFF: 	3 5 0 1.07933
+chimesFF: 	5 3 0 1.07933
+chimesFF: 	0 3 6 -991.14649
+chimesFF: 	3 0 6 -991.14649
+chimesFF: 	0 6 3 -991.14649
+chimesFF: 	6 0 3 -991.14649
+chimesFF: 	3 6 0 -991.14649
+chimesFF: 	6 3 0 -991.14649
+chimesFF: 	0 3 7 466.42548
+chimesFF: 	3 0 7 466.42548
+chimesFF: 	0 7 3 466.42548
+chimesFF: 	7 0 3 466.42548
+chimesFF: 	3 7 0 466.42548
+chimesFF: 	7 3 0 466.42548
+chimesFF: 	0 4 4 -573.92424
+chimesFF: 	4 0 4 -573.92424
+chimesFF: 	4 4 0 -573.92424
+chimesFF: 	0 4 5 727.08566
+chimesFF: 	4 0 5 727.08566
+chimesFF: 	0 5 4 727.08566
+chimesFF: 	5 0 4 727.08566
+chimesFF: 	4 5 0 727.08566
+chimesFF: 	5 4 0 727.08566
+chimesFF: 	0 4 6 -209.68642
+chimesFF: 	4 0 6 -209.68642
+chimesFF: 	0 6 4 -209.68642
+chimesFF: 	6 0 4 -209.68642
+chimesFF: 	4 6 0 -209.68642
+chimesFF: 	6 4 0 -209.68642
+chimesFF: 	0 4 7 -233.87501
+chimesFF: 	4 0 7 -233.87501
+chimesFF: 	0 7 4 -233.87501
+chimesFF: 	7 0 4 -233.87501
+chimesFF: 	4 7 0 -233.87501
+chimesFF: 	7 4 0 -233.87501
+chimesFF: 	0 5 5 6.64372
+chimesFF: 	5 0 5 6.64372
+chimesFF: 	5 5 0 6.64372
+chimesFF: 	0 5 6 -300.79995
+chimesFF: 	5 0 6 -300.79995
+chimesFF: 	0 6 5 -300.79995
+chimesFF: 	6 0 5 -300.79995
+chimesFF: 	5 6 0 -300.79995
+chimesFF: 	6 5 0 -300.79995
+chimesFF: 	0 5 7 564.00452
+chimesFF: 	5 0 7 564.00452
+chimesFF: 	0 7 5 564.00452
+chimesFF: 	7 0 5 564.00452
+chimesFF: 	5 7 0 564.00452
+chimesFF: 	7 5 0 564.00452
+chimesFF: 	0 6 6 11.88141
+chimesFF: 	6 0 6 11.88141
+chimesFF: 	6 6 0 11.88141
+chimesFF: 	0 6 7 -375.27293
+chimesFF: 	6 0 7 -375.27293
+chimesFF: 	0 7 6 -375.27293
+chimesFF: 	7 0 6 -375.27293
+chimesFF: 	6 7 0 -375.27293
+chimesFF: 	7 6 0 -375.27293
+chimesFF: 	0 7 7 418.56129
+chimesFF: 	7 0 7 418.56129
+chimesFF: 	7 7 0 418.56129
+chimesFF: 	1 1 1 -7582.37807
+chimesFF: 	1 1 2 752.07433
+chimesFF: 	1 2 1 752.07433
+chimesFF: 	2 1 1 752.07433
+chimesFF: 	1 1 4 -449.06176
+chimesFF: 	1 4 1 -449.06176
+chimesFF: 	4 1 1 -449.06176
+chimesFF: 	1 1 6 1051.63596
+chimesFF: 	1 6 1 1051.63596
+chimesFF: 	6 1 1 1051.63596
+chimesFF: 	1 1 7 647.94501
+chimesFF: 	1 7 1 647.94501
+chimesFF: 	7 1 1 647.94501
+chimesFF: 	1 2 2 -71.08573
+chimesFF: 	2 1 2 -71.08573
+chimesFF: 	2 2 1 -71.08573
+chimesFF: 	1 2 3 -135.53308
+chimesFF: 	2 1 3 -135.53308
+chimesFF: 	1 3 2 -135.53308
+chimesFF: 	3 1 2 -135.53308
+chimesFF: 	2 3 1 -135.53308
+chimesFF: 	3 2 1 -135.53308
+chimesFF: 	1 2 4 -344.95433
+chimesFF: 	2 1 4 -344.95433
+chimesFF: 	1 4 2 -344.95433
+chimesFF: 	4 1 2 -344.95433
+chimesFF: 	2 4 1 -344.95433
+chimesFF: 	4 2 1 -344.95433
+chimesFF: 	1 2 5 1037.64160
+chimesFF: 	2 1 5 1037.64160
+chimesFF: 	1 5 2 1037.64160
+chimesFF: 	5 1 2 1037.64160
+chimesFF: 	2 5 1 1037.64160
+chimesFF: 	5 2 1 1037.64160
+chimesFF: 	1 2 6 -1439.51182
+chimesFF: 	2 1 6 -1439.51182
+chimesFF: 	1 6 2 -1439.51182
+chimesFF: 	6 1 2 -1439.51182
+chimesFF: 	2 6 1 -1439.51182
+chimesFF: 	6 2 1 -1439.51182
+chimesFF: 	1 2 7 194.15142
+chimesFF: 	2 1 7 194.15142
+chimesFF: 	1 7 2 194.15142
+chimesFF: 	7 1 2 194.15142
+chimesFF: 	2 7 1 194.15142
+chimesFF: 	7 2 1 194.15142
+chimesFF: 	1 3 3 783.61807
+chimesFF: 	3 1 3 783.61807
+chimesFF: 	3 3 1 783.61807
+chimesFF: 	1 3 5 85.14846
+chimesFF: 	3 1 5 85.14846
+chimesFF: 	1 5 3 85.14846
+chimesFF: 	5 1 3 85.14846
+chimesFF: 	3 5 1 85.14846
+chimesFF: 	5 3 1 85.14846
+chimesFF: 	1 3 6 597.00583
+chimesFF: 	3 1 6 597.00583
+chimesFF: 	1 6 3 597.00583
+chimesFF: 	6 1 3 597.00583
+chimesFF: 	3 6 1 597.00583
+chimesFF: 	6 3 1 597.00583
+chimesFF: 	1 4 5 -325.41112
+chimesFF: 	4 1 5 -325.41112
+chimesFF: 	1 5 4 -325.41112
+chimesFF: 	5 1 4 -325.41112
+chimesFF: 	4 5 1 -325.41112
+chimesFF: 	5 4 1 -325.41112
+chimesFF: 	1 4 6 35.45902
+chimesFF: 	4 1 6 35.45902
+chimesFF: 	1 6 4 35.45902
+chimesFF: 	6 1 4 35.45902
+chimesFF: 	4 6 1 35.45902
+chimesFF: 	6 4 1 35.45902
+chimesFF: 	1 4 7 -302.90660
+chimesFF: 	4 1 7 -302.90660
+chimesFF: 	1 7 4 -302.90660
+chimesFF: 	7 1 4 -302.90660
+chimesFF: 	4 7 1 -302.90660
+chimesFF: 	7 4 1 -302.90660
+chimesFF: 	1 5 7 -336.32466
+chimesFF: 	5 1 7 -336.32466
+chimesFF: 	1 7 5 -336.32466
+chimesFF: 	7 1 5 -336.32466
+chimesFF: 	5 7 1 -336.32466
+chimesFF: 	7 5 1 -336.32466
+chimesFF: 	1 6 6 214.77209
+chimesFF: 	6 1 6 214.77209
+chimesFF: 	6 6 1 214.77209
+chimesFF: 	1 6 7 77.64663
+chimesFF: 	6 1 7 77.64663
+chimesFF: 	1 7 6 77.64663
+chimesFF: 	7 1 6 77.64663
+chimesFF: 	6 7 1 77.64663
+chimesFF: 	7 6 1 77.64663
+chimesFF: 	1 7 7 -454.39459
+chimesFF: 	7 1 7 -454.39459
+chimesFF: 	7 7 1 -454.39459
+chimesFF: 	2 2 2 2205.34384
+chimesFF: 	2 2 3 -947.97335
+chimesFF: 	2 3 2 -947.97335
+chimesFF: 	3 2 2 -947.97335
+chimesFF: 	2 2 4 791.65217
+chimesFF: 	2 4 2 791.65217
+chimesFF: 	4 2 2 791.65217
+chimesFF: 	2 2 5 10.06972
+chimesFF: 	2 5 2 10.06972
+chimesFF: 	5 2 2 10.06972
+chimesFF: 	2 2 6 424.10339
+chimesFF: 	2 6 2 424.10339
+chimesFF: 	6 2 2 424.10339
+chimesFF: 	2 2 7 -611.35840
+chimesFF: 	2 7 2 -611.35840
+chimesFF: 	7 2 2 -611.35840
+chimesFF: 	2 3 3 -659.48041
+chimesFF: 	3 2 3 -659.48041
+chimesFF: 	3 3 2 -659.48041
+chimesFF: 	2 3 6 -1070.14735
+chimesFF: 	3 2 6 -1070.14735
+chimesFF: 	2 6 3 -1070.14735
+chimesFF: 	6 2 3 -1070.14735
+chimesFF: 	3 6 2 -1070.14735
+chimesFF: 	6 3 2 -1070.14735
+chimesFF: 	2 3 7 463.32596
+chimesFF: 	3 2 7 463.32596
+chimesFF: 	2 7 3 463.32596
+chimesFF: 	7 2 3 463.32596
+chimesFF: 	3 7 2 463.32596
+chimesFF: 	7 3 2 463.32596
+chimesFF: 	2 4 4 -1063.52745
+chimesFF: 	4 2 4 -1063.52745
+chimesFF: 	4 4 2 -1063.52745
+chimesFF: 	2 4 5 1428.15472
+chimesFF: 	4 2 5 1428.15472
+chimesFF: 	2 5 4 1428.15472
+chimesFF: 	5 2 4 1428.15472
+chimesFF: 	4 5 2 1428.15472
+chimesFF: 	5 4 2 1428.15472
+chimesFF: 	2 4 6 -499.38786
+chimesFF: 	4 2 6 -499.38786
+chimesFF: 	2 6 4 -499.38786
+chimesFF: 	6 2 4 -499.38786
+chimesFF: 	4 6 2 -499.38786
+chimesFF: 	6 4 2 -499.38786
+chimesFF: 	2 4 7 -225.94715
+chimesFF: 	4 2 7 -225.94715
+chimesFF: 	2 7 4 -225.94715
+chimesFF: 	7 2 4 -225.94715
+chimesFF: 	4 7 2 -225.94715
+chimesFF: 	7 4 2 -225.94715
+chimesFF: 	2 5 5 -439.23188
+chimesFF: 	5 2 5 -439.23188
+chimesFF: 	5 5 2 -439.23188
+chimesFF: 	2 5 7 478.20195
+chimesFF: 	5 2 7 478.20195
+chimesFF: 	2 7 5 478.20195
+chimesFF: 	7 2 5 478.20195
+chimesFF: 	5 7 2 478.20195
+chimesFF: 	7 5 2 478.20195
+chimesFF: 	2 6 6 -180.78716
+chimesFF: 	6 2 6 -180.78716
+chimesFF: 	6 6 2 -180.78716
+chimesFF: 	2 6 7 -360.41882
+chimesFF: 	6 2 7 -360.41882
+chimesFF: 	2 7 6 -360.41882
+chimesFF: 	7 2 6 -360.41882
+chimesFF: 	6 7 2 -360.41882
+chimesFF: 	7 6 2 -360.41882
+chimesFF: 	2 7 7 452.42466
+chimesFF: 	7 2 7 452.42466
+chimesFF: 	7 7 2 452.42466
+chimesFF: 	3 3 4 204.40458
+chimesFF: 	3 4 3 204.40458
+chimesFF: 	4 3 3 204.40458
+chimesFF: 	3 3 5 -332.41851
+chimesFF: 	3 5 3 -332.41851
+chimesFF: 	5 3 3 -332.41851
+chimesFF: 	3 3 6 56.49155
+chimesFF: 	3 6 3 56.49155
+chimesFF: 	6 3 3 56.49155
+chimesFF: 	3 3 7 18.98985
+chimesFF: 	3 7 3 18.98985
+chimesFF: 	7 3 3 18.98985
+chimesFF: 	3 4 4 -161.95116
+chimesFF: 	4 3 4 -161.95116
+chimesFF: 	4 4 3 -161.95116
+chimesFF: 	3 4 5 -18.12265
+chimesFF: 	4 3 5 -18.12265
+chimesFF: 	3 5 4 -18.12265
+chimesFF: 	5 3 4 -18.12265
+chimesFF: 	4 5 3 -18.12265
+chimesFF: 	5 4 3 -18.12265
+chimesFF: 	3 4 6 0.28647
+chimesFF: 	4 3 6 0.28647
+chimesFF: 	3 6 4 0.28647
+chimesFF: 	6 3 4 0.28647
+chimesFF: 	4 6 3 0.28647
+chimesFF: 	6 4 3 0.28647
+chimesFF: 	3 4 7 -227.83648
+chimesFF: 	4 3 7 -227.83648
+chimesFF: 	3 7 4 -227.83648
+chimesFF: 	7 3 4 -227.83648
+chimesFF: 	4 7 3 -227.83648
+chimesFF: 	7 4 3 -227.83648
+chimesFF: 	3 5 5 -422.31793
+chimesFF: 	5 3 5 -422.31793
+chimesFF: 	5 5 3 -422.31793
+chimesFF: 	3 5 6 -282.53203
+chimesFF: 	5 3 6 -282.53203
+chimesFF: 	3 6 5 -282.53203
+chimesFF: 	6 3 5 -282.53203
+chimesFF: 	5 6 3 -282.53203
+chimesFF: 	6 5 3 -282.53203
+chimesFF: 	3 6 6 302.53801
+chimesFF: 	6 3 6 302.53801
+chimesFF: 	6 6 3 302.53801
+chimesFF: 	3 6 7 -192.97434
+chimesFF: 	6 3 7 -192.97434
+chimesFF: 	3 7 6 -192.97434
+chimesFF: 	7 3 6 -192.97434
+chimesFF: 	6 7 3 -192.97434
+chimesFF: 	7 6 3 -192.97434
+chimesFF: 	3 7 7 -103.29022
+chimesFF: 	7 3 7 -103.29022
+chimesFF: 	7 7 3 -103.29022
+chimesFF: 	4 4 4 -988.27173
+chimesFF: 	4 4 5 689.53997
+chimesFF: 	4 5 4 689.53997
+chimesFF: 	5 4 4 689.53997
+chimesFF: 	4 4 6 -519.89866
+chimesFF: 	4 6 4 -519.89866
+chimesFF: 	6 4 4 -519.89866
+chimesFF: 	4 4 7 -9.86256
+chimesFF: 	4 7 4 -9.86256
+chimesFF: 	7 4 4 -9.86256
+chimesFF: 	4 5 6 314.79442
+chimesFF: 	5 4 6 314.79442
+chimesFF: 	4 6 5 314.79442
+chimesFF: 	6 4 5 314.79442
+chimesFF: 	5 6 4 314.79442
+chimesFF: 	6 5 4 314.79442
+chimesFF: 	4 5 7 -118.86096
+chimesFF: 	5 4 7 -118.86096
+chimesFF: 	4 7 5 -118.86096
+chimesFF: 	7 4 5 -118.86096
+chimesFF: 	5 7 4 -118.86096
+chimesFF: 	7 5 4 -118.86096
+chimesFF: 	4 6 6 -306.07001
+chimesFF: 	6 4 6 -306.07001
+chimesFF: 	6 6 4 -306.07001
+chimesFF: 	4 6 7 38.58651
+chimesFF: 	6 4 7 38.58651
+chimesFF: 	4 7 6 38.58651
+chimesFF: 	7 4 6 38.58651
+chimesFF: 	6 7 4 38.58651
+chimesFF: 	7 6 4 38.58651
+chimesFF: 	5 5 5 -593.56279
+chimesFF: 	5 5 6 -350.55040
+chimesFF: 	5 6 5 -350.55040
+chimesFF: 	6 5 5 -350.55040
+chimesFF: 	5 5 7 94.53670
+chimesFF: 	5 7 5 94.53670
+chimesFF: 	7 5 5 94.53670
+chimesFF: 	5 6 6 375.96148
+chimesFF: 	6 5 6 375.96148
+chimesFF: 	6 6 5 375.96148
+chimesFF: 	5 6 7 -242.62612
+chimesFF: 	6 5 7 -242.62612
+chimesFF: 	5 7 6 -242.62612
+chimesFF: 	7 5 6 -242.62612
+chimesFF: 	6 7 5 -242.62612
+chimesFF: 	7 6 5 -242.62612
+chimesFF: 	5 7 7 64.69021
+chimesFF: 	7 5 7 64.69021
+chimesFF: 	7 7 5 64.69021
+chimesFF: 	6 6 6 -239.08386
+chimesFF: 	6 6 7 133.87686
+chimesFF: 	6 7 6 133.87686
+chimesFF: 	7 6 6 133.87686
+chimesFF: 	6 7 7 -101.76037
+chimesFF: 	7 6 7 -101.76037
+chimesFF: 	7 7 6 -101.76037
+chimesFF: 	7 7 7 41.22920
+chimesFF: Built the following 3-body pair "slow" map:
+chimesFF: 	0 BiBiBiBiBiBi
+chimesFF: 	1 BiBiBiNiBiNi
+chimesFF: 	2 BiBiBiUBiU
+chimesFF: 	1 BiNiBiBiBiNi
+chimesFF: 	1 BiNiBiNiBiBi
+chimesFF: 	3 BiNiBiNiNiNi
+chimesFF: 	4 BiNiBiUNiU
+chimesFF: 	3 BiNiNiNiBiNi
+chimesFF: 	4 BiNiNiUBiU
+chimesFF: 	2 BiUBiBiBiU
+chimesFF: 	4 BiUBiNiNiU
+chimesFF: 	2 BiUBiUBiBi
+chimesFF: 	5 BiUBiUUU
+chimesFF: 	4 BiUNiUBiNi
+chimesFF: 	5 BiUUUBiU
+chimesFF: 	3 NiNiBiNiBiNi
+chimesFF: 	6 NiNiNiNiNiNi
+chimesFF: 	7 NiNiNiUNiU
+chimesFF: 	4 NiUBiNiBiU
+chimesFF: 	4 NiUBiUBiNi
+chimesFF: 	7 NiUNiNiNiU
+chimesFF: 	7 NiUNiUNiNi
+chimesFF: 	8 NiUNiUUU
+chimesFF: 	8 NiUUUNiU
+chimesFF: 	5 UUBiUBiU
+chimesFF: 	8 UUNiUNiU
+chimesFF: 	9 UUUUUU
+chimesFF: Built the following 3-body pair "fast" map:
+chimesFF: 	0 0
+chimesFF: 	1 1
+chimesFF: 	2 2
+chimesFF: 	3 1
+chimesFF: 	4 3
+chimesFF: 	5 4
+chimesFF: 	6 2
+chimesFF: 	7 4
+chimesFF: 	8 5
+chimesFF: 	9 1
+chimesFF: 	10 3
+chimesFF: 	11 4
+chimesFF: 	12 3
+chimesFF: 	13 6
+chimesFF: 	14 7
+chimesFF: 	15 4
+chimesFF: 	16 7
+chimesFF: 	17 8
+chimesFF: 	18 2
+chimesFF: 	19 4
+chimesFF: 	20 5
+chimesFF: 	21 4
+chimesFF: 	22 7
+chimesFF: 	23 8
+chimesFF: 	24 5
+chimesFF: 	25 8
+chimesFF: 	26 9
+chimesFF: Set the following special 3-body outer cutoffs: 
+chimesFF: 	0 5.00000 5.00000 5.00000
+chimesFF: 	1 5.00000 5.00000 5.00000
+chimesFF: 	2 5.00000 5.00000 5.00000
+chimesFF: 	3 5.00000 5.00000 5.00000
+chimesFF: 	4 5.00000 5.00000 5.00000
+chimesFF: 	5 5.00000 5.00000 5.00000
+chimesFF: 	6 5.00000 5.00000 5.00000
+chimesFF: 	7 5.00000 5.00000 5.00000
+chimesFF: 	8 5.00000 5.00000 5.00000
+chimesFF: 	9 5.00000 5.00000 5.00000
+chimesFF: Read 4B parameters for quadruplets: 0 Bi Bi Bi Bi
+chimesFF: Read 4B parameters for quadruplets: 1 Bi Bi Bi Ni
+chimesFF: Read 4B parameters for quadruplets: 2 Bi Bi Bi U
+chimesFF: Read 4B parameters for quadruplets: 3 Bi Bi Ni Ni
+chimesFF: Read 4B parameters for quadruplets: 4 Bi Bi Ni U
+chimesFF: Read 4B parameters for quadruplets: 5 Bi Bi U U
+chimesFF: Read 4B parameters for quadruplets: 6 Bi Ni Ni Ni
+chimesFF: Read 4B parameters for quadruplets: 7 Bi Ni Ni U
+chimesFF: Read 4B parameters for quadruplets: 8 Bi Ni U U
+chimesFF: Read 4B parameters for quadruplets: 9 Bi U U U
+chimesFF: Read 4B parameters for quadruplets: 10 Ni Ni Ni Ni
+chimesFF: Read 4B parameters for quadruplets: 11 Ni Ni Ni U
+chimesFF: Read 4B parameters for quadruplets: 12 Ni Ni U U
+chimesFF: Read 4B parameters for quadruplets: 13 Ni U U U
+chimesFF: Read 4B parameters for quadruplets: 14 U U U U
+chimesFF: Built the following 4-body pair "slow" map:
+chimesFF: 	0 BiBiBiBiBiBiBiBiBiBiBiBi
+chimesFF: 	1 BiBiBiBiBiNiBiBiBiNiBiNi
+chimesFF: 	2 BiBiBiBiBiUBiBiBiUBiU
+chimesFF: 	1 BiBiBiNiBiBiBiNiBiBiBiNi
+chimesFF: 	3 BiBiBiNiBiNiBiNiBiNiNiNi
+chimesFF: 	4 BiBiBiNiBiUBiNiBiUNiU
+chimesFF: 	2 BiBiBiUBiBiBiUBiBiBiU
+chimesFF: 	4 BiBiBiUBiNiBiUBiNiNiU
+chimesFF: 	5 BiBiBiUBiUBiUBiUUU
+chimesFF: 	1 BiNiBiBiBiBiBiNiBiNiBiBi
+chimesFF: 	3 BiNiBiBiBiNiBiNiNiNiBiNi
+chimesFF: 	4 BiNiBiBiBiUBiNiNiUBiU
+chimesFF: 	3 BiNiBiNiBiBiNiNiBiNiBiNi
+chimesFF: 	1 BiNiBiNiBiNiBiBiBiBiBiBi
+chimesFF: 	6 BiNiBiNiBiNiNiNiNiNiNiNi
+chimesFF: 	7 BiNiBiNiBiUNiNiNiUNiU
+chimesFF: 	3 BiNiBiNiNiNiBiBiBiNiBiNi
+chimesFF: 	4 BiNiBiNiNiUBiBiBiUBiU
+chimesFF: 	4 BiNiBiUBiBiNiUBiNiBiU
+chimesFF: 	7 BiNiBiUBiNiNiUNiNiNiU
+chimesFF: 	8 BiNiBiUBiUNiUNiUUU
+chimesFF: 	3 BiNiNiNiBiNiBiNiBiBiBiNi
+chimesFF: 	6 BiNiNiNiNiNiBiNiBiNiNiNi
+chimesFF: 	7 BiNiNiNiNiUBiNiBiUNiU
+chimesFF: 	4 BiNiNiUBiNiBiUBiBiBiU
+chimesFF: 	7 BiNiNiUNiNiBiUBiNiNiU
+chimesFF: 	8 BiNiNiUNiUBiUBiUUU
+chimesFF: 	2 BiUBiBiBiBiBiUBiUBiBi
+chimesFF: 	4 BiUBiBiBiNiBiUNiUBiNi
+chimesFF: 	5 BiUBiBiBiUBiUUUBiU
+chimesFF: 	4 BiUBiNiBiBiNiUBiUBiNi
+chimesFF: 	7 BiUBiNiBiNiNiUNiUNiNi
+chimesFF: 	8 BiUBiNiBiUNiUUUNiU
+chimesFF: 	5 BiUBiUBiBiUUBiUBiU
+chimesFF: 	8 BiUBiUBiNiUUNiUNiU
+chimesFF: 	2 BiUBiUBiUBiBiBiBiBiBi
+chimesFF: 	9 BiUBiUBiUUUUUUU
+chimesFF: 	4 BiUBiUNiUBiBiBiNiBiNi
+chimesFF: 	5 BiUBiUUUBiBiBiUBiU
+chimesFF: 	4 BiUNiUBiUBiNiBiBiBiNi
+chimesFF: 	7 BiUNiUNiUBiNiBiNiNiNi
+chimesFF: 	8 BiUNiUUUBiNiBiUNiU
+chimesFF: 	5 BiUUUBiUBiUBiBiBiU
+chimesFF: 	8 BiUUUNiUBiUBiNiNiU
+chimesFF: 	9 BiUUUUUBiUBiUUU
+chimesFF: 	3 NiNiBiNiBiNiBiNiBiNiBiBi
+chimesFF: 	6 NiNiBiNiNiNiBiNiNiNiBiNi
+chimesFF: 	7 NiNiBiNiNiUBiNiNiUBiU
+chimesFF: 	6 NiNiNiNiBiNiNiNiBiNiBiNi
+chimesFF: 	10 NiNiNiNiNiNiNiNiNiNiNiNi
+chimesFF: 	11 NiNiNiNiNiUNiNiNiUNiU
+chimesFF: 	7 NiNiNiUBiNiNiUBiNiBiU
+chimesFF: 	11 NiNiNiUNiNiNiUNiNiNiU
+chimesFF: 	12 NiNiNiUNiUNiUNiUUU
+chimesFF: 	4 NiUBiNiBiNiBiUBiUBiBi
+chimesFF: 	7 NiUBiNiNiNiBiUNiUBiNi
+chimesFF: 	8 NiUBiNiNiUBiUUUBiU
+chimesFF: 	4 NiUBiUBiUBiNiBiNiBiBi
+chimesFF: 	7 NiUBiUNiUBiNiNiNiBiNi
+chimesFF: 	8 NiUBiUUUBiNiNiUBiU
+chimesFF: 	7 NiUNiNiBiNiNiUBiUBiNi
+chimesFF: 	11 NiUNiNiNiNiNiUNiUNiNi
+chimesFF: 	12 NiUNiNiNiUNiUUUNiU
+chimesFF: 	8 NiUNiUBiNiUUBiUBiU
+chimesFF: 	7 NiUNiUBiUNiNiBiNiBiNi
+chimesFF: 	12 NiUNiUNiNiUUNiUNiU
+chimesFF: 	11 NiUNiUNiUNiNiNiNiNiNi
+chimesFF: 	13 NiUNiUNiUUUUUUU
+chimesFF: 	12 NiUNiUUUNiNiNiUNiU
+chimesFF: 	8 NiUUUBiUNiUBiNiBiU
+chimesFF: 	12 NiUUUNiUNiUNiNiNiU
+chimesFF: 	13 NiUUUUUNiUNiUUU
+chimesFF: 	5 UUBiUBiUBiUBiUBiBi
+chimesFF: 	8 UUBiUNiUBiUNiUBiNi
+chimesFF: 	9 UUBiUUUBiUUUBiU
+chimesFF: 	8 UUNiUBiUNiUBiUBiNi
+chimesFF: 	12 UUNiUNiUNiUNiUNiNi
+chimesFF: 	13 UUNiUUUNiUUUNiU
+chimesFF: 	9 UUUUBiUUUBiUBiU
+chimesFF: 	13 UUUUNiUUUNiUNiU
+chimesFF: 	14 UUUUUUUUUUUU
+chimesFF: Built the following 4-body pair "fast" map:
+chimesFF: 	0 0
+chimesFF: 	1 1
+chimesFF: 	2 2
+chimesFF: 	3 1
+chimesFF: 	4 3
+chimesFF: 	5 4
+chimesFF: 	6 2
+chimesFF: 	7 4
+chimesFF: 	8 5
+chimesFF: 	9 1
+chimesFF: 	10 3
+chimesFF: 	11 4
+chimesFF: 	12 3
+chimesFF: 	13 6
+chimesFF: 	14 7
+chimesFF: 	15 4
+chimesFF: 	16 7
+chimesFF: 	17 8
+chimesFF: 	18 2
+chimesFF: 	19 4
+chimesFF: 	20 5
+chimesFF: 	21 4
+chimesFF: 	22 7
+chimesFF: 	23 8
+chimesFF: 	24 5
+chimesFF: 	25 8
+chimesFF: 	26 9
+chimesFF: 	27 1
+chimesFF: 	28 3
+chimesFF: 	29 4
+chimesFF: 	30 3
+chimesFF: 	31 6
+chimesFF: 	32 7
+chimesFF: 	33 4
+chimesFF: 	34 7
+chimesFF: 	35 8
+chimesFF: 	36 3
+chimesFF: 	37 6
+chimesFF: 	38 7
+chimesFF: 	39 6
+chimesFF: 	40 10
+chimesFF: 	41 11
+chimesFF: 	42 7
+chimesFF: 	43 11
+chimesFF: 	44 12
+chimesFF: 	45 4
+chimesFF: 	46 7
+chimesFF: 	47 8
+chimesFF: 	48 7
+chimesFF: 	49 11
+chimesFF: 	50 12
+chimesFF: 	51 8
+chimesFF: 	52 12
+chimesFF: 	53 13
+chimesFF: 	54 2
+chimesFF: 	55 4
+chimesFF: 	56 5
+chimesFF: 	57 4
+chimesFF: 	58 7
+chimesFF: 	59 8
+chimesFF: 	60 5
+chimesFF: 	61 8
+chimesFF: 	62 9
+chimesFF: 	63 4
+chimesFF: 	64 7
+chimesFF: 	65 8
+chimesFF: 	66 7
+chimesFF: 	67 11
+chimesFF: 	68 12
+chimesFF: 	69 8
+chimesFF: 	70 12
+chimesFF: 	71 13
+chimesFF: 	72 5
+chimesFF: 	73 8
+chimesFF: 	74 9
+chimesFF: 	75 8
+chimesFF: 	76 12
+chimesFF: 	77 13
+chimesFF: 	78 9
+chimesFF: 	79 13
+chimesFF: 	80 14
+chimesFF: Set the following special 4-body outer cutoffs: 
+chimesFF: 	0 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	1 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	2 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	3 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	4 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	5 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	6 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	7 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	8 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	9 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	10 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	11 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	12 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	13 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	14 4.00000 4.00000 4.00000 4.00000 4.00000 4.00000
+chimesFF: 	Setting 3-body max cutoff to: 5.00000
+chimesFF: 	Setting 4-body max cutoff to: 4.00000
+WARNING: Using 'neigh_modify every 1 delay 0 check yes' setting during minimization (../min.cpp:187)
+Neighbor list info ...
+  update every 1 steps, delay 0 steps, check yes
+  max neighbors/atom: 10000, page size: 100000
+  master list distance cutoff = 7
+  ghost atom cutoff = 7
+  binsize = 3.5, bins = 3 3 2
+  1 neighbor lists, perpetual/occasional/extra = 1 0 0
+  (1) pair chimesFF, perpetual
+      attributes: full, newton on, ghost
+      pair build: full/bin/ghost
+      stencil: full/ghost/bin/3d
+      bin: standard
+Setting up cg style minimization ...
+  Unit style    : real
+  Current step  : 0
+Updating chimesFF neighbor lists...
+	Rank 0 3-body list size: 406
+	Rank 0 4-body list size: 72
+	...update complete
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.523370 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 121.237850
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.523360 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 121.272134
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.523360 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 121.272134
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.523370 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 121.237850
+Per MPI rank memory allocation (min/avg/max) = 4.274 | 4.274 | 4.275 Mbytes
+Time Step Temp TotEng PotEng KinEng Press Volume Density Enthalpy Pxx Pyy Pzz Pxy Pxz Pyz Cella Cellb Cellc CellAlpha CellBeta CellGamma 
+                   0        0                    0    -9093.60914005192    -9093.60914005192                    0       1310398.098265     608.672028769371      19.481243627295     2538.60766073719     17703.4738427147     17703.4738427147     3895787.34710956   -0.501178321370458 1.04988675026835e-06 1.04980079653256e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+                   1        1                    0    -9568.67388236667    -9568.67388236667                    0     14982.3565091824     608.672028769371      19.481243627295    -9435.67764303125      23253.019511238     23253.0195112385    -1558.96949492914   -0.263809506203186 3.16689587322415e-06 3.16679561686737e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+                   2        2                    0    -9573.28540929247    -9573.28540929247                    0     17921.6085765821     608.672028769371      19.481243627295    -9414.19784906348     28122.7042166523     28122.7042166534    -2480.58270355945    0.212371379462466 -1.80700473830681e-06 -1.80683529862836e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.523790 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 119.809290
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.523550 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 120.624405
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.523580 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 120.522662
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.523790 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 119.809290
+                   3        3                    0    -9573.31432145011    -9573.31432145011                    0     17882.5735896941     608.672028769371      19.481243627295    -9414.57326922575     28095.2626372666     28095.2626372664    -2542.80450545073    0.215014291078204 -1.83590746870382e-06 -1.83596469941686e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.523138 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 122.029889
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.522899 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 122.853040
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.522928 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 122.750652
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.523138 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 122.029889
+                   4        4                    0    -9573.34257225021    -9573.34257225021                    0      17843.606149887     608.672028769371      19.481243627295    -9414.94742842468     28067.3611796869     28067.3611796864    -2603.90390971223    0.217720235887741 -1.8641607243528e-06 -1.86389980709184e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.522258 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 125.069078
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.522288 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 124.965690
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.522499 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 124.234433
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.522499 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 124.234433
+                   5        5                    0    -9573.37013725187    -9573.37013725187                    0     17805.4957667897     608.672028769371      19.481243627295    -9415.31329385515     28040.0719450204     28040.0719450203    -2663.65658967163      0.2204658189466 -1.89115996381553e-06 -1.89116093851967e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.521660 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 127.166402
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.521871 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 126.424766
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.521630 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 127.270791
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.521871 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 126.424766
+                   6        6                    0    -9573.39706339043    -9573.39706339043                    0     17768.1947993305     608.672028769371      19.481243627295    -9415.67133535548     28013.3617413294     28013.3617413296    -2722.13908466746    0.223247844652286 -1.91713282096812e-06 -1.91739356653502e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.521253 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 128.601915
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.521012 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 129.459206
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.521042 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 129.353818
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.521253 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 128.601915
+                   7        7                    0    -9573.42339303414    -9573.42339303414                    0     17731.6590964691     608.672028769371      19.481243627295    -9416.02198721639     27987.1992293069     27987.1992293073    -2779.42116920698    0.226063465600858 -1.94262276660807e-06 -1.94237711499201e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.520647 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 130.766817
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.520405 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 131.635269
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.520435 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 131.528882
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.520647 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 130.766817
+                   8        8                    0    -9573.44916447395    -9573.44916447395                    0     17695.8484976182     608.672028769371      19.481243627295    -9416.36564422865     27961.5559110853     27961.5559110847    -2835.56632931538    0.228910112293938 -1.96712895241187e-06 -1.96692343064943e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.520050 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 132.920329
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.519808 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 133.799840
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.519837 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 133.692457
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.520050 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 132.920329
+                   9        9                    0    -9573.47441243013    -9573.47441243013                    0     17660.7263564649     608.672028769371      19.481243627295     -9416.7026664166     27936.4057894025     27936.4057894022    -2890.63250940989    0.231785462228166 -1.99059662177568e-06 -1.99122942673799e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.519462 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 135.063238
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.519219 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 135.953713
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.519249 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 135.845334
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.519462 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 135.063238
+                  10       10                    0    -9573.49916848269    -9573.49916848269                    0     17626.2591334356     608.672028769371      19.481243627295    -9417.03338308626     27911.7250755873     27911.7250755878    -2944.67275086843    0.234687407942668 -2.01374527109625e-06 -2.01394335225427e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.518883 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 137.196268
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.518640 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 138.097616
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.518670 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 137.988242
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.518883 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 137.196268
+                  11       11                    0    -9573.52346143883    -9573.52346143883                    0     17592.4160461966     608.672028769371      19.481243627295    -9417.35809629523     27887.4919394493     27887.4919394493    -2997.73574030878    0.237614030701264 -2.03646786279496e-06 -2.0368237255305e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.518312 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 139.320086
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.518069 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 140.232220
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.518099 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 140.121853
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.518312 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 139.320086
+                  12       12                    0    -9573.54731764824    -9573.54731764824                    0     17559.1687684842     608.672028769371      19.481243627295    -9417.67708384136     27863.6862940154      27863.686294016    -3049.86628257899    0.240563578424825 -2.05897394724005e-06 -2.05881242998848e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.517750 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 141.435309
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.517506 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 142.358147
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.517536 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 142.246787
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.517750 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 141.435309
+                  13       13                    0     -9573.5707612747     -9573.5707612747                    0     17526.4911694044     608.672028769371      19.481243627295    -9417.99060184867     27840.2896094033     27840.2896094031    -3101.10571059326    0.243534446426582 -2.08020143508025e-06 -2.07968525715347e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.517195 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 143.542508
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.516951 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 144.475970
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.516981 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 144.363620
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.517195 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 143.542508
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.617110 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.214163
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.616950 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.222223
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.616968 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.221343
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.617110 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.214163
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.618108 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.168165
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.617949 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.174996
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.617967 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.174251
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.618108 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.168165
+                  14       14                    0    -9577.58825200866    -9577.58825200866                    0     33208.0450611229     608.672028769371      19.481243627295    -9282.80517792392     27744.8039475721     27744.8039475717     44134.5272882248     1.22910144295166 -1.74808573889683e-05 -1.7480924465085e-05          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624140 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.020119
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624199 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.019518
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624193 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.019583
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624140 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.020119
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624005 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.021541
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624060 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.020963
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624054 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.021026
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624005 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.021541
+                  15       15                    0    -9577.93758867294    -9577.93758867294                    0     20328.7329125538     608.672028769371      19.481243627295    -9397.48232943741     27581.9909038176     27581.9909038172     5822.21693002656   -0.367069775075452 -8.99673250962853e-07 -8.9918412176311e-07          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.613565 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.443965
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.615557 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.301270
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.627773 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.001105
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.618891 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.137082
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.619870 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.103962
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.627773 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.001105
+                  16       16                    0    -9578.25576226127    -9578.25576226127                    0     23712.3631765516     608.672028769371      19.481243627295    -9367.76450033567     26707.9976797172     26707.9976797176       17721.09417022     24.2125035877687 0.000144193738867783 0.000144193245793378          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.596404 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 3.792082
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.596404 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 3.792082
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.625450 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.009420
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624419 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.017382
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623931 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.022357
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.625450 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.009420
+                  17       17                    0    -9578.32279776771    -9578.32279776771                    0     20532.2774590709     608.672028769371      19.481243627295    -9396.06070265777     27128.8837871816      27128.883787181     7339.06480285015     3.39222739182293 -8.84899180061669e-05 -8.84911023510187e-05          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.425451 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 855.845187
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.568598 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 23.149849
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.603616 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 1.836632
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.425451 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 855.845186
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.625135 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.011511
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624331 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.018214
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623899 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.022712
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.625135 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.011511
+                  18       18                    0    -9578.33530975357    -9578.33530975357                    0     20764.5728024867     608.672028769371      19.481243627295     -9394.0111620506     27149.7378474483     27149.7378474483     7994.24271256354     2.73551854004723 -8.06544366482436e-05 -8.06552363157257e-05          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.429594 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 804.877988
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.514256 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 155.057232
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.565203 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 27.205799
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.429594 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 804.877988
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624778 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.014243
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624130 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.020226
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623791 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.023933
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624778 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.014243
+                  19       19                    0    -9578.35265438089    -9578.35265438089                    0     21103.3918167125     608.672028769371      19.481243627295    -9391.02085867009     27178.1105531623     27178.1105531635     8953.95434381155     2.22082207587255 -6.69865991970808e-05 -6.69874355749098e-05          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.465334 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 446.491357
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.537443 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 79.292181
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.578509 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 13.652233
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.465334 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 446.491357
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624295 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.018573
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623867 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.023064
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623654 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.025555
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624295 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.018573
+                  20       20                    0    -9578.37828496152    -9578.37828496152                    0     21587.0419865282     608.672028769371      19.481243627295     -9386.7531957558      27223.711737675     27223.7117376749     10313.7024842347     1.50151673127204 -4.7649716457062e-05 -4.76499969491977e-05          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.518055 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 140.284993
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.569149 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 22.531783
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.596011 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 3.926654
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.518055 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 140.284993
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623372 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.029112
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623392 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.028849
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623414 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.028565
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623372 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.029112
+                  21       21                    0      -9578.441290486      -9578.441290486                    0     22602.0053989124     608.672028769371      19.481243627295    -9377.80651599964     27348.8890155147     27348.8890155153     13108.2381657071   0.0623757893355715 -8.77321640603648e-06 -8.7739760993879e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.628370 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.000433
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.627280 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.002012
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.626323 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.004970
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.625253 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.010697
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.627280 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.002012
+                  22       22                    0    -9580.05587433506    -9580.05587433506                    0     22507.3461649099     608.672028769371      19.481243627295    -9380.26137635213     33345.2091424077     33345.2091424074     831.620209914697     3.96730847970404 -6.99577043014133e-06 -6.99705755020613e-06          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.440614 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 679.270472
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.584468 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 9.439455
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.475326 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 370.040059
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.527744 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 106.921934
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.440614 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 679.270472
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.584468 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 9.439455
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.584626 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 9.341407
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.584626 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 9.341407
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.533947 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 88.619578
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.550825 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 49.632562
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.576498 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 15.314328
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.533947 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 88.619578
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.573801 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 17.749766
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.591336 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 5.780089
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.562351 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 30.959409
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.562351 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 30.959409
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.580614 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 12.045292
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.588574 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 7.109128
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.600876 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 2.470380
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.580614 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 12.045292
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.597343 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 3.482846
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.602106 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 2.170252
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.609615 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.847151
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.597343 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 3.482846
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.603947 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 1.768359
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.607449 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 1.146871
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.613064 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.485738
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.603947 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 1.768359
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.612533 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.532867
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.614394 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.380052
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.617550 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.192992
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.612533 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.532867
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.619159 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.127422
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.615614 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.297747
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.615614 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.297747
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.616886 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.225530
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.619664 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.110430
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.620162 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.095213
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.621274 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.066434
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.619664 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.110430
+                  23       23                    0     -9580.0709106435     -9580.0709106435                    0     33109.6614951695     608.672028769371      19.481243627295     -9286.1611734251     34227.0982701815     34227.0982701821     30874.7879451447    -2.89561464714925 -5.45037953168257e-05 -5.45045328602916e-05          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.628142 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.000641
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.625914 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.006823
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.625489 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.009179
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624708 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.014818
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.625914 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.006823
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.620536 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.084756
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.621516 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.061075
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.620103 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.096946
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.620103 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.096946
+                  24       24                    0     -9580.0971515232     -9580.0971515232                    0     32239.5785836395     608.672028769371      19.481243627295    -9293.91101606749     34215.5615828976     34215.5615828985     28287.6125851225    -2.52693148770323 -4.95853803152962e-05 -4.95856107140854e-05          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.628538 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.000313
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.626353 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.004851
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.625900 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.006891
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.625027 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.012300
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.626353 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.004851
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623271 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.030466
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623228 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.031058
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623228 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.031058
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623218 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.031189
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624217 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.019336
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624068 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.020878
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623827 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.023522
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624217 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.019336
+                  25       25                    0    -9580.19968709405    -9580.19968709405                    0     25735.0545918899     608.672028769371      19.481243627295     -9351.7532823035     34113.5855424498     34113.5855424489     8977.99269077095    0.753515364046117 -1.12580637921405e-05 -1.12590932676014e-05          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.559357 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 35.253544
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.604671 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 1.624932
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.559357 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 35.253544
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.559431 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 35.143366
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.604671 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 1.624932
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.559431 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 35.143366
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624151 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.020005
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624120 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.020328
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624047 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.021098
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624151 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.020005
+                  26       26                    0    -9580.21526919209    -9580.21526919209                    0     25705.2874691643     608.672028769371      19.481243627295     -9352.0331028994     34117.8837766926     34117.8837766923     8880.09485410792    0.216405993013502 -1.5837740579766e-05 -1.58386932232664e-05          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.562245 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 31.104045
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.468773 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 419.095907
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.562245 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 31.104045
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.481194 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 329.505660
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.562205 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 31.159163
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.511037 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 168.360350
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.468773 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 419.095907
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.562205 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 31.159163
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.546462 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 58.297348
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.552657 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 46.266085
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.567542 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 24.365175
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.546462 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 58.297348
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.566135 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 26.049214
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.570753 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 20.796975
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.581850 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 11.163211
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.566135 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 26.049214
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.585307 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 8.927366
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.588389 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 7.205042
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.595794 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 4.002167
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.585307 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 8.927366
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.600562 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 2.551063
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.602421 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 2.097593
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.606890 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 1.234274
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.600562 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 2.551063
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.606254 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 1.338902
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.609921 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.809568
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.604729 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 1.613838
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.604729 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 1.613838
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.613048 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.487160
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.613906 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.416823
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.615971 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.276109
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.613048 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.487160
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.614440 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.376707
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.615187 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.325014
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.616984 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.220526
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.614440 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.376707
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.620156 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.095394
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.618802 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.140425
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.619199 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.125996
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.618802 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.140425
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.619296 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.122646
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.619654 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.110751
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.620515 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.085324
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.619296 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.122646
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.621130 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.069777
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.621341 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.064918
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.621850 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.054143
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.621130 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.069777
+                  27       27                    0    -9580.25279469896    -9580.25279469896                    0     30645.7259034427     608.672028769371      19.481243627295    -9308.21506189212     34219.7604376518     34219.7604376512     23497.6568350252    -1.21065370050905 -4.77077973665261e-05 -4.77085490945711e-05          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.559786 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 34.615665
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.589045 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 6.869432
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.559786 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 34.615665
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.590351 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 6.232913
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.559704 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 34.736555
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.594475 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 4.483177
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.589045 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 6.869432
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.559704 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 34.736555
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.621061 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.071416
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.621275 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.066427
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.621791 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.055323
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.621061 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.071416
+                  28       28                    0    -9580.25911150107    -9580.25911150107                    0     30795.9597112394     608.672028769371      19.481243627295    -9306.88777463497     34223.0437771299     34223.0437771307     23941.7915794576    -1.22546087363335 -4.95874558219084e-05 -4.95881794189743e-05          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.627311 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.001943
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.626944 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.002855
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.626115 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.005862
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.627311 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.001943
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624109 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.020443
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623953 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.022111
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624186 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.019648
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624186 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.019648
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624082 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.020729
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624014 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.021448
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623881 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.022915
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624082 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.020729
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624082 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.020729
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624014 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.021448
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.623881 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.022915
+chimesFF: Warning: Adding penalty in 2B Cheby calc, r < rmin+penalty_dist 2.624082 2.630000 pair type: 2
+chimesFF: 	...Penalty potential = 0.020729
+                  29       29                    0    -9580.32218228393    -9580.32218228393                    0     26007.8283406789     608.672028769371      19.481243627295    -9349.45440387595     34142.9702474147     34142.9702474152     9737.54452720672    0.431335171465786 -1.23182740395206e-05 -1.2319090610542e-05          10.44077124          10.44077124           5.58364995                   90                   90                   90 
+Loop time of 0.0307089 on 112 procs for 29 steps with 30 atoms
+
+90.3% CPU use with 112 MPI tasks x no OpenMP threads
+
+Minimization stats:
+  Stopping criterion = max force evaluations
+  Energy initial, next-to-last, final = 
+     -9093.60914005192  -9580.25911150107  -9580.32218228393
+  Force two-norm initial, final = 9638.9605 8.7783421
+  Force max component initial, final = 3408.2004 1.7896560
+  Final line search alpha, max atom move = 0.00012937318 0.00023153349
+  Iterations, force evaluations = 29 101
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Pair    | 5.3167e-05 | 0.0012377  | 0.017182   |   8.3 |  4.03
+Neigh   | 0          | 0          | 0          |   0.0 |  0.00
+Comm    | 0.005507   | 0.018743   | 0.022799   |   3.5 | 61.03
+Output  | 0.0025415  | 0.0025977  | 0.0028722  |   0.1 |  8.46
+Modify  | 0          | 0          | 0          |   0.0 |  0.00
+Other   |            | 0.008131   |            |       | 26.48
+
+Nlocal:       0.267857 ave           1 max           0 min
+Histogram: 82 0 0 0 0 0 0 0 0 30
+Nghost:        202.875 ave         213 max         194 min
+Histogram: 8 6 10 18 25 15 6 18 2 4
+Neighs:        0.00000 ave           0 max           0 min
+Histogram: 112 0 0 0 0 0 0 0 0 0
+FullNghs:      17.2857 ave          68 max           0 min
+Histogram: 82 0 0 0 0 0 0 0 0 30
+
+Total # of neighbors = 1936
+Ave neighs/atom = 64.533333
+Neighbor list builds = 0
+Dangerous builds not checked
+Total wall time: 0:00:00

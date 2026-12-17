@@ -1,0 +1,55 @@
+ running on  896 total cores
+ distrk:  each k-point on  112 cores,    8 groups
+ distr:  one band on   28 cores,    4 groups
+ vasp.6.3.0 20Jan22 (build Apr 24 2023 15:41:35) complex                        
+  
+ POSCAR found type information on POSCAR Ni
+ POSCAR found :  1 types and      18 ions
+ scaLAPACK will be used
+ -----------------------------------------------------------------------------
+|                                                                             |
+|               ----> ADVICE to this user running VASP <----                  |
+|                                                                             |
+|     You have a (more or less) 'large supercell' and for larger cells it     |
+|     might be more efficient to use real-space projection operators.         |
+|     Therefore, try LREAL= Auto in the INCAR file.                           |
+|     Mind: For very accurate calculation, you might also keep the            |
+|     reciprocal projection scheme (i.e. LREAL=.FALSE.).                      |
+|                                                                             |
+ -----------------------------------------------------------------------------
+
+ LDA part: xc-table for Pade appr. of Perdew
+ POSCAR found type information on POSCAR Ni
+ POSCAR found :  1 types and      18 ions
+ POSCAR, INCAR and KPOINTS ok, starting setup
+ FFT: planning ... GRIDC
+ FFT: planning ... GRID_SOFT
+ FFT: planning ... GRID
+ WAVECAR not read
+ entering main loop
+       N       E                     dE             d eps       ncg     rms          rms(c)
+DAV:   1     0.132024563695E+04    0.13202E+04   -0.76225E+04 87880   0.163E+03
+DAV:   2     0.140797887447E+02   -0.13062E+04   -0.12501E+04 87808   0.367E+02
+DAV:   3    -0.982887081677E+02   -0.11237E+03   -0.10019E+03 92968   0.152E+02
+DAV:   4    -0.102392629890E+03   -0.41039E+01   -0.40045E+01 91952   0.306E+01
+DAV:   5    -0.102475680216E+03   -0.83050E-01   -0.82934E-01 99488   0.335E+00    0.405E+01
+DAV:   6    -0.948349751147E+02    0.76407E+01   -0.17381E+01107096   0.510E+01    0.428E+01
+DAV:   7    -0.908284116690E+02    0.40066E+01   -0.13981E+01 98472   0.540E+01    0.252E+01
+DAV:   8    -0.880788516197E+02    0.27496E+01   -0.23842E+01 92368   0.404E+01    0.200E+01
+DAV:   9    -0.879264460404E+02    0.15241E+00   -0.43282E+00 91104   0.218E+01    0.154E+01
+DAV:  10    -0.878643835204E+02    0.62063E-01   -0.49794E-01 93416   0.567E+00    0.141E+01
+DAV:  11    -0.877136579048E+02    0.15073E+00   -0.10211E+00127120   0.131E+01    0.690E+00
+DAV:  12    -0.877223767117E+02   -0.87188E-02   -0.42009E-01114816   0.393E+00    0.558E+00
+DAV:  13    -0.877528674968E+02   -0.30491E-01   -0.17947E-01 99504   0.783E+00    0.616E+00
+DAV:  14    -0.876512035501E+02    0.10166E+00   -0.45892E-01115904   0.893E+00    0.295E+00
+DAV:  15    -0.876401042830E+02    0.11099E-01   -0.19764E-01 96760   0.503E+00    0.198E+00
+DAV:  16    -0.876350256640E+02    0.50786E-02   -0.49426E-02 96744   0.263E+00    0.136E+00
+DAV:  17    -0.876313071033E+02    0.37186E-02   -0.35134E-02 99280   0.186E+00    0.591E-01
+DAV:  18    -0.876322923130E+02   -0.98521E-03   -0.11237E-02103296   0.103E+00    0.471E-01
+DAV:  19    -0.876319953484E+02    0.29696E-03   -0.34986E-03 99536   0.672E-01    0.379E-01
+DAV:  20    -0.876318145590E+02    0.18079E-03   -0.15395E-03 93144   0.451E-01    0.298E-01
+DAV:  21    -0.876320695018E+02   -0.25494E-03   -0.35122E-03 89568   0.427E-01    0.194E-01
+DAV:  22    -0.876319475032E+02    0.12200E-03   -0.74375E-04 88336   0.177E-01    0.138E-01
+DAV:  23    -0.876319256073E+02    0.21896E-04   -0.15220E-04 92368   0.859E-02    0.117E-01
+DAV:  24    -0.876319284331E+02   -0.28259E-05   -0.55031E-05 92320   0.788E-02
+   1 F= -.87631928E+02 E0= -.87609665E+02  d E =-.445260E-01  mag=     6.9769     6.9745     6.7691

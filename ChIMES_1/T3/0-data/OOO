@@ -1,0 +1,10 @@
+
+Export atomic forces, energies, and stresses
+
+read fileXYZ: DFT_condensed_add.xyz
+the number of structures: 98
+the number of force components: 5982
+min-force -54.07419239377183  kcal/mol-A
+max-force 53.67596062547503  kcal/mol-A
+max-magnitude-force 54.07419239377183  kcal/mol-A
+average-magnitude-force 2.629042668581978  kcal/mol-A

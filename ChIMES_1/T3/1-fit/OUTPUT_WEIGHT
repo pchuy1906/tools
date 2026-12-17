@@ -1,0 +1,2 @@
+Configurations with IDs in ID_more_weight.dat will be weighted by an extra factor of 2.0.
+Forces on atoms will be weighted based on their masses.

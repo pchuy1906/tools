@@ -1,0 +1,31 @@
+ running on  896 total cores
+ distrk:  each k-point on  112 cores,    8 groups
+ distr:  one band on   28 cores,    4 groups
+ vasp.6.3.0 20Jan22 (build Apr 24 2023 15:41:35) complex                        
+  
+ POSCAR found type information on POSCAR Bi
+ POSCAR found :  1 types and       4 ions
+ scaLAPACK will be used
+ LDA part: xc-table for Pade appr. of Perdew
+ POSCAR found type information on POSCAR Bi
+ POSCAR found :  1 types and       4 ions
+ POSCAR, INCAR and KPOINTS ok, starting setup
+ FFT: planning ... GRIDC
+ FFT: planning ... GRID_SOFT
+ FFT: planning ... GRID
+ WAVECAR not read
+ entering main loop
+       N       E                     dE             d eps       ncg     rms          rms(c)
+DAV:   1     0.978802441513E+02    0.97880E+02   -0.61041E+03 25088   0.102E+03
+DAV:   2    -0.348049413617E+01   -0.10136E+03   -0.98990E+02 34692   0.146E+02
+DAV:   3    -0.151367338622E+02   -0.11656E+02   -0.11447E+02 29768   0.567E+01
+DAV:   4    -0.158634331263E+02   -0.72670E+00   -0.72336E+00 34848   0.138E+01
+DAV:   5    -0.158786141003E+02   -0.15181E-01   -0.15166E-01 33416   0.261E+00    0.407E+00
+DAV:   6    -0.158611987757E+02    0.17415E-01   -0.10619E-02 33308   0.548E-01    0.328E+00
+DAV:   7    -0.158273577557E+02    0.33841E-01   -0.43917E-02 27224   0.851E-01    0.195E+00
+DAV:   8    -0.158237669856E+02    0.35908E-02   -0.40873E-02 27824   0.885E-01    0.370E-01
+DAV:   9    -0.158220386765E+02    0.17283E-02   -0.25964E-03 27144   0.240E-01    0.337E-01
+DAV:  10    -0.158209556289E+02    0.10830E-02   -0.34121E-03 27308   0.250E-01    0.365E-02
+DAV:  11    -0.158209836266E+02   -0.27998E-04   -0.13902E-04 33524   0.670E-02    0.455E-02
+DAV:  12    -0.158209775791E+02    0.60475E-05   -0.42033E-06 16604   0.134E-02
+   1 F= -.15820978E+02 E0= -.15817352E+02  d E =-.725139E-02  mag=     0.0000    -0.0000     0.0000
