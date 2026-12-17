@@ -1,9 +1,9 @@
 #!/bin/sh
 #SBATCH -N 8
 #SBATCH -J dft
-#SBATCH -t 12:00:00
+#SBATCH -t 01:00:00
 #SBATCH -p pbatch
-#SBATCH -A impact
+#SBATCH -A tun2dmat
 #SBATCH --exclusive
 
 nnodes=8
