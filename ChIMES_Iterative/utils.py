@@ -47,7 +47,8 @@ elif "dane" in machine:
     max_allow_nodes = 800
 
 elif "rzwhippet" in machine:
-    exe_vasp = exe_vasp_0
+    #exe_vasp = exe_vasp_0
+    exe_vasp = "/usr/gapps/emc-vasp/vasp.6.3.0_vtst/bin/vasp_ncl"
     exe_lmp = ("/usr/workspace/pham20/codes/rzwhippet/chimes_calculator_2026_04_17/"
                "etc/lmp/exe/lmp_mpi_chimes")
     workflow_type = "SLURM"
@@ -57,11 +58,12 @@ elif "rzwhippet" in machine:
     queue = "pdebug"
     stime = "04:00:00"
 
-    num_nodes = 3
-    max_allow_nodes = 30000
+    num_nodes = 1
+    max_allow_nodes = 1000
 
 elif "rzhound" in machine:
-    exe_vasp = exe_vasp_0
+    #exe_vasp = exe_vasp_0
+    exe_vasp = "/usr/gapps/emc-vasp/vasp.6.3.0_vtst/bin/vasp_ncl"
     exe_lmp = ("/usr/workspace/pham20/codes/rzwhippet/chimes_calculator_2026_04_17/"
                "etc/lmp/exe/lmp_mpi_chimes")
     workflow_type = "SLURM"
@@ -75,8 +77,8 @@ elif "rzhound" in machine:
     #queue = "pdebug"
     #stime = "01:00:00"
 
-    num_nodes = 3
-    max_allow_nodes = 6000
+    num_nodes = 8
+    max_allow_nodes = 8000
 
 else:
     raise ValueError(f"{machine} is unknown")
@@ -770,9 +772,9 @@ variable        a loop {nloop}
 label           loop
 minimize        1.0e-8 1.0e-8 99999 99999
 
-fix             2 all box/relax tri ${{p0}}
+#fix             2 all box/relax tri ${{p0}}
 #fix             2 all box/relax x ${{p0}} y ${{p0}} z ${{p0}} scalexy yes scalexz yes scaleyz yes
-#fix             2 all box/relax iso ${{p0}} scalexy yes scalexz yes scaleyz yes
+fix             2 all box/relax iso ${{p0}} scalexy yes scalexz yes scaleyz yes
 
 minimize        1.0e-8 1.0e-8 {nstep} {nstep}
 unfix           2
@@ -918,7 +920,7 @@ def get_p_t(folder):
         t = folder.split('_')[3].replace('K', '')
         p = 0.0
     elif "Temp" in folder:
-        t = folder.split('_')[-1]
+        t = folder.split('_')[1]
         p = 0.0
     elif "temp" in folder:
         t = folder.split('_')[-1]

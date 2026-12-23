@@ -25,9 +25,9 @@ fi
 
 scancel  $JOBID 
 
-bank1="impact"
+bank1="wbronze"
 #bank2="tun2dmat"
-bank2="pbronze"
+bank2="ecopper"
 
 sed -i 's/'"$bank1"'/'"$bank2"'/g' $file 
 sbatch  $file  &> $fJOBID
