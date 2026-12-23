@@ -69,13 +69,13 @@ elif "rzhound" in machine:
     workflow_type = "SLURM"
     cpus_per_task = 112
 
-    #bank = "wbronze"
-    #queue = "pbatch"
-    #stime = "04:00:00"
+    bank = "wbronze"
+    queue = "pbatch"
+    stime = "04:00:00"
 
-    bank = "ecopper"
-    queue = "pdebug"
-    stime = "01:00:00"
+    #bank = "ecopper"
+    #queue = "pdebug"
+    #stime = "01:00:00"
 
     num_nodes = 1
     max_allow_nodes = 8000
