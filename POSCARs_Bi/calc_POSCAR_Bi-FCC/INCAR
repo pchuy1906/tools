@@ -1,0 +1,39 @@
+SYSTEM = POSCAR_Bi-FCC
+PREC = Accurate
+ENCUT = 500
+EDIFF = 1.00e-06
+ALGO = Normal
+AMIX = 0.1
+BMIX = 0.0001
+AMIX_MAG = 0.4
+BMIX_MAG = 0.0001
+GGA = PE
+GGA_COMPAT = .FALSE.
+
+# Spin-Orbit Coupling & Magnetism (requires vasp_ncl)
+LSORBIT = .TRUE.
+LMAXMIX = 6
+LORBIT = 11
+MAGMOM = 4*0.0 4*0.0 4*0.0
+
+# Smearing & Integration (consistent across all phases)
+ISMEAR = 0
+SIGMA = 0.05
+ADDGRID = .TRUE.
+LASPH = .TRUE.
+LREAL = .FALSE.
+
+# Static Single-Point Calculation
+NSW = 0
+IBRION = -1
+NELM = 20000
+NELMIN = 2
+LVTOT = .FALSE.
+LWAVE = .FALSE.
+LCHARG = .FALSE.
+
+# Parallelization (adjust KPAR/NPAR to match your node core count)
+KPAR = 8
+NPAR = 4
+
+ISYM = 0
