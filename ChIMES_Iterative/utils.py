@@ -77,7 +77,7 @@ elif "rzhound" in machine:
     #queue = "pdebug"
     #stime = "01:00:00"
 
-    num_nodes = 1
+    num_nodes = 8
     max_allow_nodes = 8000
 
 else:
